@@ -1,0 +1,155 @@
+                                                RECOMMANDER LES BONNES PRATIQUES
+
+
+
+FICHE                       Risque cardiovasculaire global :
+                            évaluation et prise en charge en
+                            médecine de premier recours
+                            Prévention primaire et prévention secondaire
+                                                                  Adoptée par le Collège le 15 octobre 2026
+
+
+
+
+Exemples de situations cliniques
+
+
+
+SITUATION N° 1
+Mme Maria L, 73 ans, origine italienne, en couple, taille 154 cm pour 75 kg (IMC 31,6 kg/m2). Antécé-
+dents : HTA, hypothyroïdie, stéatose hépatique, chirurgie du genou pour arthrose. Score calcique 340.
+Intolérance au ramipril (toux) et amlodipine (flushs). TA 136/76 mmHg, pouls 80/min. Traitement par
+valsartan 80 mg et hydrochlorothiazide 12,5 mg par jour. Pas d’antécédents CV familiaux, pas d’ATCD
+d’ECV personnel. Pas de tabagisme ni de consommations d’alcool ou de conduites addictives. Anxiété
+et relative sédentarité. Pas de ménopause précoce.
+Dernier bilan biologique en juillet 2025 : LDL cholestérol = 1,15 g/L, cholestérol total = 2,03 g/L, HDL
+cholestérol = 0,61 g/L, Na = 142 mmol/L, K = 4,3 mmol/L, créatininémie = 50,8 µmol/L, DFG =
+92,4 ml/min/1,73 m2, GAJ = 4,94 mmol/L, TG = 1,35 g/L, microalbuminurie < 3mg/L, GGT = 40 UI/L,
+ASAT = 25 U/L, ALAT = 33 UI/L
+
+
+NOUVELLES RECOMMANDATIONS
+Évaluation de son RCV
+Prévention primaire
+FDRCV : âge, HTA, obésité
+Modificateurs de RCV : anxiété, sédentarité
+SCORE2-OP = 7 % à 10 ans
+Démarche de soin
+Trouver un terrain commun de compréhension et d’entente favorisant une PDP avec le patient en
+tenant compte de sa perspective (son vécu anxieux, ses préférences, ses représentations, ses at-
+tentes…), dans une approche globale biopsychosociale qui prend en compte l’anxiété, l’arthrose, les
+déterminants psychosociaux, sociaux…).
+Proposer un équilibre diététique basé sur le régime méditerranéen adapté au goût du patient, des
+conseils contre la sédentarité et pour une activité physique adaptée (arthrose).
+Traitement médicamenteux de l’HTA
+Statine à dose efficace (par exemple, pravastatine 40 mg) peut être envisagée en prévention primaire
+(niveau de risque à 7 % SCORE + modificateurs du risque), avec nécessité d’une tolérance optimale.
+Pas de contrôle systématique de cholestérol à prévoir.
+Aucun autre hypolipémiant n’est indiqué en l’absence de cible à atteindre.
+Pas d’indication de traitement d’antiagrégants plaquettaires (prévention primaire).
+Prise en compte des modificateurs du RCV liés au mode de vie (diététique, activité physique, séden-
+tarité) et à des facteurs psychosociaux (anxiété…) :
+   ‒   le score calcique n’induit pas de changement de stratégie thérapeutique (efficacité non démon-
+       trée) ;
+   ‒   pas de bilan autre (échodoppler TSA, AMI ou épreuve d’effort) en l’absence de symptôme.
+
+
+
+
+SITUATION N° 2
+M. Sergio G, 52 ans, routier, en couple avec 1 enfant, antécédent de psoriasis, HTA, méniscectomie
+et LCA genou droit. Antécédents familiaux : mère avec stents à 65 ans et père DT2. Tabagisme actif
+1 paquet par jour. Sédentarité et habitudes alimentaires avec produits transformés, sucrés, salés et
+gras. Découverte d’un DT2 il y a 6 mois : depuis, augmentation de l’anxiété, difficultés à changer ses
+habitudes alimentaires, idées dépressives. Contexte social avec difficultés financières du fait de ses
+arrêts de travail depuis la découverte de son diabète (hospitalisation pour acidocétose initiale, puis
+asthénie, puis infection urinaire, troubles visuels avec nécessité de lunettes de vue – non adapté à la
+conduite –, adaptation impossible du poste de travail pour avoir accès à un frigo dans le camion…).
+TA 128/74 mmHg, pouls 76/min, poids 93 kg, IMC 30,3 kg/m2
+Traitement : patch de nicotine 21 mg/24 h ; fénofibrate 145 mg ; valsartan 80 mg ; metformine
+850 mg*2 par jour (diarrhées au-delà de ce dosage) ; dapaglifozine 10 mg
+Dernière biologie : HbA1c 6,9 % ; TG 2,01 g/L ; Chol total = 1,92 g/L ; Chol HDL = 0,32 g/L ; Chol LDL
+= 1,20 g/L ; albuminurie/créat = 0,3 mg/mmol ; GGT = 29 UI/L ; ASAT = 22 UI/L ; ALAT = 41 UI/L ;
+Créat = 90,7 µmol/L avec DFG = 83,6 ml/min/1,73 m2 ; Na = 141 mmol/L et K = 4,5 mmol/L
+
+
+
+
+       HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   2
+NOUVELLES RECOMMANDATIONS
+Évaluation du RCV
+Prévention primaire
+FDRCV : âge > 50 ans, tabagisme, HTA, DT2, sédentarité, obésité
+Modificateurs du RCV : facteurs psychosociaux +++ (précarité, anxiété, difficultés financières, conflits
+au travail avec sa direction, stress dans le cadre d’agressions possibles sur les aires de repos des
+routiers la nuit…)
+SCORE2-Diabète = 9,6 %
+Démarche de soins
+Accompagnement actif de l’arrêt du tabac (avec proposition éventuelle d’un tabacologue).
+Accompagnement à la prise en charge des facteurs de risque psychosociaux : relation empathique de
+soutien, alliance thérapeutique favorisant la confiance, trouver un terrain commun de compréhension
+et d’entente sur les problèmes et les solutions dans un processus de prise de décision partagée ;
+collaboration interprofessionnelle avec l’assistante sociale, le médecin du travail, proposition d’un suivi
+par psychologue et tabacologue éventuellement pour arrêt tabac.
+Accompagner à la modification de l’alimentation (avec l’aide éventuelle d’une diététicienne), la diminu-
+tion de la sédentarité et activité physique régulière adaptée, en tenant compte de ses contraintes de
+vie (privilégier les activités physiques avec son fils avec qui il aime partager des activités, tenir compte
+des facteurs difficilement adaptables – métier de chauffeur routier…).
+Traitement médicamenteux de l’HTA et du diabète de type 2.
+Statine en prévention primaire à privilégier car RCV élevé (exemple : simvastatine 40 mg) ; pas de
+cible de LDL cholestérol à atteindre.
+Arrêt fénofibrate.
+Pas d’indication de traitement d’antiagrégants plaquettaires (prévention primaire) :
+   ‒   suivi au long cours au niveau psychologique et dépistage des comportements à risque (con-
+       sommation OH ou autres conduites addictives, développement d’un syndrome dépressif carac-
+       térisé…) ;
+   ‒   idem, pas de score calcique ni autre examen.
+
+
+
+
+        HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   3
+SITUATION N° 3
+Emmanuel A, 58 ans, travaillait de nuit en tant qu’agent de sécurité avant licenciement il y a 3 mois,
+demandeur d’emploi actuellement, vit seul, 3 enfants. ATCD d’IDM en 2008 et 2019 (stents), infections
+herpétiques et asthme, opérations chirurgicales du bras gauche à la suite d’un accident. Pas de taba-
+gisme ni de consommations à risque. Fait de la boxe en tant qu’entraîneur, aimerait devenir coach
+sportif (en cours de reconversion), très sportif (marche et trail en plus). Fait le ramadan.
+Poids 82 kg pour 1,79 m, TA = 126/86 mmHg, pouls 65/min
+Traitement par ézétimibe 10 + rosuvastatine 20 ; bisoprolol 1,25 ; acide acétylsalicylique 100 mg ; flu-
+ticasone 92 µg + vilantérol 22 µg ; salbutamol si crise
+Bio : Na = 142 mmol/L, K = 4,4 mmol/L, créatininémie = 91,5 µmol/L avec DFG 79,3 mL/min/1,73 m2,
+ASAT = 31 U/L, ALAT = 36 U/L, GGT = 36 U/L, cholestérol total = 1,14 g/L, LDL chol = 0,51 g/L, HDL
+chol = 0,41 g/L, TG = 1,08 g/L, GAJ = 4,92 mmol/L, RAC = 0,4 mg/mmol
+
+
+NOUVELLES RECOMMANDATIONS
+Évaluation du RCV
+Prévention secondaire => calcul du RCV non nécessaire, déjà à très haut risque.
+Démarche de soin
+Relation d’alliance thérapeutique empathique, psychothérapie de soutien face à l’isolement et renfor-
+cement positif sur son mode de vie à conserver.
+Renforcement sur l’importance de l’observance du traitement par statine +++.
+Le patient ayant une bithérapie par ézétimibe 10 et rosuvastatine 20 depuis son IDM, s’assurer de la
+bonne observance du traitement et renforcer son importance.
+En cas de mauvaise observance et/ou de mauvaise tolérance, favoriser la maintenance au minimum
+d’une statine à dose efficace, en recherchant tous les autres diagnostics différentiels (anxiété, douleurs
+musculaires liées au sport à haute intensité, mauvaise acceptation de la maladie et de la diminution
+de ses performances sportives…) et insister sur l’importance des statines. Essayer différentes molé-
+cules de statines si nécessaire. Et si intolérance avérée, en dernier recours : proposer acide bempé-
+doïque ou anti-PCSK9 en concertation avec le cardiologue.
+Conserver l’aspirine faible dose en prévention secondaire.
+                                                                                                                                       © Haute Autorité de santé – octobre 2026
+
+
+
+
+Ce document présente les points essentiels de la recommandation : Risque cardiovasculaire global : évaluation et prise en charge
+                                          en médecine de premier recours, octobre 2026
+                                 Toutes nos publications sont téléchargeables sur www.has-sante.fr
+
+                                                             Développer la qualité dans le champ
+         HAS • Risque cardiovasculaire global : évaluation etsanitaire, social en
+                                                              prise en charge  et médico-social
+                                                                                  médecine de premier recours • octobre 2026       4
+

@@ -1,0 +1,2424 @@
+                             Risque cardiovasculaire global en prévention primaire et secondaire :
+                                évaluation et prise en charge en médecine de premier recours
+
+                                                                    Argumentaire : analyse selon la méthode GRADE
+
+
+
+Statines- prévention primaire
+Sommaire
+1 Pico n°161 - prévention primaire - statines versus témoin ......................................................................................................................................................... 2
+2     Pico n°128 - prévention primaire - atorvastatine versus témoin .............................................................................................................................................. 27
+3     Pico n°129 - prévention primaire - pravastatine versus témoin ............................................................................................................................................... 44
+4     Pico n°175 - prévention primaire - rosuvastatine versus témoin .............................................................................................................................................. 62
+5     Pico n°177 - prévention primaire - simvastatine versus témoin ............................................................................................................................................... 77
+
+
+
+
+       HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                                                    1
+1 Pico n°161 - prévention primaire - statines versus témoin
+
+1.1 Interprétation
+
+Résultats en faveur d'une recommandation pour forte :
+
+          •   réduction relative de 29% des événements coronariens (bénéfice absolu -12.3/1000)
+
+Résultats en faveur d'une recommandation pour faible :
+
+      aucun résultat
+
+Résultats insuffisamment probants pour baser une recommandation :
+
+          •   résultat non concluant pour les mortalité cardiovasculaire
+
+          •   résultat non concluant pour les événements cardiovasculaires
+
+          •   résultat non concluant pour les décès coronariens
+
+          •   résultat non concluant pour les événements cardiovasculaires (définition large)
+
+Résultats en faveur d'une recommandation contre faible :
+
+      aucun résultat
+
+Résultats en faveur d'une recommandation contre forte :
+
+      aucun résultat
+
+
+
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   2
+1.2 Résumé des résultats (Summary of findings)
+
+                                                                   Effet
+Critère                                            Effet relatif                  Démonstration statistique      Qualité des preuves                      Résumé / Conclusion
+                                                                   absolu
+
+mortalité toutes causes                            0.91            -4.6/1000      nominalement significatif      élevée ⊕⊕⊕⊕                              non concluant
+(all cause death)                                  [0.85;0.99]     [-8.2;-0.7]
+crucial
+
+mortalité cardiovasculaire                         0.84            -2.9/1000      nominalement significatif      élevée ⊕⊕⊕⊕                              non concluant
+(cardiovascular deaths)                            [0.71;0.99]     [-5.2;-0.2]
+crucial
+
+événements cardiovasculaires                       0.71            -18.8/1000     statistiquement significatif   modérée ⊕⊕⊕⊝                             résultat suggéré, non formellement
+(cardiovascular events)                            [0.56;0.90]     [-28.5;-6.5]   (démontré)                     downgrading de 1 point en raison d'une   démontré
+crucial                                                                                                          hétérogénéité modérée
+
+
+décès coronariens                                  0.76            -2.1/1000      non significatif               élevée ⊕⊕⊕⊕                              non concluant
+(coronary death)                                   [0.51;1.14]     [-4.4;1.2]
+crucial
+
+événements coronariens                             0.71            -12.3/1000     statistiquement significatif   élevée ⊕⊕⊕⊕                              résultat établi
+(coronary events)                                  [0.63;0.80]     [-15.7;-8.4]   (démontré)
+crucial
+
+événements cardiovasculaires (définition           0.70            -18.8/1000     statistiquement significatif   modérée ⊕⊕⊕⊝                             résultat suggéré, non formellement
+large)                                             [0.61;0.81]     [-24.8;-       (démontré)                     downgrading de 1 point en raison d'une   démontré
+(cardiovascular events (broad))                                                                                  hétérogénéité modérée
+                                                                   11.9]
+important
+
+EI entrainant l'arrêt du traitement                0.80            -15.4/1000     non significatif               élevée ⊕⊕⊕⊕                              effet délétère exclu
+(AE leading to trt discontinuation)                [0.63;1.02]     [-29.0;1.9]
+non important
+
+diabète                                            0.99            -0.3/1000      non significatif               modérée ⊕⊕⊕⊝                             effet délétère non formellement
+(diabetes)                                         [0.74;1.32]     [-7.5;9.3]                                    downgrading de 1 point en raison d'une   exclu
+non important                                                                                                    hétérogénéité modérée
+
+
+myopathie                                          1.10            0.1/1000       non significatif               élevée ⊕⊕⊕⊕                              effet délétère non formellement
+(myopathy (CK >10 times ULN and muscle aches or    [0.47;2.59]     [-0.5;1.4]                                                                             exclu
+weakness))
+non important
+
+rhabdomyolyse                                      2.26            0.1/1000       non significatif               élevée ⊕⊕⊕⊕                              effet délétère non formellement
+(rhabdomyolysis (CK > 10 times ULN))               [0.49;10.50]    [-0.1;0.9]                                                                             exclu
+non important
+
+
+
+
+          HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                           3
+1.3 Profil d'évidence (Evidence profile)
+
+Critère                                                          ka   ROB     Het.    ind.   Imprécisionb    pub.   Effet relatif   risque de base   Effet absolu    NNTc   Qualité des preuves
+
+mortalité toutes causes                                           9     F       F      F          F          F      0.91            53.0/1000        -4.6/1000        219   high
+(all cause death)                                                                                                   [0.85;0.99]                      [-8.2;-0.7]            ⊕⊕⊕⊕
+crucial
+
+mortalité cardiovasculaire                                        6     F       F      F          M          F      0.84            18.1/1000        -2.9/1000        346   high
+(cardiovascular deaths)                                                                                             [0.71;0.99]                      [-5.2;-0.2]            ⊕⊕⊕⊕
+crucial
+
+événements cardiovasculaires                                      4     F       M      F          M          F      0.71            64.3/1000        -18.8/1000        53   moderate
+(cardiovascular events)                                                                                             [0.56;0.90]                      [-28.5;-6.5]           ⊕⊕⊕⊝
+crucial
+
+décès coronariens                                                 2     F       F      F          M          F      0.76            8.9/1000         -2.1/1000              high
+(coronary death)                                                                                                    [0.51;1.14]                      [-4.4;1.2]             ⊕⊕⊕⊕
+crucial
+
+événements coronariens                                            6     F       F      F          M          F      0.71            42.5/1000        -12.3/1000        81   high
+(coronary events)                                                                                                   [0.63;0.80]                      [-15.7;-8.4]           ⊕⊕⊕⊕
+crucial
+
+événements cardiovasculaires (définition large)                   7     F       M      F          M          F      0.70            63.1/1000        -18.8/1000        53   moderate
+(cardiovascular events (broad))                                                                                     [0.61;0.81]                      [-24.8;-11.9]          ⊕⊕⊕⊝
+important
+
+EI entrainant l'arrêt du traitement                               2    NA       F      F          M          F      0.80            78.3/1000        -15.4/1000             high
+(AE leading to trt discontinuation)                                                                                 [0.63;1.02]                      [-29.0;1.9]            ⊕⊕⊕⊕
+non important
+
+diabète                                                           3    NA       M      F          M          F      0.99            29.2/1000        -0.3/1000              moderate
+(diabetes)                                                                                                          [0.74;1.32]                      [-7.5;9.3]             ⊕⊕⊕⊝
+non important
+
+myopathie                                                         2    NA       F      F          M          F      1.10            0.9/1000         0.1/1000               high
+(myopathy (CK >10 times ULN and muscle aches or weakness))                                                          [0.47;2.59]                      [-0.5;1.4]             ⊕⊕⊕⊕
+non important
+
+rhabdomyolyse                                                     4    NA       F      F           I         F      2.26            0.1/1000         0.1/1000               high
+(rhabdomyolysis (CK > 10 times ULN))                                                                                [0.49;10.50]                     [-0.1;0.9]             ⊕⊕⊕⊕
+non important
+
+
+ F: risque faible; M: risque modéré; I: risque important
+a k: nombre d'essais; ROB: risque de biais; het.: hétérogénéité; ind.: Caractère indirect; pub.: Biais de publication;
+
+
+b non pris en compte dans la qualité des preuves
+
+
+
+
+          HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                             4
+Critère                                                             ka   ROB   Het.   ind.   Imprécisionb   pub.   Effet relatif   risque de base    Effet absolu    NNTc    Qualité des preuves
+cNNT non rapporté si résultat non significatif
+
+
+
+
+1.4 Description des essais inclus
+
+1.4.1 Description des traitements
+                             Studied
+Study                                            Control treament                                           Remarks
+                             treatment
+
+TRACE RA, 2019               Atorvastatin        Placebo
+ ISRCTN41829447              40 mg daily
+
+
+HOPE 3, 2016                 Rosuvastatin        Placebo                                                    All potentially eligible subjects underwent a 4-week run-in phase during which they
+ NCT00468923                 10 mg daily                                                                    received active treatments (both for blood-pressure lowering and for cholesterol
+                                                                                                            lowering).
+
+JUPITER, 2008                Rosuvastatin        Placebo                                                    All potentially eligible subjects underwent a 4-week run-in phase during which they
+ NCT00239681                 20 mg daily                                                                    received placebo.
+
+HPS (Diabetics,              Simvastatin         Placebo                                                    All potentially eligible subjects underwent a 4-week run-in phase during which they
+subgroup primary             40 mg daily                                                                    received placebo, followed by 4–6 weeks of 40 mg simvastatin daily.
+prevention), 2007
+
+
+ASPEN (Primary               Atorvastatin        Placebo                                                    All potentially eligible subjects underwent a 6-week run-in phase during which they
+prevention subgroup),        10 mg daily                                                                    received placebo (>=80% compliance required).
+2006
+
+
+PREVEND IT, 2004             Pravastatin         Placebo
+                             40 mg daily
+
+
+CARDS, 2004                  Atorvastatin        Placebo
+ NCT00327418                 10 mg daily
+
+
+ASCOT-LLA (Primary           Atorvastatin        Placebo
+prevention subgroup),        10 mg daily
+2003
+
+
+
+      HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                                   5
+                           Studied
+Study                                       Control treament                                                 Remarks
+                           treatment
+
+PROSPER (Primary           Pravastatin      Placebo
+prevention subgroup),      40 mg daily
+2002
+
+
+ALLHAT-LLT (Primary        Pravastatin      Usual care                                                       All ALLHAT-LLT participants were advised to follow the NCEP Step I diet. Initially,
+prevention subgroup),      40 mg daily      LDL-C lowering treatments according to the discretion of their   pravastatin participants began with a dosage of 20 mg taken each evening. After the
+2002                                        primary care physicians (vigorous cholesterol lowering therapy   first 1000 participants had been enrolled, a uniform dosage of 40 mg/d was adopted
+ NCT00000542                                was discouraged unless warranted by a change in clinical         for all participants in the pravastatin group.
+                                            circumstances).
+
+WOSCOPS, 1995              Pravastatin      Placebo
+                           40 mg daily
+
+
+KAPS, 1995                 Pravastatin      Placebo                                                          2-month placebo lead-in period and a 3-year double masked placebo controlled
+                           40 mg daily                                                                       treatment period.
+
+
+
+
+1.4.2 Description des patients
+                                                                                               Randomized
+Study                   Patients                                                                                Remarks
+                                                                                               patients
+
+TRACE RA, 2019          Patients who fulfilled the Amer-ican College of Rheumatology           1504 vs.         Exclusion criteria included known cardiovascular disease deemed to require statin
+ ISRCTN41829447         1987 criteria for Rheumatoid Arthritis (RA), and were >50 years        1498             therapy (i.e. previous episodes of confirmed Acute Coronary Syndrome (ACS),
+                        of age or had an RA disease duration of >10 years.                                      unstable angina; myocardial infarction with or without ST elevation; stable
+                                                                                                                CHD/CVD deemed to require statin therapy on clinical grounds); Diabetes;
+                                                                                                                Primary muscle disease or CK >3 x ULN; Known familial hyperlipidaemia, and
+                                                                                                                others.
+
+HOPE 3, 2016            Men 55 years of age or older and women 65 years of age or              6361 vs.         Cardiovascular risk factors included waist/hip ratio >= 0.85 in women and >= 0.90
+ NCT00468923            older who had at least one cardiovascular risk factor, and             6344             in men, history of current or recent smoking (regular tobacco use within 5 years),
+                        women 60 years or older with at least two cardiovascular risk                           low HDL-C ( HDL-C < 1.0 mmol/L in men and <1.3 mmol/L in women),
+                        factors.                                                                                dysglycemia (impaired fasting glucose, impaired glucose tolerance or
+                                                                                                                uncomplicated diabetes treated with diet only), early renal dysfunction, family
+                                                                                                                history of premature coronary heart disease in first degree relatives (men < 55
+                                                                                                                years or women <65 years). Exlusion criteria included documented clinically
+                                                                                                                manifest atherothrombotic CVD and others.
+
+JUPITER, 2008           Men 50 years of age or older and women 60 years of age or              8901 vs.         Key inclusion criteria were having hsCRP >= 2 mg/L, LDL-C < 130 mg/dL, and
+ NCT00239681            older having elevated C-reactive protein, and without history of       8901             triglycerides < 500 mg/dL, without history of myocardial infarction, stroke, arterial
+                        cardiovascular disease.
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                                        6
+                                                                                           Randomized
+Study                   Patients                                                                         Remarks
+                                                                                           patients
+                                                                                                         revascularization, or coronary risk equivalent as defined by current NCEP
+                                                                                                         guidelines.
+
+HPS (Diabetics,         Study subgroup of men and women aged about 40-80 years             1455 vs.      Inclusion criteria were men or women age about 40-80 years with high risk of CHD
+subgroup primary        with a medical history of diabetes and without prior CV disease    1457          over the next 5 years (i.e. coronary disease, occlusive disease of non-coronary
+prevention), 2007       was considered.                                                                  arteries, diabetes mellitus); no clear indications for the stuy treatments, no clear
+                                                                                                         contraindications to the study treatments (e.g. baseline plasma cholesterol <3.5
+                                                                                                         mmol/l), no other predominant medical problem.
+
+ASPEN (Primary          Study subgroup of men and women aged 40–75 years with type         959 vs. 946   Inclusion criteria were LDL cholesterol =<160mg/dl (4.1 mmol/l) and triglyceride
+prevention subgroup),   2 diabetes and LDL cholesterol levels below contemporary                         =<600mg/dl (6.8 mmol/l) at all visits. Exlusion criteria included type 1 diabetes,
+2006                    guideline targets, without previous cardiovascular disease.                      HbA1c (A1C) > 10%; active liver disease or hepatic dysfunction, creatine
+                                                                                                         phosphokinase >3x the upper limit of normal; blood pressure 160/100 mmHg; BMI
+                                                                                                         35 kg/m2 and others.
+
+PREVEND IT, 2004        Men and women aged 28 to 75 years with persistent                  433 vs. 431   Key inclusion criteria were persistent microalbuminuria (urinary albumin excretion
+                        microalbuminuria,                                                                >10 mg/L once in an early morning spot urine and 15 to 300 mg/24 hours at least
+                                                                                                         once in two 24-hour urine samples), no hypertension (RR ,160/100 mm Hg, and
+                                                                                                         not taking antihypertensive medication), and no hypercholesterolemia (total
+                                                                                                         cholesterol <8.0 or <5.0 mmol/L in case of previous myocardial infarction and not
+                                                                                                         using lipid-lowering medication).
+
+CARDS, 2004             Men and women aged 40–75 years with type 2 diabetes without        1429 vs.      Inclusion criteria were LDL-c of 4.14 mmol/Lor lower, triglycerides of 6.78 mmol/L
+NCT00327418             high concentrations of LDL-cholesterol and at least one of the     1412          or less.
+                        following: retinopathy, albuminuria, current smoking, or
+                        hypertension. Patients were ineligible if they had any past
+                        history of cardiovascular events
+
+ASCOT-LLA (Primary      Men and women aged between 40 and 79 years at                      NA vs. NA     Key inclusion criteria were hypertensive men and women aged 40 to 79 years with
+prevention subgroup),   randomisation, with either untreated or treated hypertension and                 at least 3 cardiovascular risk factors (smoking, LVH, ECG abnomalies and others),
+2003                    at least three other cardiovascular risk factors, who are not                    and a serum cholesterol at screening of 6.5 mmol/L or lower, and not currently be
+                        conventionnaly deemed dyslipidaemic and who have no history                      taking a statin or a fibrate. Exclusion criteria included previous myocardial
+                        of CHD nor previous vascular disease.                                            infarction, currently treated angina, a cerebrovascular event within the previous 3
+                                                                                                         months, fasting triglycerides higher than 4.5 mmol/L, heart failure, uncontrolled
+                                                                                                         arrhythmias and others.
+
+PROSPER (Primary        Study subgroup of men and women aged 70–82 years with risk         1585 vs.      Key inclusion criteria were risk factors for vascular disease (smoking,
+prevention subgroup),   factors for vascular disease but without pre-existing vascular     1654          hypertension, or diabetes), plasma total cholesterol of 4.0–9.0 mmol/L and
+2002                    disease (coronary, cerebral, or peripheral).                                     triglyceride concentrations less than 6.0 mmol/L.
+
+
+ALLHAT-LLT              Subgroup study of ambulatory persons aged 55 years or older,       4475 vs.      Inclusion criteria were enrollment in the antihypertensive trial and a LDL
+(Primary prevention     with a stage 1 or 2 hypertension with at least 1 additional CHD    4405          cholesterol of 120-189 mg/dL with a triglyceride level <350 mg/dL.
+subgroup), 2002         risk factor, moderately hypercholesterolemic., and without
+NCT00000542             previous cardiovascular disease.
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                               7
+                                                                                                                                                                  Randomized
+Study                     Patients                                                                                                                                                        Remarks
+                                                                                                                                                                  patients
+
+WOSCOPS, 1995             Men aged 45-64 years with raised plasma cholesterol levels and                                                                          3302 vs.                Inclusion criteria were based on LDL cholesterol levels at the second and third
+                          no history of myocardial infarction.                                                                                                    3293                    pre-enrollment visits: (1) LDL > 4.0 mmol/l at both screening visits 2 and 3, (2)
+                                                                                                                                                                                          LDL > 4.5 mmol/l at one or both of screening visits 2 and 3, (3) LDL < 6.0 mmol/l
+                                                                                                                                                                                          at one or both of screening visits 2 and 3. Exclusion criteria included history of
+                                                                                                                                                                                          treated MI, angina pectoris requiring hospitalization, congenital heart disease, and
+                                                                                                                                                                                          others.
+
+KAPS, 1995                Men subjects identified from an observational study (KIHD                                                                               224 vs. 223             Inclusion criteria were LDL-C >=4.25 mmol/L, serum total cholesterol <8.0 mmol/L,
+                          study) aged either 42, 48, 54, or 60 years.                                                                                                                     body mass index <32 kg/m, and liver enzymes (alanine aminotransferase [ALAT]
+                                                                                                                                                                                          and aspartate aminotransferase [ASAT]) not exceeding 1.5-fold the laboratory
+                                                                                                                                                                                          upper normal limit.
+
+
+
+
+                                                                                                                         Principales caractéristiques des patients
+
+
+
+
+                                                                                                                                                                                                      previous cardiovascular
+                                                                                                  smokers (current and
+
+
+
+
+                                                                                                                                                                                                      Eligibility lipid criteria
+
+
+
+
+                                                                                                                                                                                                                                                                Eligibility lipid criteria
+                                                                                                                                              median/mean HDL-c
+                                                                                                                          median/mean LDL-c
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                               Previous stroke (%)
+                                                                                                                                                                                                                                   Eligibility other risk
+                                Median/mean age
+
+
+
+
+                                                                               hypertensive (%)
+
+
+
+
+                                                                                                                                                                                                                                                                                             dyslipidemia (%)
+
+                                                                                                                                                                                                                                                                                                                Previous MI (%)
+                                                                                                                                                                                                                                                                total cholesterol
+                                                                                                                                                                      cholesterol total
+
+
+
+
+                                                                                                                                                                                                      LDL-c (mmol/L)
+                                                                                                                                                                      median/mean
+                                                               diabetics (%)
+
+
+
+
+                                                                                                  former) (%)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                  Angina (%)
+                                                  female (%)
+
+
+
+
+                                                                                                                                                                                                      event (%)
+                                                                                                                          (mmol/L)
+
+
+
+
+                                                                                                                                              (mmol/L)
+
+
+
+
+                                                                                                                                                                      (mmol/L)
+
+
+
+
+                                                                                                                                                                                                                                                                (mmol/L)
+                                (years)
+
+
+
+
+                                                                                                                                                                                                                                   factor
+Essai
+
+
+
+
+                                                                                                                                                                                          BMI
+TRACE RA, 2019                  61.0              74.2         0.0             22.7               60.0                    3.2/3.2             1.56/1.52               5.4/5.3             26.4/26.8   0.0          NA              No                           NA
+
+HOPE 3, 2016                    65.7              46.2         5.8             37.9               27.7                    3.3                 1.2                     5.2                 27.1        0.0          NA              Yes (at least 1 additional   NA
+                                                                                                                                                                                                                                   risk factor)
+
+JUPITER, 2008                   66.0              38.2         NA              57.3               15.8                    2.8/2.8             1.3/1.3                 3.0/3.0             28.3 /      0.0          <3.3            Yes                          NA
+                                                                                                                                                                                          28.4
+
+HPS (Diabetics, subgroup        NA                NA           NA              NA                 NA                      NA                  NA                      NA                  NA          NA           NA              No                           >=3.5
+primary prevention), 2007
+
+ASPEN (Primary prevention       60.5/60.4         37.7         100             52.3               13.2                    2.9/2.9             1.2/1.2                 5.0/5.0             28.9/28.8   0.0          =<4.1           No                           NA
+subgroup), 2006
+
+PREVEND IT, 2004                52.1/50.5         65.0         2.5             NA                 39.9                    4.1/4.0             1.0/1.0                 5.8/5.8             26.4/26.4   3.4          NA              No                           <8.0
+
+        HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                                                                                                                                                                           8
+                                                                                                                                                                                                      previous cardiovascular
+                                                                                                   smokers (current and
+
+
+
+
+                                                                                                                                                                                                      Eligibility lipid criteria
+
+
+
+
+                                                                                                                                                                                                                                                                                    Eligibility lipid criteria
+                                                                                                                                              median/mean HDL-c
+                                                                                                                          median/mean LDL-c
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                   Previous stroke (%)
+                                                                                                                                                                                                                                   Eligibility other risk
+                                 Median/mean age
+
+
+
+
+                                                                                hypertensive (%)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                 dyslipidemia (%)
+
+                                                                                                                                                                                                                                                                                                                                    Previous MI (%)
+                                                                                                                                                                                                                                                                                    total cholesterol
+                                                                                                                                                                    cholesterol total
+
+
+
+
+                                                                                                                                                                                                      LDL-c (mmol/L)
+                                                                                                                                                                    median/mean
+                                                                diabetics (%)
+
+
+
+
+                                                                                                   former) (%)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                      Angina (%)
+                                                   female (%)
+
+
+
+
+                                                                                                                                                                                                      event (%)
+                                                                                                                          (mmol/L)
+
+
+
+
+                                                                                                                                              (mmol/L)
+
+
+
+
+                                                                                                                                                                    (mmol/L)
+
+
+
+
+                                                                                                                                                                                                                                                                                    (mmol/L)
+                                 (years)
+
+
+
+
+                                                                                                                                                                                                                                   factor
+ Essai
+
+
+
+
+                                                                                                                                                                                          BMI
+CARDS, 2004                      61.5/61.8         32           100.0           84.0               65.3                   3.04/3.02           1.39/1.42             5.36/5.35             28.7/28.8   0.0          =<4.1           Yes (diabetes and at                             NA
+                                                                                                                                                                                                                                   least 1 additional risk
+                                                                                                                                                                                                                                   factor)
+
+ASCOT-LLA (Primary               NA                NA           NA              NA                 NA                     NA                  NA                    NA                    NA          NA           NA              Yes (HTA and 3 at least 3                        NA
+prevention subgroup), 2003                                                                                                                                                                                                         additional risk factors)
+
+PROSPER (Primary                 NA                NA           NA              NA                 NA                     NA                  NA                    NA                    NA          0.0          NA              Yes (at least 1)                                 4.0-
+prevention subgroup), 2002                                                                                                                                                                                                                                                          9.0
+
+ALLHAT-LLT (Primary              NA                NA           NA              NA                 NA                     3.8/3.8             1.2/1.2               NA                    NA          0.0          3.1-            Yes (HTA and 1                                   NA
+prevention subgroup), 2002                                                                                                                                                                                         4.9             additional risk factor)
+
+WOSCOPS, 1995                    55.2              0.0          1.0             15.7               78.4                   4.9                 1.1                   7.0                   26.0        5.0          4.0-            No                                               NA
+                                                                                                                                                                                                                   6.0
+
+KAPS, 1995                       57.3/57.5         0.0          2.5             33.1               70.0                   4.9/4.9             1.2/1.2               6.7/6.7               =<32        7.6          >=4.3           No                                               <8.0
+
+
+
+
+1.4.3 Description méthode
+                                                                                                                                                                  Follow-
+                                                                                                                                                                                        Risk of
+Study                  Primary endpoint                                                    Blindness                       Localisation                           up                              Sponsor                                                   Remarks
+                                                                                                                                                                                        biais
+                                                                                                                                                                  duration
+
+TRACE RA, 2019         Major vascular events defined as                                    Double-                         UK (102                                2.5                   low       Arthritis Research                                        The unexpectedly low event rate and resulting
+  ISRCTN41829447       nonfatal MI, nonfatal presumed                                      blind.                          rheumatology                           years.                          UK, the British                                           limited statistical power to detect an effect during
+                       ischemic stroke, transient ischemic                                                                 units).                                                                Heart Foundation,                                         the planned 5 years of follow up led to premature
+                       attack (TIA), any coronary or non-                                                                                                                                         Pfizer UK.                                                termination of the trial.
+                       -coronary revascularization, or
+                       cardiovascular death.
+
+HOPE 3, 2016           Two coprimary outcomes: a                                           Double-                         21 countries (UK,                      5.6                   low       Canadian Institutes                                       2x2 factorial design with
+  NCT00468923          composite of death from                                             blind.                          Canada, Russia.                        years                           of Health Research                                        rosuvastatin/rosuvastatin-placebo and
+                       cardiovascular causes, nonfatal MI,                                                                 and others).                                                           and AstraZeneca.                                          cand;HCTZ/cand;HCTZ-placebo. For both
+                       or nonfatal stroke, and a composite                                                                                                                                                                                                  treatment comparisons, the first co-primary
+         HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                                                                                                                                                                                              9
+                                                                                            Follow-
+                                                                                                       Risk of
+Study               Primary endpoint                       Blindness   Localisation         up                    Sponsor                Remarks
+                                                                                                       biais
+                                                                                            duration
+                    of death from cardiovascular                                                                                         outcome will be judged to be statistically
+                    causes, nonfatal MI, or nonfatal                                                                                     significant if the treatment test p-value is <=0.04.
+                    stroke, and resuscitated cardiac                                                                                     For the second co-primary outcome, an adjusted
+                    arrest, HF, revascularisation.                                                                                       p-value of <=0.0228 will be used. The p-values for
+                                                                                                                                         these two co-primary outcomes are adjusted for
+                                                                                                                                         an assumed 70% overlap between these two
+                                                                                                                                         composite outcomes and were calculated via
+                                                                                                                                         simulation.
+
+JUPITER, 2008       Occurrence of a first major            Double-     26 countries (UK,    1.9 year   low        AstraZeneca.
+NCT00239681         cardiovascular event, defined as       blind       US, Germany,
+                    nonfatal myocardial infarction,                    Canada and
+                    nonfatal stroke, hospitalization for               others).
+                    unstable angina, an arterial
+                    revascularization procedure, or
+                    confirmed death from
+                    cardiovascular causes.
+
+HPS (Diabetics,     First major vascular events defined    Double-     UK (69 hospitals).   4.8        some       UK Medical             2x2 factorial design with simvastatin/placebo-
+subgroup primary    as major coronary events (nonfatal     blind.                           years.     concerns   Research Council       simvastatin and vitamins/placebo-vitamins.
+prevention), 2007   myocardial infarction or death from                                                           and the British
+                    coronary disease), strokes of any                                                             Heart Foundation.
+                    type, and coronary or non-coronary
+                    revascularization.
+
+ASPEN (Primary      Time to first occurrence of a          Double-     14 countries         4.0        some       Pfizer.
+prevention          composite endpoint of CV death         blind.      (Australia,          years.     concerns
+subgroup), 2006     (fatal MI/stroke, sudden cardiac                   Canada, Europe,
+                    death, HF, or arrhythmic nonsudden                 New Zealand,
+                    CV death), nonfatal/silent MI,                     South Africa, US
+                    nonfatal stroke,recanalization,                    and others).
+                    bypass, resuscitated cardiac arrest,
+                    or unstable angina.
+
+PREVEND IT,         Combined incidence of                  Double-     The Netherlands.     3.8        low        Dutch Kidney           2x2 factorial design with fosinopril/fosinopril-
+2004                cardiovascular mortality and           blind.                           years.                Foundation, Bristol-   placebo and pravastatin/pravastatin-placebo.
+                    hospitalization for cardiovascular                                                            Myers Squibb.          Cardiovascular hospitalization was defined as
+                    morbidity.                                                                                                           hospitalization for documented (1) nonfatal
+                                                                                                                                         myocardial infarction or myocardial ischemia, (2)
+                                                                                                                                         heart failure, (3) peripheral vascular disease,
+                                                                                                                                         and/or (4) cerebrovascular accident.
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                               10
+                                                                                            Follow-
+                                                                                                       Risk of
+Study              Primary endpoint                        Blindness   Localisation         up                    Sponsor               Remarks
+                                                                                                       biais
+                                                                                            duration
+
+CARDS, 2004        acute coronary heart disease event      Double-     UK and Ireland       3.9        low        UK Department of      Pre-planned interim analyses when 25%, 50%,
+NCT00327418        (myocardial infarction including        blind.      (132 centers).       years.                Health, Diabetes      and 75% of the total anticipated primary endpoints
+                   silent infarction, unstable angina,                                                            UK, and Pfizer.       had accrued (asymmetric (Peto-Haybittle) type
+                   acute coronary heart disease death,                                                                                  rule). Termination if a significant difference
+                   resuscitated cardiac arrest),                                                                                        emerged in favour of atorvastatin (at p<0.0005
+                   coronary revascularisation, or                                                                                       one-sided, p<0.001 two-sided at any analysis) or
+                   stroke.                                                                                                              in favour of placebo (at p<0.005, 0.1, and 0.2 one-
+                                                                                                                                        sided, for the three interim analyses, respectively).
+
+ASCOT-LLA          Nonfatal myocardial infarction          Open-       UK, Ireland and      3.3        some       Pfizer Inc.           Significance treshold was 0.01.
+(Primary           (including silent myocardial            label.      Scandinavia.         years.     concerns
+prevention         infarction) and fatal coronary heart
+subgroup), 2003    disease (CHD).
+
+
+PROSPER            Combined endpoint of definite or        Double-     Scotland, Ireland,   3.2        low        Bristol-Myers
+(Primary           suspect death from coronary heart       blind.      and the              years.                Squibb, USA.
+prevention         disease, non-fatal myocardial                       Netherlands.
+subgroup), 2002    infarction, and fatal or non-fatal
+                   stroke.
+
+ALLHAT-LLT         All-cause mortality.                    Open-       USA, Puerto Rico,    4.8        some       The National Heart,
+(Primary                                                   label.      Canada, US           years      concerns   Lung, and Blood
+prevention                                                             Virgin Islands.                            Institute.
+subgroup), 2002
+NCT00000542
+
+WOSCOPS, 1995      Coronary events (CHD death,             Double-     Scotland.            4.9        low        The Bristol-Myers
+                   nonfatal MI).                           blind.                           years.                Squibb
+                                                                                                                  Pharmaceutical
+                                                                                                                  Research Institute.
+
+KAPS, 1995         Rate of carotid atherosclerotic         Double-     Finland.             3.0        high       The Academy of        2-month placebo lead-in/dietary advice period.
+                   progression, measured as the linear     blind.                           years.                Finland and the
+                   slope over annual ultrasound                                                                   Bristol-Myers
+                   examinations in the average of the                                                             Squibb
+                   maximum carotid intima-media                                                                   Pharmaceutical
+                   thickness (IMT) of the far wall of up                                                          Research Institute.
+                   to four arterial segments.
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                              11
+1.4.4 Risque de biais des essais
+
+
+
+
+                                     Bias due to            Bias due to deviation from         Bias due to        Bias due to outcome   Bias due to selection of
+ Study                                                                                                                                                             Overall
+                                     randomisation          intented intervention              missing data       measurement           reported result
+
+ TRACE RA, 2019                      Low                    Low                                Low                Low                   Low                        Low
+
+ HOPE 3, 2016                        Low                    Low                                Low                Low                   Low                        Low
+
+ JUPITER, 2008                       Low                    Low                                Low                Low                   Low                        Low
+
+ HPS (Diabetics, subgroup primary    Low                    Low                                Low                Low                   Some concerns              Some
+ prevention), 2007                                                                                                                                                 concerns
+
+ ASPEN (Primary prevention           Some concerns          Low                                Low                Low                   Low                        Some
+ subgroup), 2006                                                                                                                                                   concerns
+
+ PREVEND IT, 2004                    Low                    Low                                Low                Low                   Low                        Low
+
+ CARDS, 2004                         Low                    Low                                Low                Low                   Low                        Low
+
+ ASCOT-LLA (Primary prevention       Some concerns          Some concerns                      Low                Low                   Low                        Some
+ subgroup), 2003                                                                                                                                                   concerns
+
+ PROSPER (Primary prevention         Low                    Low                                Low                Low                   Low                        Low
+ subgroup), 2002
+
+ ALLHAT-LLT (Primary prevention      Some concerns          Some concerns                      Low                Low                   Low                        Some
+ subgroup), 2002                                                                                                                                                   concerns
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                  12
+                                    Bias due to            Bias due to deviation from         Bias due to        Bias due to outcome   Bias due to selection of
+Study                                                                                                                                                             Overall
+                                    randomisation          intented intervention              missing data       measurement           reported result
+
+WOSCOPS, 1995                       Low                    Low                                Low                Low                   Low                        Low
+
+KAPS, 1995                          Low                    High                               Low                Low                   Low                        High
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                   13
+1.5 Résultats des méta-analyses (forest plots)
+
+1.5.1 mortalité toutes causes
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   14
+1.5.2 mortalité cardiovasculaire
+
+
+
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   15
+1.5.3 événements cardiovasculaires
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   16
+1.5.4 décès coronariens
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   17
+1.5.5 événements coronariens
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   18
+1.5.6 événements cardiovasculaires (définition large)
+
+
+
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   19
+1.5.7 EI entrainant l'arrêt du traitement
+
+
+
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   20
+1.5.8 diabète
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   21
+1.5.9 myopathie
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   22
+1.5.10 rhabdomyolyse
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   23
+1.6 Références
+
+TRACE RA, 2019
+     Kitas GD. A Multicenter, Randomized, Placebo-Controlled Trial of Atorvastatin for the Primary Prevention of Cardiovascular Events in Patients With Rheumatoid
+     Arthritis.. Arthritis Rheumatol 2019 Sep;71(9):1437-1449.. PMID:30983166 DOI:10.1002/art.40892
+
+HOPE 3, 2016
+     Bosch J. Lowering cholesterol, blood pressure, or both to prevent cardiovascular events: results of 8.7 years of follow-up of Heart Outcomes Evaluation Prevention
+     (HOPE)-3 study participants.. Eur Heart J 2021 Aug 17;42(31):2995-3007.. PMID:33963372 DOI:10.1093/eurheartj/ehab225
+     Bosch J. Antihypertensives and Statin Therapy for Primary Stroke Prevention: A Secondary Analysis of the HOPE-3 Trial.. Stroke 2021 Aug;52(8):2494-2501..
+     PMID:33985364 DOI:10.1161/STROKEAHA.120.030790
+     Yusuf S. Cholesterol Lowering in Intermediate-Risk Persons without Cardiovascular Disease.. N. Engl. J. Med. 2016; 374:2021-31. PMID:27040132
+     DOI:10.1056/NEJMoa1600176
+
+JUPITER, 2008
+     Ridker PM. Rosuvastatin to prevent vascular events in men and women with elevated C-reactive protein.. N. Engl. J. Med. 2008; 359:2195-207. PMID:18997196
+     DOI:10.1056/NEJMoa0807646
+     Ridker PM et al. Rosuvastatin in the Primary Prevention of Cardiovascular Disease Among Patients With Low Levels of Low-Density Lipoprotein Cholesterol and
+     Elevated High-Sensitivity C-Reactive Protein.. Circulation. PMID:14609996 DOI:10.1161/01.CIR.0000100688.17280.E6
+
+HPS (Diabetics, subgroup primary prevention), 2007
+     Heart Protection Study Collaborative Group. MRC/BHF Heart Protection Study of cholesterol-lowering with simvastatin in 5963 people with diabetes: a randomised
+     placebo-controlled trial.. The Lancet. PMID:12814710 DOI:10.1016/S0140-6736(03)13636-7
+
+ASPEN (Primary prevention subgroup), 2006
+     Knopp RH. Efficacy and safety of atorvastatin in the prevention of cardiovascular end points in subjects with type 2 diabetes: the Atorvastatin Study for Prevention of
+     Coronary Heart Disease Endpoints in non-insulin-dependent diabetes mellitus (ASPEN).. Diabetes Care 2006 Jul;29(7):1478-85.. PMID:16801565 DOI:10.2337/dc05-
+     2415.
+
+PREVEND IT, 2004
+     Asselbergs. Effects of fosinopril and pravastatin on cardiovascular events in subjects with microalbuminuria.. Circulation 2004; 110:2809-16. PMID:15492322
+     DOI:10.1161/01.CIR.0000146378.65439.7A
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                               24
+     Diercks GF et al. Rationale, design, and baseline characteristics of a trial of prevention of cardiovascular and renal disease with fosinopril and pravastatin in
+     nonhypertensive, nonhypercholesterolemic subjects with microalbuminuria (the prevention of REnal and vascular E.. American Journal of Cardiology.
+     PMID:10980214 DOI:10.1016/S0002-9149(00)01042-0
+
+CARDS, 2004
+     Colhoun. Effects of atorvastatin on kidney outcomes and cardiovascular disease in patients with diabetes: an analysis from the Collaborative Atorvastatin Diabetes
+     Study (CARDS).. Am J Kidney Dis 2009; 54:810-9. PMID:19540640 DOI:10.1053/j.ajkd.2009.03.022
+     anonymous. Design of the Collaborative AtoRvastatin Diabetes Study (CARDS) in patients with Type 2 diabetes.. . DOI:
+     Colhoun HM, Betteridge DJ, Durrington PN, Hitman GA, Neil HA, Livingstone SJ, Thomason MJ, Mackness MI, Charlton-Menys V, Fuller JH. Primary prevention of
+     cardiovascular disease with atorvastatin in type 2 diabetes in the Collaborative Atorvastatin Diabetes Study (CARDS): multicentre randomised placebo-controlled trial..
+     Lancet 2004 Aug 21;364:685-96. PMID:15325833 DOI:
+     Neil HAW. Analysis of efficacy and safety in patients aged 65-75 years at randomization: Collaborative Atorvastatin Diabetes Study (CARDS).. Diabetes Care. 2006
+     Nov;29(11):2378-84.. PMID:17065671 DOI:doi: 10.2337/dc06-0872.
+
+ASCOT-LLA (Primary prevention subgroup), 2003
+     Sever PS. Rationale, design, methods and baseline demography of participants of the Anglo-Scandinavian Cardiac Outcomes Trial. ASCOT investigators.. J Hypertens
+     2001 Jun;19(6):1139-47.. PMID:11403364 DOI:10.1097/00004872-200106000-00020
+     Sever PS, Dahlof B, Poulter NR, Wedel H, Beevers G, Caulfield M, Collins R, Kjeldsen SE, Kristinsson A, McInnes GT, Mehlsen J, Nieminen M, O'Brien E, Ostergren J,.
+     Prevention of coronary and stroke events with atorvastatin in hypertensive patients who have average or lower-than-average cholesterol concentrations, in the Anglo-
+     Scandinavian Cardiac Outcomes Trial--Lipid Lowering Arm (ASCOT-LLA): a multicentre randomis.. Lancet 2003; 361:1149-58. PMID:12686036 DOI:
+
+PROSPER (Primary prevention subgroup), 2002
+     Shepherd J. Pravastatin in elderly individuals at risk of vascular disease (PROSPER): a randomised controlled trial.. Lancet 2002 Nov 23;360(9346):1623-30..
+     PMID:12457784 DOI:10.1016/s0140-6736(02)11600-x
+     Shepherd J et al. The design of a prospective study of pravastatin in the elderly at risk (PROSPER).. American Journal of Cardiology. PMID:10569329
+     DOI:10.1016/S0002-9149(99)00533-0
+
+ALLHAT-LLT (Primary prevention subgroup), 2002
+     ALLHAT Collaborative Research Group. Major outcomes in moderately hypercholesterolemic, hypertensive patients randomized to pravastatin vs usual care: The
+     Antihypertensive and Lipid-Lowering Treatment to Prevent Heart Attack Trial (ALLHAT-LLT).. JAMA 2002; 288:2998-3007. PMID:12479764
+     DOI:10.1001/jama.288.23.2998
+     Davis BR. Rationale and design for the Antihypertensive and Lipid Lowering Treatment to Prevent Heart Attack Trial (ALLHAT). ALLHAT Research Group.. Am J
+     Hypertens 1996 Apr;9(4 Pt 1):342-60.. PMID:8722437 DOI:10.1016/0895-7061(96)00037-4
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                   25
+     Han BH et al. Effect of Statin Treatment vs Usual Care on Primary Cardiovascular Prevention Among Older Adults: The ALLHAT-LLT Randomized Clinical Trial.. JAMA
+     Intern Med. PMID:28531241 DOI:10.1001/jamainternmed.2017.1442
+
+WOSCOPS, 1995
+     Freeman DJ et al. Pravastatin and the Development of Diabetes Mellitus .. Circulation. PMID:11157685 DOI:10.1161/01.CIR.103.3.357
+     Shepherd J. Prevention of coronary heart disease with pravastatin in men with hypercholesterolemia. West of Scotland Coronary Prevention Study Group.. N Engl J
+     Med 1995 Nov 16;333(20):1301-7.. PMID:7566020 DOI:10.1056/NEJM199511163332001
+     The West of Scotland Coronary Prevention Study Group. A coronary primary prevention study of Scottish men aged 45-64 years: trial design.. J Clin Epidemiol 1992
+     Aug;45(8):849-60.. PMID:1624967 DOI:10.1016/0895-4356(92)90068-x
+
+KAPS, 1995
+     Salonen R. Kuopio Atherosclerosis Prevention Study (KAPS). A population-based primary preventive trial of the effect of LDL lowering on atherosclerotic progression in
+     carotid and femoral arteries.. Circulation 1995 Oct 1;92(7):1758-64.. PMID:7671358 DOI:10.1161/01.cir.92.7.1758
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                              26
+2 Pico n°128 - prévention primaire - atorvastatine versus témoin
+
+2.1 Interprétation
+
+Résultats en faveur d'une recommandation pour forte :
+
+      aucun résultat
+
+Résultats en faveur d'une recommandation pour faible :
+
+      aucun résultat
+
+Résultats insuffisamment probants pour baser une recommandation :
+
+          •    résultat non concluant pour les mortalité toutes causes
+
+          •    résultat non concluant pour les mortalité cardiovasculaire
+
+          •    résultat non concluant pour les événements cardiovasculaires
+
+          •    résultat non concluant pour les décès coronariens
+
+          •    résultat non concluant pour les événements coronariens
+
+          •    résultat non concluant pour les événements cardiovasculaires (définition large)
+
+Résultats en faveur d'une recommandation contre faible :
+
+      aucun résultat
+
+Résultats en faveur d'une recommandation contre forte :
+
+      aucun résultat
+
+
+
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   27
+2.2 Résumé des résultats (Summary of findings)
+
+                                                                         Effet          Démonstration
+Critère                                                  Effet relatif                                        Qualité des preuves                                     Résumé / Conclusion
+                                                                         absolu         statistique
+
+mortalité toutes causes                                  0.85            -5.9/1000      non significatif      élevée ⊕⊕⊕⊕                                             non concluant
+(all cause death)                                        [0.67;1.08]     [-13.0;3.3]
+crucial
+
+mortalité cardiovasculaire                               0.89            -1.8/1000      non significatif      élevée ⊕⊕⊕⊕                                             non concluant
+(cardiovascular deaths)                                  [0.58;1.37]     [-7.1;6.3]
+crucial
+
+événements cardiovasculaires                             0.61            -27.3/1000     nominalement          élevée ⊕⊕⊕⊕                                             non concluant
+(cardiovascular events)                                  [0.45;0.85]     [-39.3;-       significatif
+crucial                                                                  10.7]
+
+décès coronariens                                        1.33            0.7/1000       non significatif      élevée ⊕⊕⊕⊕                                             non concluant
+(coronary death)                                         [0.30;5.95]     [-1.4;9.9]
+crucial
+
+événements coronariens                                   0.62            -9.0/1000      nominalement          modérée ⊕⊕⊕⊝                                            non concluant
+(coronary events)                                        [0.50;0.76]     [-11.7;-5.6]   significatif          downgrading de 1 point en raison d'un risque de biais
+crucial                                                                                                       modéré
+
+
+événements cardiovasculaires (définition large)          0.75            -18.2/1000     non significatif      modérée ⊕⊕⊕⊝                                            non concluant
+(cardiovascular events (broad))                          [0.55;1.03]     [-33.1;2.1]                          downgrading de 1 point en raison d'une hétérogénéité
+important                                                                                                     modérée
+
+
+EI entrainant l'arrêt du traitement                      0.82            -18.9/1000     non significatif      élevée ⊕⊕⊕⊕                                             effet délétère exclu
+(AE leading to trt discontinuation)                      [0.63;1.05]     [-37.6;5.2]
+non important
+
+myopathie                                                0.99            0.0/1000       non significatif      élevée ⊕⊕⊕⊕                                             effet délétère non formellement
+(myopathy (CK >10 times ULN and muscle aches or          [0.06;15.81]    [-0.7;10.4]                                                                                  exclu
+weakness))
+non important
+
+rhabdomyolyse                                            0.99            0.0/1000       non significatif      élevée ⊕⊕⊕⊕                                             effet délétère non formellement
+(rhabdomyolysis (CK > 10 times ULN))                     [0.06;15.87]    [0.0;0.0]                                                                                    exclu
+non important
+
+
+
+
+          HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                                    28
+2.3 Profil d'évidence (Evidence profile)
+
+Critère                                                             ka   ROB     Het.   ind.   Imprécisionb    pub.   Effet relatif   risque de base   Effet absolu    NNTc   Qualité des preuves
+
+mortalité toutes causes                                             3     F       F      F          M          F      0.85            39.8/1000        -5.9/1000              high
+(all cause death)                                                                                                     [0.67;1.08]                      [-13.0;3.3]            ⊕⊕⊕⊕
+crucial
+
+mortalité cardiovasculaire                                          3     F       F      F          M          F      0.89            16.8/1000        -1.8/1000              high
+(cardiovascular deaths)                                                                                               [0.58;1.37]                      [-7.1;6.3]             ⊕⊕⊕⊕
+crucial
+
+événements cardiovasculaires                                        1     F       F      F          M          F      0.61            70.9/1000        -27.3/1000        37   high
+(cardiovascular events)                                                                                               [0.45;0.85]                      [-39.3;-10.7]          ⊕⊕⊕⊕
+crucial
+
+décès coronariens                                                   1     F       F      F           I         F      1.33            2.0/1000         0.7/1000               high
+(coronary death)                                                                                                      [0.30;5.95]                      [-1.4;9.9]             ⊕⊕⊕⊕
+crucial
+
+événements coronariens                                              3     M       F      F           F         F      0.62            23.3/1000        -9.0/1000        112   moderate
+(coronary events)                                                                                                     [0.50;0.76]                      [-11.7;-5.6]           ⊕⊕⊕⊝
+crucial
+
+événements cardiovasculaires (définition large)                     3     F       M      F          M          F      0.75            73.9/1000        -18.2/1000             moderate
+(cardiovascular events (broad))                                                                                       [0.55;1.03]                      [-33.1;2.1]            ⊕⊕⊕⊝
+important
+
+EI entrainant l'arrêt du traitement                                 1    NA       F      F          M          F      0.82            102.7/1000       -18.9/1000             high
+(AE leading to trt discontinuation)                                                                                   [0.63;1.05]                      [-37.6;5.2]            ⊕⊕⊕⊕
+non important
+
+myopathie                                                           1    NA       F      F          M          F      0.99            0.7/1000         0.0/1000               high
+(myopathy (CK >10 times ULN and muscle aches or weakness))                                                            [0.06;15.81]                     [-0.7;10.4]            ⊕⊕⊕⊕
+non important
+
+rhabdomyolyse                                                       2    NA       F      F          M          F      0.99            0.0/1000         0.0/1000               high
+(rhabdomyolysis (CK > 10 times ULN))                                                                                  [0.06;15.87]                     [0.0;0.0]              ⊕⊕⊕⊕
+non important
+
+
+ F: risque faible; M: risque modéré; I: risque important
+a
+    k: nombre d'essais; ROB: risque de biais; het.: hétérogénéité; ind.: Caractère indirect; pub.: Biais de publication;
+b non pris en compte dans la qualité des preuves
+
+
+cNNT non rapporté si résultat non significatif
+
+
+
+
+          HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                              29
+2.4 Description des essais inclus
+
+2.4.1 Description des traitements
+                                             Studied             Control
+Study                                                                              Remarks
+                                             treatment           treament
+
+TRACE RA, 2019                               Atorvastatin        Placebo
+ ISRCTN41829447                              40 mg daily
+
+
+ASPEN (Primary prevention subgroup),         Atorvastatin        Placebo           All potentially eligible subjects underwent a 6-week run-in phase during which they received placebo
+2006                                         10 mg daily                           (>=80% compliance required).
+
+
+CARDS, 2004                                  Atorvastatin        Placebo
+ NCT00327418                                 10 mg daily
+
+
+ASCOT-LLA (Primary prevention                Atorvastatin        Placebo
+subgroup), 2003                              10 mg daily
+
+
+
+
+2.4.2 Description des patients
+                                                                                         Randomized
+Study                   Patients                                                                          Remarks
+                                                                                         patients
+
+TRACE RA, 2019          Patients who fulfilled the Amer-ican College of Rheumatology     1504 vs. 1498    Exclusion criteria included known cardiovascular disease deemed to require statin
+ ISRCTN41829447         1987 criteria for Rheumatoid Arthritis (RA), and were >50                         therapy (i.e. previous episodes of confirmed Acute Coronary Syndrome (ACS),
+                        years of age or had an RA disease duration of >10 years.                          unstable angina; myocardial infarction with or without ST elevation; stable
+                                                                                                          CHD/CVD deemed to require statin therapy on clinical grounds); Diabetes; Primary
+                                                                                                          muscle disease or CK >3 x ULN; Known familial hyperlipidaemia, and others.
+
+ASPEN (Primary          Study subgroup of men and women aged 40–75 years with            959 vs. 946      Inclusion criteria were LDL cholesterol =<160mg/dl (4.1 mmol/l) and triglyceride
+prevention subgroup),   type 2 diabetes and LDL cholesterol levels below                                  =<600mg/dl (6.8 mmol/l) at all visits. Exlusion criteria included type 1 diabetes,
+2006                    contemporary guideline targets, without previous                                  HbA1c (A1C) > 10%; active liver disease or hepatic dysfunction, creatine
+                        cardiovascular disease.                                                           phosphokinase >3x the upper limit of normal; blood pressure 160/100 mmHg; BMI
+                                                                                                          35 kg/m2 and others.
+
+CARDS, 2004             Men and women aged 40–75 years with type 2 diabetes              1429 vs. 1412    Inclusion criteria were LDL-c of 4.14 mmol/Lor lower, triglycerides of 6.78 mmol/L or
+ NCT00327418            without high concentrations of LDL-cholesterol and at least                       less.
+                        one of the following: retinopathy, albuminuria, current
+                        smoking, or hypertension. Patients were ineligible if they had
+                        any past history of cardiovascular events
+
+
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                                   30
+                                                                                                                                                             Randomized
+Study                      Patients                                                                                                                                                    Remarks
+                                                                                                                                                             patients
+
+ASCOT-LLA (Primary         Men and women aged between 40 and 79 years at                                                                                     NA vs. NA                 Key inclusion criteria were hypertensive men and women aged 40 to 79 years with
+prevention subgroup),      randomisation, with either untreated or treated hypertension                                                                                                at least 3 cardiovascular risk factors (smoking, LVH, ECG abnomalies and others),
+2003                       and at least three other cardiovascular risk factors, who are                                                                                               and a serum cholesterol at screening of 6.5 mmol/L or lower, and not currently be
+                           not conventionnaly deemed dyslipidaemic and who have no                                                                                                     taking a statin or a fibrate. Exclusion criteria included previous myocardial infarction,
+                           history of CHD nor previous vascular disease.                                                                                                               currently treated angina, a cerebrovascular event within the previous 3 months,
+                                                                                                                                                                                       fasting triglycerides higher than 4.5 mmol/L, heart failure, uncontrolled arrhythmias
+                                                                                                                                                                                       and others.
+
+
+
+                                                                                                                     Principales caractéristiques des patients
+
+
+
+
+                                                                                                                                                                                                      previous cardiovascular
+                                                                                                    smokers (current and
+
+
+
+
+                                                                                                                                                                                                      Eligibility lipid criteria
+
+
+
+
+                                                                                                                                                                                                                                                                  Eligibility lipid criteria
+                                                                                                                                               median/mean HDL-c
+                                                                                                                           median/mean LDL-c
+
+
+
+
+                                                                                                                                                                                                                                                                                                                              Previous stroke (%)
+                                                                                                                                                                                                                                   Eligibility other risk
+                                  Median/mean age
+
+
+
+
+                                                                                 hypertensive (%)
+
+
+
+
+                                                                                                                                                                                                                                                                  dyslipidemia (%)
+
+                                                                                                                                                                                                                                                                                               Previous MI (%)
+                                                                                                                                                                                                                                                                  total cholesterol
+                                                                                                                                                                   cholesterol total
+
+
+
+
+                                                                                                                                                                                                      LDL-c (mmol/L)
+                                                                                                                                                                   median/mean
+                                                                 diabetics (%)
+
+
+
+
+                                                                                                    former) (%)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                 Angina (%)
+                                                    female (%)
+
+
+
+
+                                                                                                                                                                                                      event (%)
+                                                                                                                           (mmol/L)
+
+
+
+
+                                                                                                                                               (mmol/L)
+
+
+
+
+                                                                                                                                                                   (mmol/L)
+
+
+
+
+                                                                                                                                                                                                                                                                  (mmol/L)
+                                  (years)
+
+
+
+
+                                                                                                                                                                                                                                   factor
+Essai
+
+
+
+
+                                                                                                                                                                                         BMI
+TRACE RA, 2019                    61.0              74.2         0.0             22.7               60.0                   3.2/3.2             1.56/1.52           5.4/5.3               26.4/26.8    0.0          NA              No                             NA
+
+ASPEN (Primary prevention         60.5/60.4         37.7         100             52.3               13.2                   2.9/2.9             1.2/1.2             5.0/5.0               28.9/28.8    0.0          =<4.1           No                             NA
+subgroup), 2006
+
+CARDS, 2004                       61.5/61.8         32           100.0           84.0               65.3                   3.04/3.02           1.39/1.42           5.36/5.35             28.7/28.8    0.0          =<4.1           Yes (diabetes and at least 1   NA
+                                                                                                                                                                                                                                   additional risk factor)
+
+ASCOT-LLA (Primary                NA                NA           NA              NA                 NA                     NA                  NA                  NA                    NA           NA           NA              Yes (HTA and 3 at least 3      NA
+prevention subgroup), 2003                                                                                                                                                                                                         additional risk factors)
+
+
+
+
+        HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                                                                                                                                                       31
+2.4.3 Description méthode
+                                                                                                  Follow-
+                                                                                                             Risk of
+Study               Primary endpoint                            Blindness   Localisation          up                     Sponsor             Remarks
+                                                                                                             biais
+                                                                                                  duration
+
+TRACE RA, 2019      Major vascular events defined as            Double-     UK (102               2.5        low         Arthritis           The unexpectedly low event rate and resulting
+ ISRCTN41829447     nonfatal MI, nonfatal presumed ischemic     blind.      rheumatology          years.                 Research UK,        limited statistical power to detect an effect
+                    stroke, transient ischemic attack (TIA),                units).                                      the British Heart   during the planned 5 years of follow up led to
+                    any coronary or non--coronary                                                                        Foundation,         premature termination of the trial.
+                    revascularization, or cardiovascular                                                                 Pfizer UK.
+                    death.
+
+ASPEN (Primary      Time to first occurrence of a composite     Double-     14 countries          4.0        some        Pfizer.
+prevention          endpoint of CV death (fatal MI/stroke,      blind.      (Australia, Canada,   years.     concerns
+subgroup), 2006     sudden cardiac death, HF, or arrhythmic                 Europe, New
+                    nonsudden CV death), nonfatal/silent MI,                Zealand, South
+                    nonfatal stroke,recanalization, bypass,                 Africa, US and
+                    resuscitated cardiac arrest, or unstable                others).
+                    angina.
+
+CARDS, 2004         acute coronary heart disease event          Double-     UK and Ireland        3.9        low         UK Department       Pre-planned interim analyses when 25%,
+ NCT00327418        (myocardial infarction including silent     blind.      (132 centers).        years.                 of Health,          50%, and 75% of the total anticipated primary
+                    infarction, unstable angina, acute                                                                   Diabetes UK,        endpoints had accrued (asymmetric (Peto-
+                    coronary heart disease death,                                                                        and Pfizer.         Haybittle) type rule). Termination if a
+                    resuscitated cardiac arrest), coronary                                                                                   significant difference emerged in favour of
+                    revascularisation, or stroke.                                                                                            atorvastatin (at p<0.0005 one-sided, p<0.001
+                                                                                                                                             two-sided at any analysis) or in favour of
+                                                                                                                                             placebo (at p<0.005, 0.1, and 0.2 one-sided,
+                                                                                                                                             for the three interim analyses, respectively).
+
+ASCOT-LLA           Nonfatal myocardial infarction (including   Open-       UK, Ireland and       3.3        some        Pfizer Inc.         Significance treshold was 0.01.
+(Primary            silent myocardial infarction) and fatal     label.      Scandinavia.          years.     concerns
+prevention          coronary heart disease (CHD).
+subgroup), 2003
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                              32
+2.4.4 Risque de biais des essais
+
+
+
+
+                                    Bias due to            Bias due to deviation from         Bias due to         Bias due to outcome   Bias due to selection of
+ Study                                                                                                                                                             Overall
+                                    randomisation          intented intervention              missing data        measurement           reported result
+
+ TRACE RA, 2019                     Low                    Low                                Low                 Low                   Low                        Low
+
+ ASPEN (Primary prevention          Some concerns          Low                                Low                 Low                   Low                        Some
+ subgroup), 2006                                                                                                                                                   concerns
+
+ CARDS, 2004                        Low                    Low                                Low                 Low                   Low                        Low
+
+ ASCOT-LLA (Primary prevention      Some concerns          Some concerns                      Low                 Low                   Low                        Some
+ subgroup), 2003                                                                                                                                                   concerns
+
+
+
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                  33
+2.5 Résultats des méta-analyses (forest plots)
+
+2.5.1 mortalité toutes causes
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   34
+2.5.2 mortalité cardiovasculaire
+
+
+
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   35
+2.5.3 événements cardiovasculaires
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   36
+2.5.4 décès coronariens
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   37
+2.5.5 événements coronariens
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   38
+2.5.6 événements cardiovasculaires (définition large)
+
+
+
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   39
+2.5.7 EI entrainant l'arrêt du traitement
+
+
+
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   40
+2.5.8 myopathie
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   41
+2.5.9 rhabdomyolyse
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   42
+2.6 Références
+
+TRACE RA, 2019
+     Kitas GD. A Multicenter, Randomized, Placebo-Controlled Trial of Atorvastatin for the Primary Prevention of Cardiovascular Events in Patients With Rheumatoid
+     Arthritis.. Arthritis Rheumatol 2019 Sep;71(9):1437-1449.. PMID:30983166 DOI:10.1002/art.40892
+
+ASPEN (Primary prevention subgroup), 2006
+     Knopp RH. Efficacy and safety of atorvastatin in the prevention of cardiovascular end points in subjects with type 2 diabetes: the Atorvastatin Study for Prevention of
+     Coronary Heart Disease Endpoints in non-insulin-dependent diabetes mellitus (ASPEN).. Diabetes Care 2006 Jul;29(7):1478-85.. PMID:16801565 DOI:10.2337/dc05-
+     2415.
+
+CARDS, 2004
+     Colhoun. Effects of atorvastatin on kidney outcomes and cardiovascular disease in patients with diabetes: an analysis from the Collaborative Atorvastatin Diabetes
+     Study (CARDS).. Am J Kidney Dis 2009; 54:810-9. PMID:19540640 DOI:10.1053/j.ajkd.2009.03.022
+     anonymous. Design of the Collaborative AtoRvastatin Diabetes Study (CARDS) in patients with Type 2 diabetes.. . DOI:
+     Colhoun HM, Betteridge DJ, Durrington PN, Hitman GA, Neil HA, Livingstone SJ, Thomason MJ, Mackness MI, Charlton-Menys V, Fuller JH. Primary prevention of
+     cardiovascular disease with atorvastatin in type 2 diabetes in the Collaborative Atorvastatin Diabetes Study (CARDS): multicentre randomised placebo-controlled trial..
+     Lancet 2004 Aug 21;364:685-96. PMID:15325833 DOI:
+     Neil HAW. Analysis of efficacy and safety in patients aged 65-75 years at randomization: Collaborative Atorvastatin Diabetes Study (CARDS).. Diabetes Care. 2006
+     Nov;29(11):2378-84.. PMID:17065671 DOI:doi: 10.2337/dc06-0872.
+
+ASCOT-LLA (Primary prevention subgroup), 2003
+     Sever PS. Rationale, design, methods and baseline demography of participants of the Anglo-Scandinavian Cardiac Outcomes Trial. ASCOT investigators.. J Hypertens
+     2001 Jun;19(6):1139-47.. PMID:11403364 DOI:10.1097/00004872-200106000-00020
+     Sever PS, Dahlof B, Poulter NR, Wedel H, Beevers G, Caulfield M, Collins R, Kjeldsen SE, Kristinsson A, McInnes GT, Mehlsen J, Nieminen M, O'Brien E, Ostergren J,.
+     Prevention of coronary and stroke events with atorvastatin in hypertensive patients who have average or lower-than-average cholesterol concentrations, in the Anglo-
+     Scandinavian Cardiac Outcomes Trial--Lipid Lowering Arm (ASCOT-LLA): a multicentre randomis.. Lancet 2003; 361:1149-58. PMID:12686036 DOI:
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                               43
+3 Pico n°129 - prévention primaire - pravastatine versus témoin
+
+3.1 Interprétation
+
+Résultats en faveur d'une recommandation pour forte :
+
+      aucun résultat
+
+Résultats en faveur d'une recommandation pour faible :
+
+      aucun résultat
+
+Résultats insuffisamment probants pour baser une recommandation :
+
+          •    résultat non concluant pour les mortalité toutes causes
+
+          •    résultat non concluant pour les mortalité cardiovasculaire
+
+          •    résultat non concluant pour les événements cardiovasculaires
+
+          •    résultat non concluant pour les décès coronariens
+
+          •    résultat non concluant pour les événements coronariens
+
+          •    résultat non concluant pour les événements cardiovasculaires (définition large)
+
+Résultats en faveur d'une recommandation contre faible :
+
+      aucun résultat
+
+Résultats en faveur d'une recommandation contre forte :
+
+      aucun résultat
+
+
+
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   44
+3.2 Résumé des résultats (Summary of findings)
+
+                                                                   Effet          Démonstration
+Critère                                            Effet relatif                                              Qualité des preuves                                     Résumé / Conclusion
+                                                                   absolu         statistique
+
+mortalité toutes causes                            0.96            -2.8/1000      non significatif            modérée ⊕⊕⊕⊝                                            non concluant
+(all cause death)                                  [0.86;1.07]     [-9.8;4.9]                                 downgrading de 1 point en raison d'un risque de biais
+crucial                                                                                                       modéré
+
+
+mortalité cardiovasculaire                         0.70            -4.8/1000      nominalement significatif   élevée ⊕⊕⊕⊕                                             non concluant
+(cardiovascular deaths)                            [0.49;0.99]     [-8.0;-0.2]
+crucial
+
+événements cardiovasculaires                       0.94            -7.3/1000      non significatif            élevée ⊕⊕⊕⊕                                             non concluant
+(cardiovascular events)                            [0.77;1.15]     [-27.9;18.0]
+crucial
+
+décès coronariens                                  0.73            -4.3/1000      non significatif            élevée ⊕⊕⊕⊕                                             non concluant
+(coronary death)                                   [0.48;1.11]     [-8.3;1.7]
+crucial
+
+événements coronariens                             0.78            -18.3/1000     non significatif            modérée ⊕⊕⊕⊝                                            non concluant
+(coronary events)                                  [0.59;1.01]     [-33.2;1.1]                                downgrading de 1 point en raison d'une hétérogénéité
+crucial                                                                                                       modérée
+
+
+événements cardiovasculaires (définition           0.87            0.0/1000       non significatif            élevée ⊕⊕⊕⊕                                             non concluant
+large)                                             [0.49;1.56]     [0.0;0.0]
+(cardiovascular events (broad))
+important
+
+EI entrainant l'arrêt du traitement                0.65            -18.8/1000     non significatif            élevée ⊕⊕⊕⊕                                             effet délétère non formellement
+(AE leading to trt discontinuation)                [0.26;1.63]     [-39.8;33.6]                                                                                       exclu
+non important
+
+diabète                                            0.68            -8.7/1000      nominalement significatif   élevée ⊕⊕⊕⊕                                             effet délétère exclu
+(diabetes)                                         [0.49;0.96]     [-14.2;-1.0]
+non important
+
+rhabdomyolyse                                      3.99            0.9/1000       non significatif            élevée ⊕⊕⊕⊕                                             effet délétère non formellement
+(rhabdomyolysis (CK > 10 times ULN))               [0.45;35.74]    [-0.2;10.4]                                                                                        exclu
+non important
+
+
+
+
+          HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                                      45
+3.3 Profil d'évidence (Evidence profile)
+
+Critère                                                     ka   ROB      Het.    ind.   Imprécisionb     pub.    Effet relatif   risque de base   Effet absolu   NNTc   Qualité des preuves
+
+mortalité toutes causes                                     4      M       F       F           F          F       0.96            68.4/1000        -2.8/1000             moderate
+(all cause death)                                                                                                 [0.86;1.07]                      [-9.8;4.9]            ⊕⊕⊕⊝
+crucial
+
+mortalité cardiovasculaire                                  2      F       F       F           M          F       0.70            15.7/1000        -4.8/1000       209   high
+(cardiovascular deaths)                                                                                           [0.49;0.99]                      [-8.0;-0.2]           ⊕⊕⊕⊕
+crucial
+
+événements cardiovasculaires                                1      F       F       F           M          F       0.94            120.9/1000       -7.3/1000             high
+(cardiovascular events)                                                                                           [0.77;1.15]                      [-27.9;18.0]          ⊕⊕⊕⊕
+crucial
+
+décès coronariens                                           1      F       F       F           M          F       0.73            15.8/1000        -4.3/1000             high
+(coronary death)                                                                                                  [0.48;1.11]                      [-8.3;1.7]            ⊕⊕⊕⊕
+crucial
+
+événements coronariens                                      2      F       M       F           M          F       0.78            81.5/1000        -18.3/1000            moderate
+(coronary events)                                                                                                 [0.59;1.01]                      [-33.2;1.1]           ⊕⊕⊕⊝
+crucial
+
+événements cardiovasculaires (définition large)             1      F       F       F           M          F       0.87            0.0/1000         0.0/1000              high
+(cardiovascular events (broad))                                                                                   [0.49;1.56]                      [0.0;0.0]             ⊕⊕⊕⊕
+important
+
+EI entrainant l'arrêt du traitement                         1     NA       F       F           I          F       0.65            53.8/1000        -18.8/1000            high
+(AE leading to trt discontinuation)                                                                               [0.26;1.63]                      [-39.8;33.6]          ⊕⊕⊕⊕
+non important
+
+diabète                                                     1     NA       F       F           M          F       0.68            27.6/1000        -8.7/1000       114   high
+(diabetes)                                                                                                        [0.49;0.96]                      [-14.2;-1.0]          ⊕⊕⊕⊕
+non important
+
+rhabdomyolyse                                               1     NA       F       F           I          F       3.99            0.3/1000         0.9/1000              high
+(rhabdomyolysis (CK > 10 times ULN))                                                                              [0.45;35.74]                     [-0.2;10.4]           ⊕⊕⊕⊕
+non important
+
+
+ F: risque faible; M: risque modéré; I: risque important
+a
+    k: nombre d'essais; ROB: risque de biais; het.: hétérogénéité; ind.: Caractère indirect; pub.: Biais de publication;
+b non pris en compte dans la qualité des preuves
+
+
+cNNT non rapporté si résultat non significatif
+
+
+
+
+          HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                           46
+3.4 Description des essais inclus
+
+3.4.1 Description des traitements
+                           Studied
+Study                                      Control treament                                                   Remarks
+                           treatment
+
+PREVEND IT, 2004           Pravastatin     Placebo
+                           40 mg daily
+
+
+PROSPER (Primary           Pravastatin     Placebo
+prevention subgroup),      40 mg daily
+2002
+
+
+ALLHAT-LLT (Primary        Pravastatin     Usual care                                                         All ALLHAT-LLT participants were advised to follow the NCEP Step I diet. Initially,
+prevention subgroup),      40 mg daily     LDL-C lowering treatments according to the discretion of their     pravastatin participants began with a dosage of 20 mg taken each evening. After the first
+2002                                       primary care physicians (vigorous cholesterol lowering therapy     1000 participants had been enrolled, a uniform dosage of 40 mg/d was adopted for all
+ NCT00000542                               was discouraged unless warranted by a change in clinical           participants in the pravastatin group.
+                                           circumstances).
+
+WOSCOPS, 1995              Pravastatin     Placebo
+                           40 mg daily
+
+
+KAPS, 1995                 Pravastatin     Placebo                                                            2-month placebo lead-in period and a 3-year double masked placebo controlled
+                           40 mg daily                                                                        treatment period.
+
+
+
+3.4.2 Description des patients
+                                                                                          Randomized
+Study                   Patients                                                                            Remarks
+                                                                                          patients
+
+PREVEND IT, 2004        Men and women aged 28 to 75 years with persistent                 433 vs. 431       Key inclusion criteria were persistent microalbuminuria (urinary albumin excretion >10
+                        microalbuminuria,                                                                   mg/L once in an early morning spot urine and 15 to 300 mg/24 hours at least once in two
+                                                                                                            24-hour urine samples), no hypertension (RR ,160/100 mm Hg, and not taking
+                                                                                                            antihypertensive medication), and no hypercholesterolemia (total cholesterol <8.0 or <5.0
+                                                                                                            mmol/L in case of previous myocardial infarction and not using lipid-lowering medication).
+
+PROSPER                 Study subgroup of men and women aged 70–82 years                  1585 vs. 1654     Key inclusion criteria were risk factors for vascular disease (smoking, hypertension, or
+(Primary prevention     with risk factors for vascular disease but without pre-                             diabetes), plasma total cholesterol of 4.0–9.0 mmol/L and triglyceride concentrations less
+subgroup), 2002         existing vascular disease (coronary, cerebral, or                                   than 6.0 mmol/L.
+                        peripheral).
+
+
+
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                                        47
+                                                                                                                                                      Randomized
+Study                   Patients                                                                                                                                                   Remarks
+                                                                                                                                                      patients
+
+ALLHAT-LLT              Subgroup study of ambulatory persons aged 55 years or                                                                         4475 vs. 4405                Inclusion criteria were enrollment in the antihypertensive trial and a LDL cholesterol of
+(Primary prevention     older, with a stage 1 or 2 hypertension with at least 1                                                                                                    120-189 mg/dL with a triglyceride level <350 mg/dL.
+subgroup), 2002         additional CHD risk factor, moderately
+ NCT00000542            hypercholesterolemic., and without previous
+                        cardiovascular disease.
+
+WOSCOPS, 1995           Men aged 45-64 years with raised plasma cholesterol                                                                           3302 vs. 3293                Inclusion criteria were based on LDL cholesterol levels at the second and third pre-
+                        levels and no history of myocardial infarction.                                                                                                            enrollment visits: (1) LDL > 4.0 mmol/l at both screening visits 2 and 3, (2) LDL > 4.5
+                                                                                                                                                                                   mmol/l at one or both of screening visits 2 and 3, (3) LDL < 6.0 mmol/l at one or both of
+                                                                                                                                                                                   screening visits 2 and 3. Exclusion criteria included history of treated MI, angina pectoris
+                                                                                                                                                                                   requiring hospitalization, congenital heart disease, and others.
+
+KAPS, 1995              Men subjects identified from an observational study (KIHD                                                                     224 vs. 223                  Inclusion criteria were LDL-C >=4.25 mmol/L, serum total cholesterol <8.0 mmol/L, body
+                        study) aged either 42, 48, 54, or 60 years.                                                                                                                mass index <32 kg/m, and liver enzymes (alanine aminotransferase [ALAT] and aspartate
+                                                                                                                                                                                   aminotransferase [ASAT]) not exceeding 1.5-fold the laboratory upper normal limit.
+
+
+
+                                                                                                           Principales caractéristiques des patients
+
+
+
+
+                                                                                                                                                                                                             previous cardiovascular
+                                                                                                           smokers (current and
+
+
+
+
+                                                                                                                                                                                                             Eligibility lipid criteria
+
+
+
+
+                                                                                                                                                                                                                                                                      Eligibility lipid criteria
+                                                                                                                                                         median/mean HDL-c
+                                                                                                                                  median/mean LDL-c
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                  Previous stroke (%)
+                                                                                                                                                                                                                                          Eligibility other risk
+                                         Median/mean age
+
+
+
+
+                                                                                        hypertensive (%)
+
+
+
+
+                                                                                                                                                                                                                                                                      dyslipidemia (%)
+
+                                                                                                                                                                                                                                                                                                   Previous MI (%)
+                                                                                                                                                                                                                                                                      total cholesterol
+                                                                                                                                                                             cholesterol total
+
+
+
+
+                                                                                                                                                                                                             LDL-c (mmol/L)
+                                                                                                                                                                             median/mean
+                                                                        diabetics (%)
+
+
+
+
+                                                                                                           former) (%)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                     Angina (%)
+                                                           female (%)
+
+
+
+
+                                                                                                                                                                                                             event (%)
+                                                                                                                                  (mmol/L)
+
+
+
+                                                                                                                                                         (mmol/L)
+
+
+
+
+                                                                                                                                                                             (mmol/L)
+
+
+
+
+                                                                                                                                                                                                                                                                      (mmol/L)
+                                         (years)
+
+
+
+
+                                                                                                                                                                                                                                          factor
+Essai
+
+
+
+
+                                                                                                                                                                                                 BMI
+PREVEND IT, 2004                         52.1/50.5         65.0         2.5             NA                 39.9                   4.1/4.0                1.0/1.0             5.8/5.8             26.4/26.4   3.4          NA              No                          <8.0
+
+PROSPER (Primary prevention              NA                NA           NA              NA                 NA                     NA                     NA                  NA                  NA          0.0          NA              Yes (at least 1)            4.0-
+subgroup), 2002                                                                                                                                                                                                                                                       9.0
+
+ALLHAT-LLT (Primary prevention           NA                NA           NA              NA                 NA                     3.8/3.8                1.2/1.2             NA                  NA          0.0          3.1-            Yes (HTA and 1 additional   NA
+subgroup), 2002                                                                                                                                                                                                           4.9             risk factor)
+
+WOSCOPS, 1995                            55.2              0.0          1.0             15.7               78.4                   4.9                    1.1                 7.0                 26.0        5.0          4.0-            No                          NA
+                                                                                                                                                                                                                          6.0
+
+KAPS, 1995                               57.3/57.5         0.0          2.5             33.1               70.0                   4.9/4.9                1.2/1.2             6.7/6.7             =<32        7.6          >=4.3           No                          <8.0
+
+
+
+        HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                                                                                                                                                           48
+3.4.3 Description méthode
+                                                                                         Follow-
+                                                                                                    Risk of
+Study             Primary endpoint                        Blindness   Localisation       up                    Sponsor                 Remarks
+                                                                                                    biais
+                                                                                         duration
+
+PREVEND IT,       Combined incidence of                   Double-     The                3.8        low        Dutch Kidney            2x2 factorial design with fosinopril/fosinopril-placebo
+2004              cardiovascular mortality and            blind.      Netherlands.       years.                Foundation, Bristol-    and pravastatin/pravastatin-placebo. Cardiovascular
+                  hospitalization for cardiovascular                                                           Myers Squibb.           hospitalization was defined as hospitalization for
+                  morbidity.                                                                                                           documented (1) nonfatal myocardial infarction or
+                                                                                                                                       myocardial ischemia, (2) heart failure, (3) peripheral
+                                                                                                                                       vascular disease, and/or (4) cerebrovascular
+                                                                                                                                       accident.
+
+PROSPER           Combined endpoint of definite or        Double-     Scotland,          3.2        low        Bristol-Myers Squibb,
+(Primary          suspect death from coronary heart       blind.      Ireland, and the   years.                USA.
+prevention        disease, non-fatal myocardial                       Netherlands.
+subgroup), 2002   infarction, and fatal or non-fatal
+                  stroke.
+
+ALLHAT-LLT        All-cause mortality.                    Open-       USA, Puerto        4.8        some       The National Heart,
+(Primary                                                  label.      Rico, Canada,      years      concerns   Lung, and Blood
+prevention                                                            US Virgin                                Institute.
+subgroup), 2002                                                       Islands.
+ NCT00000542
+
+WOSCOPS,          Coronary events (CHD death,             Double-     Scotland.          4.9        low        The Bristol-Myers
+1995              nonfatal MI).                           blind.                         years.                Squibb
+                                                                                                               Pharmaceutical
+                                                                                                               Research Institute.
+
+KAPS, 1995        Rate of carotid atherosclerotic         Double-     Finland.           3.0        high       The Academy of          2-month placebo lead-in/dietary advice period.
+                  progression, measured as the            blind.                         years.                Finland and the
+                  linear slope over annual ultrasound                                                          Bristol-Myers Squibb
+                  examinations in the average of the                                                           Pharmaceutical
+                  maximum carotid intima-media                                                                 Research Institute.
+                  thickness (IMT) of the far wall of up
+                  to four arterial segments.
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                                49
+3.4.4 Risque de biais des essais
+
+
+
+
+                                    Bias due to             Bias due to deviation from        Bias due to         Bias due to outcome   Bias due to selection of
+ Study                                                                                                                                                             Overall
+                                    randomisation           intented intervention             missing data        measurement           reported result
+
+ PREVEND IT, 2004                   Low                     Low                               Low                 Low                   Low                        Low
+
+ PROSPER (Primary prevention        Low                     Low                               Low                 Low                   Low                        Low
+ subgroup), 2002
+
+ ALLHAT-LLT (Primary prevention     Some concerns           Some concerns                     Low                 Low                   Low                        Some
+ subgroup), 2002                                                                                                                                                   concerns
+
+ WOSCOPS, 1995                      Low                     Low                               Low                 Low                   Low                        Low
+
+ KAPS, 1995                         Low                     High                              Low                 Low                   Low                        High
+
+
+
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                   50
+3.5 Résultats des méta-analyses (forest plots)
+
+3.5.1 mortalité toutes causes
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   51
+3.5.2 mortalité cardiovasculaire
+
+
+
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   52
+3.5.3 événements cardiovasculaires
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   53
+3.5.4 décès coronariens
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   54
+3.5.5 événements coronariens
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   55
+3.5.6 événements cardiovasculaires (définition large)
+
+
+
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   56
+3.5.7 EI entrainant l'arrêt du traitement
+
+
+
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   57
+3.5.8 diabète
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   58
+3.5.9 rhabdomyolyse
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   59
+3.6 Références
+
+PREVEND IT, 2004
+     Asselbergs. Effects of fosinopril and pravastatin on cardiovascular events in subjects with microalbuminuria.. Circulation 2004; 110:2809-16. PMID:15492322
+     DOI:10.1161/01.CIR.0000146378.65439.7A
+     Diercks GF et al. Rationale, design, and baseline characteristics of a trial of prevention of cardiovascular and renal disease with fosinopril and pravastatin in
+     nonhypertensive, nonhypercholesterolemic subjects with microalbuminuria (the prevention of REnal and vascular E.. American Journal of Cardiology.
+     PMID:10980214 DOI:10.1016/S0002-9149(00)01042-0
+
+PROSPER (Primary prevention subgroup), 2002
+     Shepherd J. Pravastatin in elderly individuals at risk of vascular disease (PROSPER): a randomised controlled trial.. Lancet 2002 Nov 23;360(9346):1623-30..
+     PMID:12457784 DOI:10.1016/s0140-6736(02)11600-x
+     Shepherd J et al. The design of a prospective study of pravastatin in the elderly at risk (PROSPER).. American Journal of Cardiology. PMID:10569329
+     DOI:10.1016/S0002-9149(99)00533-0
+
+ALLHAT-LLT (Primary prevention subgroup), 2002
+     ALLHAT Collaborative Research Group. Major outcomes in moderately hypercholesterolemic, hypertensive patients randomized to pravastatin vs usual care: The
+     Antihypertensive and Lipid-Lowering Treatment to Prevent Heart Attack Trial (ALLHAT-LLT).. JAMA 2002; 288:2998-3007. PMID:12479764
+     DOI:10.1001/jama.288.23.2998
+     Davis BR. Rationale and design for the Antihypertensive and Lipid Lowering Treatment to Prevent Heart Attack Trial (ALLHAT). ALLHAT Research Group.. Am J
+     Hypertens 1996 Apr;9(4 Pt 1):342-60.. PMID:8722437 DOI:10.1016/0895-7061(96)00037-4
+     Han BH et al. Effect of Statin Treatment vs Usual Care on Primary Cardiovascular Prevention Among Older Adults: The ALLHAT-LLT Randomized Clinical Trial.. JAMA
+     Intern Med. PMID:28531241 DOI:10.1001/jamainternmed.2017.1442
+
+WOSCOPS, 1995
+     Freeman DJ et al. Pravastatin and the Development of Diabetes Mellitus .. Circulation. PMID:11157685 DOI:10.1161/01.CIR.103.3.357
+     Shepherd J. Prevention of coronary heart disease with pravastatin in men with hypercholesterolemia. West of Scotland Coronary Prevention Study Group.. N Engl J
+     Med 1995 Nov 16;333(20):1301-7.. PMID:7566020 DOI:10.1056/NEJM199511163332001
+     The West of Scotland Coronary Prevention Study Group. A coronary primary prevention study of Scottish men aged 45-64 years: trial design.. J Clin Epidemiol 1992
+     Aug;45(8):849-60.. PMID:1624967 DOI:10.1016/0895-4356(92)90068-x
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                   60
+KAPS, 1995
+     Salonen R. Kuopio Atherosclerosis Prevention Study (KAPS). A population-based primary preventive trial of the effect of LDL lowering on atherosclerotic progression in
+     carotid and femoral arteries.. Circulation 1995 Oct 1;92(7):1758-64.. PMID:7671358 DOI:10.1161/01.cir.92.7.1758
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                              61
+4 Pico n°175 - prévention primaire - rosuvastatine versus témoin
+
+4.1 Interprétation
+
+Résultats en faveur d'une recommandation pour forte :
+
+      aucun résultat
+
+Résultats en faveur d'une recommandation pour faible :
+
+      aucun résultat
+
+Résultats insuffisamment probants pour baser une recommandation :
+
+          •    résultat non concluant pour les mortalité toutes causes
+
+          •    résultat non concluant pour les mortalité cardiovasculaire
+
+          •    résultat non concluant pour les événements cardiovasculaires
+
+          •    résultat non concluant pour les événements coronariens
+
+          •    résultat non concluant pour les événements cardiovasculaires (définition large)
+
+Résultats en faveur d'une recommandation contre faible :
+
+      aucun résultat
+
+Résultats en faveur d'une recommandation contre forte :
+
+      aucun résultat
+
+
+
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   62
+4.2 Résumé des résultats (Summary of findings)
+
+                                                                    Effet
+Critère                                             Effet relatif                  Démonstration statistique      Qualité des preuves                      Résumé / Conclusion
+                                                                    absolu
+
+mortalité toutes causes                             0.87            -5.4/1000      non significatif               élevée ⊕⊕⊕⊕                              non concluant
+(all cause death)                                   [0.75;1.01]     [-10.4;0.4]
+crucial
+
+mortalité cardiovasculaire                          0.89            -3.0/1000      non significatif               élevée ⊕⊕⊕⊕                              non concluant
+(cardiovascular deaths)                             [0.72;1.10]     [-7.6;2.8]
+crucial
+
+événements cardiovasculaires                        0.64            -11.7/1000     statistiquement significatif   modérée ⊕⊕⊕⊝                             résultat suggéré, non formellement
+(cardiovascular events)                             [0.45;0.92]     [-17.9;-2.7]   (démontré)                     downgrading de 1 point en raison d'une   démontré
+crucial                                                                                                           hétérogénéité modérée
+
+
+événements coronariens                              0.74            -5.7/1000      nominalement significatif      élevée ⊕⊕⊕⊕                              non concluant
+(coronary events)                                   [0.58;0.95]     [-9.4;-1.1]
+crucial
+
+événements cardiovasculaires (définition            0.65            -14.8/1000     statistiquement significatif   modérée ⊕⊕⊕⊝                             résultat suggéré, non formellement
+large)                                              [0.49;0.87]     [-21.8;-5.6]   (démontré)                     downgrading de 1 point en raison d'une   démontré
+(cardiovascular events (broad))                                                                                   hétérogénéité modérée
+important
+
+diabète                                             1.13            4.0/1000       non significatif               modérée ⊕⊕⊕⊝                             effet délétère non formellement
+(diabetes)                                          [0.92;1.39]     [-2.3;11.7]                                   downgrading de 1 point en raison d'une   exclu
+non important                                                                                                     hétérogénéité modérée
+
+
+myopathie                                           1.11            0.1/1000       non significatif               élevée ⊕⊕⊕⊕                              effet délétère non formellement
+(myopathy (CK >10 times ULN and muscle aches or     [0.45;2.74]     [-0.5;1.7]                                                                             exclu
+weakness))
+non important
+
+rhabdomyolyse                                       2.00            0.0/1000       non significatif               élevée ⊕⊕⊕⊕                              effet délétère non formellement
+(rhabdomyolysis (CK > 10 times ULN))                [0.07;59.63]    [0.0;0.0]                                                                              exclu
+non important
+
+
+
+
+          HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                           63
+4.3 Profil d'évidence (Evidence profile)
+
+Critère                                                          ka   ROB      Het.   ind.   Imprécisionb    pub.    Effet relatif   risque de base   Effet absolu   NNTc   Qualité des preuves
+
+mortalité toutes causes                                           2     F       F      F          M          F       0.87            42.0/1000        -5.4/1000             high
+(all cause death)                                                                                                    [0.75;1.01]                      [-10.4;0.4]           ⊕⊕⊕⊕
+crucial
+
+mortalité cardiovasculaire                                        1     F       F      F          M          F       0.89            27.0/1000        -3.0/1000             high
+(cardiovascular deaths)                                                                                              [0.72;1.10]                      [-7.6;2.8]            ⊕⊕⊕⊕
+crucial
+
+événements cardiovasculaires                                      2     F       M      F          M          F       0.64            32.8/1000        -11.7/1000       86   moderate
+(cardiovascular events)                                                                                              [0.45;0.92]                      [-17.9;-2.7]          ⊕⊕⊕⊝
+crucial
+
+événements coronariens                                            1     F       F      F          M          F       0.74            22.1/1000        -5.7/1000       174   high
+(coronary events)                                                                                                    [0.58;0.95]                      [-9.4;-1.1]           ⊕⊕⊕⊕
+crucial
+
+événements cardiovasculaires (définition large)                   2     F       M      F          M          F       0.65            42.7/1000        -14.8/1000       67   moderate
+(cardiovascular events (broad))                                                                                      [0.49;0.87]                      [-21.8;-5.6]          ⊕⊕⊕⊝
+important
+
+diabète                                                           2    NA       M      F          M          F       1.13            29.9/1000        4.0/1000              moderate
+(diabetes)                                                                                                           [0.92;1.39]                      [-2.3;11.7]           ⊕⊕⊕⊝
+non important
+
+myopathie                                                         1    NA       F      F          M          F       1.11            1.0/1000         0.1/1000              high
+(myopathy (CK >10 times ULN and muscle aches or weakness))                                                           [0.45;2.74]                      [-0.5;1.7]            ⊕⊕⊕⊕
+non important
+
+rhabdomyolyse                                                     1    NA       F      F           I         F       2.00            0.0/1000         0.0/1000              high
+(rhabdomyolysis (CK > 10 times ULN))                                                                                 [0.07;59.63]                     [0.0;0.0]             ⊕⊕⊕⊕
+non important
+
+
+ F: risque faible; M: risque modéré; I: risque important
+a k: nombre d'essais; ROB: risque de biais; het.: hétérogénéité; ind.: Caractère indirect; pub.: Biais de publication;
+
+
+b non pris en compte dans la qualité des preuves
+
+
+cNNT non rapporté si résultat non significatif
+
+
+
+
+          HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                            64
+4.4 Description des essais inclus
+
+4.4.1 Description des traitements
+                 Studied           Control
+Study                                                Remarks
+                 treatment         treament
+
+HOPE 3, 2016     Rosuvastatin      Placebo           All potentially eligible subjects underwent a 4-week run-in phase during which they received active treatments (both for blood-pressure
+ NCT00468923     10 mg daily                         lowering and for cholesterol lowering).
+
+JUPITER,         Rosuvastatin      Placebo           All potentially eligible subjects underwent a 4-week run-in phase during which they received placebo.
+2008             20 mg daily
+ NCT00239681
+
+
+
+
+4.4.2 Description des patients
+                                                                       Randomized
+Study          Patients                                                                Remarks
+                                                                       patients
+
+HOPE 3,        Men 55 years of age or older and women 65 years of      6361 vs. 6344   Cardiovascular risk factors included waist/hip ratio >= 0.85 in women and >= 0.90 in men, history of
+2016           age or older who had at least one cardiovascular risk                   current or recent smoking (regular tobacco use within 5 years), low HDL-C ( HDL-C < 1.0 mmol/L in
+               factor, and women 60 years or older with at least two                   men and <1.3 mmol/L in women), dysglycemia (impaired fasting glucose, impaired glucose tolerance
+NCT00468923    cardiovascular risk factors.                                            or uncomplicated diabetes treated with diet only), early renal dysfunction, family history of premature
+                                                                                       coronary heart disease in first degree relatives (men < 55 years or women <65 years). Exlusion
+                                                                                       criteria included documented clinically manifest atherothrombotic CVD and others.
+
+JUPITER,       Men 50 years of age or older and women 60 years of      8901 vs. 8901   Key inclusion criteria were having hsCRP >= 2 mg/L, LDL-C < 130 mg/dL, and triglycerides < 500
+2008           age or older having elevated C-reactive protein, and                    mg/dL, without history of myocardial infarction, stroke, arterial revascularization, or coronary risk
+               without history of cardiovascular disease.                              equivalent as defined by current NCEP guidelines.
+NCT00239681
+
+
+
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                                 65
+                                                                                                                                          Principales caractéristiques des patients
+
+
+
+
+                                                                                                                                                                                                 previous cardiovascular
+                                                                                          smokers (current and
+
+
+
+
+                                                                                                                                                                                                                           Eligibility lipid criteria
+
+
+
+
+                                                                                                                                                                                                                                                                                                                   Eligibility lipid criteria
+                                                                                                                                     median/mean HDL-c
+                                                                                                                 median/mean LDL-c
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                               Previous stroke (%)
+                                                                                                                                                                                                                                                        Eligibility other risk
+                        Median/mean age
+
+
+
+
+                                                                       hypertensive (%)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                   dyslipidemia (%)
+
+                                                                                                                                                                                                                                                                                                                                                Previous MI (%)
+                                                                                                                                                                                                                                                                                                                   total cholesterol
+                                                                                                                                                         cholesterol total
+
+
+
+
+                                                                                                                                                                                                                           LDL-c (mmol/L)
+                                                                                                                                                         median/mean
+                                                       diabetics (%)
+
+
+
+
+                                                                                          former) (%)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                  Angina (%)
+                                          female (%)
+
+
+
+
+                                                                                                                                                                                                 event (%)
+                                                                                                                 (mmol/L)
+
+
+
+                                                                                                                                     (mmol/L)
+
+
+
+
+                                                                                                                                                         (mmol/L)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                   (mmol/L)
+                        (years)
+
+
+
+
+                                                                                                                                                                                                                                                        factor
+ Essai
+
+
+
+
+                                                                                                                                                                              BMI
+HOPE 3, 2016           65.7               46.2         5.8             37.9               27.7                   3.3                 1.2                 5.2                 27.1                0.0                       NA                           Yes (at least 1 additional risk factor)                    NA
+
+JUPITER, 2008          66.0               38.2         NA              57.3               15.8                   2.8/2.8             1.3/1.3             3.0/3.0             28.3 / 28.4         0.0                       <3.3                         Yes                                                        NA
+
+
+
+
+4.4.3 Description méthode
+                                                                                                                                                                             Follow-       Risk
+Study              Primary endpoint                                                                              Blindness                Localisation                       up            of                   Sponsor                                                          Remarks
+                                                                                                                                                                             duration      biais
+
+HOPE 3,            Two coprimary outcomes: a composite                                                           Double-                  21 countries                       5.6           low                  Canadian                                                         2x2 factorial design with rosuvastatin/rosuvastatin-placebo
+2016               of death from cardiovascular causes,                                                          blind.                   (UK, Canada,                       years                              Institutes of                                                    and cand;HCTZ/cand;HCTZ-placebo. For both treatment
+                   nonfatal MI, or nonfatal stroke, and a                                                                                 Russia. and                                                           Health Research                                                  comparisons, the first co-primary outcome will be judged to
+NCT00468923        composite of death from cardiovascular                                                                                 others).                                                              and                                                              be statistically significant if the treatment test p-value is
+                   causes, nonfatal MI, or nonfatal stroke,                                                                                                                                                     AstraZeneca.                                                     <=0.04. For the second co-primary outcome, an adjusted p-
+                   and resuscitated cardiac arrest, HF,                                                                                                                                                                                                                          value of <=0.0228 will be used. The p-values for these two
+                   revascularisation.                                                                                                                                                                                                                                            co-primary outcomes are adjusted for an assumed 70%
+                                                                                                                                                                                                                                                                                 overlap between these two composite outcomes and were
+                                                                                                                                                                                                                                                                                 calculated via simulation.
+
+JUPITER,           Occurrence of a first major                                                                   Double-                  26 countries                       1.9 year      low                  AstraZeneca.
+2008               cardiovascular event, defined as                                                              blind                    (UK, US,
+                   nonfatal myocardial infarction, nonfatal                                                                               Germany,
+NCT00239681        stroke, hospitalization for unstable                                                                                   Canada and
+                   angina, an arterial revascularization                                                                                  others).
+                   procedure, or confirmed death from
+                   cardiovascular causes.
+
+
+
+
+         HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                                                                                                                                                                                                             66
+4.4.4 Risque de biais des essais
+
+
+
+
+                Bias due to               Bias due to deviation from intented        Bias due to missing    Bias due to outcome   Bias due to selection of reported
+ Study                                                                                                                                                                Overall
+                randomisation             intervention                               data                   measurement           result
+
+ HOPE 3, 2016   Low                       Low                                        Low                    Low                   Low                                 Low
+
+ JUPITER,       Low                       Low                                        Low                    Low                   Low                                 Low
+ 2008
+
+
+
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                               67
+4.5 Résultats des méta-analyses (forest plots)
+
+4.5.1 mortalité toutes causes
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   68
+4.5.2 mortalité cardiovasculaire
+
+
+
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   69
+4.5.3 événements cardiovasculaires
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   70
+4.5.4 événements coronariens
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   71
+4.5.5 événements cardiovasculaires (définition large)
+
+
+
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   72
+4.5.6 diabète
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   73
+4.5.7 myopathie
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   74
+4.5.8 rhabdomyolyse
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   75
+4.6 Références
+
+HOPE 3, 2016
+     Bosch J. Lowering cholesterol, blood pressure, or both to prevent cardiovascular events: results of 8.7 years of follow-up of Heart Outcomes Evaluation Prevention
+     (HOPE)-3 study participants.. Eur Heart J 2021 Aug 17;42(31):2995-3007.. PMID:33963372 DOI:10.1093/eurheartj/ehab225
+     Bosch J. Antihypertensives and Statin Therapy for Primary Stroke Prevention: A Secondary Analysis of the HOPE-3 Trial.. Stroke 2021 Aug;52(8):2494-2501..
+     PMID:33985364 DOI:10.1161/STROKEAHA.120.030790
+     Yusuf S. Cholesterol Lowering in Intermediate-Risk Persons without Cardiovascular Disease.. N. Engl. J. Med. 2016; 374:2021-31. PMID:27040132
+     DOI:10.1056/NEJMoa1600176
+
+JUPITER, 2008
+     Ridker PM. Rosuvastatin to prevent vascular events in men and women with elevated C-reactive protein.. N. Engl. J. Med. 2008; 359:2195-207. PMID:18997196
+     DOI:10.1056/NEJMoa0807646
+     Ridker PM et al. Rosuvastatin in the Primary Prevention of Cardiovascular Disease Among Patients With Low Levels of Low-Density Lipoprotein Cholesterol and
+     Elevated High-Sensitivity C-Reactive Protein.. Circulation. PMID:14609996 DOI:10.1161/01.CIR.0000100688.17280.E6
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                              76
+5 Pico n°177 - prévention primaire - simvastatine versus témoin
+
+5.1 Interprétation
+
+Résultats en faveur d'une recommandation pour forte :
+
+      aucun résultat
+
+Résultats en faveur d'une recommandation pour faible :
+
+      aucun résultat
+
+Résultats insuffisamment probants pour baser une recommandation :
+
+          •    résultat non concluant pour les événements cardiovasculaires (définition large)
+
+Résultats en faveur d'une recommandation contre faible :
+
+      aucun résultat
+
+Résultats en faveur d'une recommandation contre forte :
+
+      aucun résultat
+
+
+
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   77
+5.2 Résumé des résultats (Summary of findings)
+
+Critère                                                Effet relatif   Effet absolu     Démonstration statistique         Qualité des preuves                                                 Résumé / Conclusion
+
+événements cardiovasculaires (définition large)        0.66            -46.0/1000       nominalement significatif         modérée ⊕⊕⊕⊝                                                        non concluant
+(cardiovascular events (broad))                        [0.52;0.83]     [-64.4;-22.9]                                      downgrading de 1 point en raison d'un risque de biais modéré
+important
+
+
+
+
+5.3 Profil d'évidence (Evidence profile)
+
+Critère                                                    ka   ROB      Het.    ind.    Imprécisionb    pub.       Effet relatif     risque de base          Effet absolu          NNTc      Qualité des preuves
+
+événements cardiovasculaires (définition large)            1      M       F       F           M          F          0.66              134.5/1000              -46.0/1000                 22   moderate
+(cardiovascular events (broad))                                                                                     [0.52;0.83]                               [-64.4;-22.9]                   ⊕⊕⊕⊝
+important
+
+
+ F: risque faible; M: risque modéré; I: risque important
+a k: nombre d'essais; ROB: risque de biais; het.: hétérogénéité; ind.: Caractère indirect; pub.: Biais de publication;
+
+
+b non pris en compte dans la qualité des preuves
+
+
+cNNT non rapporté si résultat non significatif
+
+
+
+
+      HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                                                      78
+5.4 Description des essais inclus
+
+5.4.1 Description des traitements
+                                              Studied           Control
+Study                                                                                             Remarks
+                                              treatment         treament
+
+HPS (Diabetics, subgroup primary              Simvastatin       Placebo                           All potentially eligible subjects underwent a 4-week run-in phase during which they received placebo, followed
+prevention), 2007                             40 mg daily                                         by 4–6 weeks of 40 mg simvastatin daily.
+
+
+
+
+5.4.2 Description des patients
+                                                                         Randomized
+Study                      Patients                                                                                     Remarks
+                                                                         patients
+
+HPS (Diabetics,            Study subgroup of men and women aged          1455 vs. 1457                                  Inclusion criteria were men or women age about 40-80 years with high risk of CHD over the next 5
+subgroup primary           about 40-80 years with a medical history of                                                  years (i.e. coronary disease, occlusive disease of non-coronary arteries, diabetes mellitus); no clear
+prevention), 2007          diabetes and without prior CV disease was                                                    indications for the stuy treatments, no clear contraindications to the study treatments (e.g. baseline
+                           considered.                                                                                  plasma cholesterol <3.5 mmol/l), no other predominant medical problem.
+
+
+
+                                                                           Principales caractéristiques des patients
+
+
+
+
+                                                                                                                                                                                                                                  previous cardiovascular
+                                                                                                                                               smokers (current and
+
+
+
+
+                                                                                                                                                                                                                                                            Eligibility lipid criteria
+
+
+
+
+                                                                                                                                                                                                                                                                                                                  Eligibility lipid criteria
+                                                                                                                                                                                          median/mean HDL-c
+                                                                                                                                                                      median/mean LDL-c
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                      Previous stroke (%)
+                                                                                                                                                                                                                                                                                         Eligibility other risk
+                                                                         Median/mean age
+
+
+
+
+                                                                                                                            hypertensive (%)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                               dyslipidemia (%)
+
+                                                                                                                                                                                                                                                                                                                                                                  Previous MI (%)
+                                                                                                                                                                                                                                                                                                                  total cholesterol
+                                                                                                                                                                                                              cholesterol total
+
+
+
+
+                                                                                                                                                                                                                                                            LDL-c (mmol/L)
+                                                                                                                                                                                                              median/mean
+                                                                                                        diabetics (%)
+
+
+
+
+                                                                                                                                               former) (%)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                    Angina (%)
+                                                                                           female (%)
+
+
+
+
+                                                                                                                                                                                                                                  event (%)
+                                                                                                                                                                      (mmol/L)
+
+
+                                                                                                                                                                                          (mmol/L)
+
+
+
+                                                                                                                                                                                                              (mmol/L)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                  (mmol/L)
+                                                                         (years)
+
+
+
+
+                                                                                                                                                                                                                                                                                         factor
+ Essai
+
+
+
+
+                                                                                                                                                                                                              BMI
+HPS (Diabetics, subgroup primary prevention), 2007                       NA                NA           NA                  NA                 NA                     NA                  NA                  NA          NA      NA                        NA                           No                       >=3.5
+
+
+
+
+         HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                                                                                                                                                                                                                                      79
+5.4.3 Description méthode
+                                                                                                          Follow-up    Risk of
+ Study                Primary endpoint                                      Blindness      Localisation                           Sponsor               Remarks
+                                                                                                          duration     biais
+
+ HPS (Diabetics,      First major vascular events defined as major          Double-        UK (69         4.8 years.   some       UK Medical Research   2x2 factorial design with
+ subgroup primary     coronary events (nonfatal myocardial infarction or    blind.         hospitals).                 concerns   Council and the       simvastatin/placebo-simvastatin
+ prevention), 2007    death from coronary disease), strokes of any type,                                                          British Heart         and vitamins/placebo-vitamins.
+                      and coronary or non-coronary revascularization.                                                             Foundation.
+
+
+
+
+5.4.4 Risque de biais des essais
+
+
+
+
+                                      Bias due to             Bias due to deviation from           Bias due to         Bias due to outcome      Bias due to selection of
+ Study                                                                                                                                                                      Overall
+                                      randomisation           intented intervention                missing data        measurement              reported result
+
+ HPS (Diabetics, subgroup primary     Low                     Low                                  Low                 Low                      Some concerns               Some
+ prevention), 2007                                                                                                                                                          concerns
+
+
+
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                          80
+5.5 Résultats des méta-analyses (forest plots)
+
+5.5.1 événements cardiovasculaires (définition large)
+
+
+
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   81
+5.6 Références
+
+HPS (Diabetics, subgroup primary prevention), 2007
+     Heart Protection Study Collaborative Group. MRC/BHF Heart Protection Study of cholesterol-lowering with simvastatin in 5963 people with diabetes: a randomised
+     placebo-controlled trial.. The Lancet. PMID:12814710 DOI:10.1016/S0140-6736(03)13636-7
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                        82
+

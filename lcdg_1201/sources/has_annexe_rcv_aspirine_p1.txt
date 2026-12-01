@@ -1,0 +1,2421 @@
+                             Risque cardiovasculaire global en prévention primaire et secondaire :
+                                évaluation et prise en charge en médecine de premier recours
+
+                                                                    Argumentaire : analyse selon la méthode GRADE
+
+
+
+Aspirine – prévention primaire
+Sommaire
+1 Pico n°139 - prévention primaire - Aspirine versus témoin ......................................................................................................................................................... 2
+2     Pico n°137 - prévention primaire - Aspirine versus témoin - femmes ....................................................................................................................................... 30
+3     Pico n°201 - prévention primaire - Aspirine versus témoin - hommes ...................................................................................................................................... 40
+4     Pico n°136 - prévention primaire - Aspirine versus témoin - personnes âgées (>= 60 ans) ...................................................................................................... 55
+5     Pico n°135 - prévention primaire - Aspirine versus témoin - diabétiques ................................................................................................................................. 64
+6     Pico n°138 - prévention primaire - Aspirine versus témoin - hypertension............................................................................................................................... 84
+
+
+
+
+       HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                                                    1
+1 Pico n°139 - prévention primaire - Aspirine versus témoin
+
+1.1 Interprétation
+
+Résultats en faveur d'une recommandation pour forte :
+
+     •   réduction relative de 13% des événements cardiovasculaires (bénéfice absolu -5.8/1000)
+
+Résultats en faveur d'une recommandation pour faible :
+
+      aucun résultat
+
+Résultats insuffisamment probants pour baser une recommandation :
+
+     •   résultat non concluant pour les mortalité cardiovasculaire
+
+     •   résultat non concluant pour les décès coronariens
+
+     •   résultat non concluant pour les événements coronariens
+
+Résultats en faveur d'une recommandation contre faible :
+
+      aucun résultat
+
+Résultats en faveur d'une recommandation contre forte :
+
+     •   réduction relative de 3% des mortalité toutes causes (différence absolue -1.8/1000)
+
+
+
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   2
+1.2 Résumé des résultats (Summary of findings)
+
+                                               Effet         Effet
+Critère                                                                     Démonstration statistique      Qualité des preuves                                    Résumé / Conclusion
+                                               relatif       absolu
+
+mortalité toutes causes                        0.97          -1.8/1000      non significatif               élevée ⊕⊕⊕⊕                                            effet délétère remettant en cause le
+(all cause death)                              [0.92;1.02]   [-4.3;0.9]                                                                                           bénéfice
+crucial
+
+mortalité cardiovasculaire                     0.97          -0.7/1000      non significatif               élevée ⊕⊕⊕⊕                                            non concluant
+(cardiovascular deaths)                        [0.87;1.07]   [-2.7;1.5]
+crucial
+
+événements cardiovasculaires                   0.87          -5.8/1000      statistiquement significatif   élevée ⊕⊕⊕⊕                                            résultat établi
+(cardiovascular events)                        [0.82;0.92]   [-8.1;-3.4]    (démontré)
+crucial
+
+décès coronariens                              1.00          0.0/1000       non significatif               modérée ⊕⊕⊕⊝                                           non concluant
+(coronary death)                               [0.73;1.37]   [-4.3;5.7]                                    downgrading de 1 point en raison d'une hétérogénéité
+crucial                                                                                                    modérée
+
+
+événements coronariens                         0.89          -7.2/1000      non significatif               élevée ⊕⊕⊕⊕                                            non concluant
+(coronary events)                              [0.79;1.01]   [-14.0;0.5]
+crucial
+
+hémorragies fatales                            1.08          0.1/1000       non significatif               élevée ⊕⊕⊕⊕                                            effet délétère non formellement exclu
+(fatal bleeding)                               [0.62;1.88]   [-0.6;1.3]
+crucial
+
+AVC hémorragiques mortels                      0.67          -1.6/1000      non significatif               élevée ⊕⊕⊕⊕                                            effet délétère non formellement exclu
+(fatal haemorrhagic stroke)                    [0.11;4.00]   [-4.2;14.1]
+crucial
+
+hémorragies cérébrales                         1.17          0.5/1000       non significatif               élevée ⊕⊕⊕⊕                                            effet délétère non formellement exclu
+(intracranial bleeding)                        [0.95;1.44]   [-0.1;1.2]
+crucial
+
+hémorragies majeures                           1.38          5.1/1000       effet délétère, significatif   élevée ⊕⊕⊕⊕                                            effet délétère remettant en cause le
+(major bleeding)                               [1.25;1.53]   [3.3;7.1]                                                                                            bénéfice
+crucial
+
+hémorragies gastrointestinales sévères         1.52          3.7/1000       effet délétère, significatif   élevée ⊕⊕⊕⊕                                            effet délétère remettant en cause le
+(serious gastrointestinal bleeding)            [1.21;1.91]   [1.5;6.6]                                                                                            bénéfice
+crucial
+
+événements cardiovasculaires (définition       0.92          -8.8/1000      nominalement significatif      élevée ⊕⊕⊕⊕                                            non concluant
+large)                                         [0.85;0.98]   [-15.5;-1.7]
+(cardiovascular events (broad))
+important
+
+
+
+
+          HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                                      3
+                                               Effet          Effet
+Critère                                                                      Démonstration statistique             Qualité des preuves                            Résumé / Conclusion
+                                               relatif        absolu
+
+hémorragies gastrointestinales                 1.41           3.9/1000       effet délétère, significatif          élevée ⊕⊕⊕⊕                                    effet délétère
+(gastrointestinal bleeding)                    [1.04;1.90]    [0.4;8.5]
+important
+
+survie sans démence et sans incapacité         1.01           1.0/1000       non significatif                      élevée ⊕⊕⊕⊕                                    non concluant
+(death, dementia, or persistent physical       [0.92;1.11]    [-7.7;10.4]
+disability)
+non important
+
+
+
+
+1.3 Profil d'évidence (Evidence profile)
+
+Critère                                                      ka   ROB       Het.    ind.    Imprécisionb    pub.    Effet relatif   risque de base   Effet absolu         NNTc     Qualité des preuves
+
+mortalité toutes causes                                      12     F        F       F            F         F       0.97            57.1/1000        -1.8/1000                     high
+(all cause death)                                                                                                   [0.92;1.02]                      [-4.3;0.9]                    ⊕⊕⊕⊕
+crucial
+
+mortalité cardiovasculaire                                   9      F        F       F            F         F       0.97            20.6/1000        -0.7/1000                     high
+(cardiovascular deaths)                                                                                             [0.87;1.07]                      [-2.7;1.5]                    ⊕⊕⊕⊕
+crucial
+
+événements cardiovasculaires                                 6      F        F       F            F         F       0.87            44.8/1000        -5.8/1000              172    high
+(cardiovascular events)                                                                                             [0.82;0.92]                      [-8.1;-3.4]                   ⊕⊕⊕⊕
+crucial
+
+décès coronariens                                            6      F        M       F            M         F       1.00            15.7/1000        0.0/1000                      moderate
+(coronary death)                                                                                                    [0.73;1.37]                      [-4.3;5.7]                    ⊕⊕⊕⊝
+crucial
+
+événements coronariens                                       4      F        F       F            M         F       0.89            67.6/1000        -7.2/1000                     high
+(coronary events)                                                                                                   [0.79;1.01]                      [-14.0;0.5]                   ⊕⊕⊕⊕
+crucial
+
+hémorragies fatales                                          2     NA        F       F            M         F       1.08            1.5/1000         0.1/1000                      high
+(fatal bleeding)                                                                                                    [0.62;1.88]                      [-0.6;1.3]                    ⊕⊕⊕⊕
+crucial
+
+AVC hémorragiques mortels                                    1      F        F       F             I        F       0.67            4.7/1000         -1.6/1000                     high
+(fatal haemorrhagic stroke)                                                                                         [0.11;4.00]                      [-4.2;14.1]                   ⊕⊕⊕⊕
+crucial
+
+hémorragies cérébrales                                       8     NA        F       F            M         F       1.17            2.7/1000         0.5/1000                      high
+(intracranial bleeding)                                                                                             [0.95;1.44]                      [-0.1;1.2]                    ⊕⊕⊕⊕
+crucial
+
+          HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                                     4
+Critère                                                   ka    ROB      Het.   ind.    Imprécisionb     pub.    Effet relatif   risque de base   Effet absolu   NNTc   Qualité des preuves
+
+hémorragies majeures                                       7     NA       F       F           F          F       1.38            13.3/1000        5.1/1000       -196   high
+(major bleeding)                                                                                                 [1.25;1.53]                      [3.3;7.1]             ⊕⊕⊕⊕
+crucial
+
+hémorragies gastrointestinales sévères                     3     NA       F       F           M          F       1.52            7.2/1000         3.7/1000       -267   high
+(serious gastrointestinal bleeding)                                                                              [1.21;1.91]                      [1.5;6.6]             ⊕⊕⊕⊕
+crucial
+
+événements cardiovasculaires (définition large)            5      F       F       F           F          F       0.92            104.3/1000       -8.8/1000       113   high
+(cardiovascular events (broad))                                                                                  [0.85;0.98]                      [-15.5;-1.7]          ⊕⊕⊕⊕
+important
+
+hémorragies gastrointestinales                             8     NA       F       F           M          F       1.41            9.5/1000         3.9/1000       -259   high
+(gastrointestinal bleeding)                                                                                      [1.04;1.90]                      [0.4;8.5]             ⊕⊕⊕⊕
+important
+
+survie sans démence et sans incapacité                     1      F       F       F           F          F       1.01            95.3/1000        1.0/1000              high
+(death, dementia, or persistent physical disability)                                                             [0.92;1.11]                      [-7.7;10.4]           ⊕⊕⊕⊕
+non important
+
+
+F: risque faible; M: risque modéré; I: risque important
+a k: nombre d'essais; ROB: risque de biais; het.: hétérogénéité; ind.: Caractère indirect; pub.: Biais de publication;
+
+
+b non pris en compte dans la qualité des preuves
+
+
+cNNT non rapporté si résultat non significatif
+
+
+
+
+          HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                          5
+1.4 Description des essais inclus
+
+1.4.1 Description des traitements
+                                                                        Control
+Study                  Studied treatment                                                  Remarks
+                                                                        treament
+
+TIPS-3 (Yusuf), 2021   Aspirin (enteric-coated)                         Placebo           2-by-2-by-2 factorial design with polypill/placebo, aspirin/placebo, and vitamin D/placebo. Eligible
+ NCT01646437           75 mg daily                                                        participants entered a run-in phase lasting 3 to 4 weeks, during which they received low dose polypill (half
+                                                                                          doses of blood-pressure–lowering medications plus 40 mg of simvastatin) and low-dose aspirin (75 mg)
+                                                                                          daily.
+
+ASCEND, 2018           Aspirin                                          Placebo           Eligible participants entered a 8-10 weeks prerandomization run-in phase, during which placebo aspirin
+ NCT00135226           100mg daily                                                        (and placebo n−3 fatty acids) was supplied.
+
+ASPREE, 2018           Aspirin (enteric-coated)                         Placebo           Eligible patients were enrolled in a 4-week placebo run-in phase. >= 80% rate of adherence to pill needed
+ NCT01038583           100 mg daily                                                       for randomization.
+
+ARRIVE, 2018           aspirin                                          placebo
+ NCT00501059           aspirin: enteric-coated aspirin tablets 100 mg   placebo tablets
+                       once daily                                       once daily
+
+AAA, 2010              aspirin                                          placebo
+ ISRCTN66587262        aspirin: 100mg daily
+
+
+JPAD, 2008             aspirin                                          no aspirin
+ NCT00110448           aspirin: 81 or 100mg once daily
+
+
+POPADAD aspirin,       aspirin                                          placebo           factorial design with antioxidant (vit E) capsule
+2008                   aspirin: 100mg daily
+ ISRCTN53295293
+
+Women’s Health         aspirin                                          placebo           factorial design: vitamin E vs placebo
+Study, 2005            aspirin: 100mg on altenate days (and vitamin
+                       E: 600 IU every other day: on altnernate days
+                       too)
+
+Primary Prevention     Aspirin                                          No aspirin        2x2 factorial design: aspirin/no aspirin, and vitamin E/no vitamin E
+Project, 2001          100 mg/d                                         (open
+                                                                        control)
+
+
+HOT, 1998              aspirin                                          placebo           factorial design with as 2nd factor the comparison of 3 BP targets. / antihypertensive therapy with the
+                       aspirin: 75 mg daily                                               long-acting calcium antagonist felodipine at a dse of 5mg once daily wasgiven to all patients.
+
+
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                                        6
+                                                                          Control
+Study                       Studied treatment                                            Remarks
+                                                                          treament
+
+Thrombosis                  Aspirin                                       Placebo        2x2 factorial design of aspirin and warfarin (all two vs placebo).
+Prevention Trial,           75 mg/d (controlled release)
+1998
+ NCT00000614
+
+Physicians Health           Aspirin                                       Placebo        2x2 factorial design with beta caroten vs placebo.
+Study, 1989                 325 mg daily
+ NCT00000500
+
+British Doctor’s Trial,     aspirin                                       no aspirin     placebo tablets were not used
+1988                        aspirin: 500 mg/d (soluble, or effervescent
+                            aspirin, as desired, or, if subsequently
+                            requested, 300 mg enteric coated aspirin)
+
+
+
+1.4.2 Description des patients
+                                                                                        Randomized
+Study                     Patients                                                                       Remarks
+                                                                                        patients
+
+TIPS-3 (Yusuf),           Men 50 years of age or older and women 55 years of age        2860 vs. 2853
+2021                      or older who did not have known cardiovascular disease
+ NCT01646437              but who had an elevated INTERHEART Risk Score
+                          indicating intermediate or high cardiovascular risk.
+
+ASCEND, 2018              Men and women at least 40 years of age who had                7740 vs. 7740
+ NCT00135226              diabetes (any type) but no evident cardiovascular
+                          disease.
+
+ASPREE, 2018              Community-dwelling persons in Australia and the United        9525 vs. 9589    Patients with a history of a diagnosed CVD event defined as MI, heart failure, angina
+ NCT01038583              States who were 70 years of age or older (or 65 years of                       pectoris, stroke, TIA, >50% carotid stenosis or previous carotid endarterectomy or stenting,
+                          age among blacks and Hispanics in the United States)                           coronary artery angioplasty orstenting, coronary artery bypass grafting, or abdominal aortic
+                          and did not have cardiovascular disease, dementia, or                          aneurysm were excluded.
+                          physical disability.
+
+ARRIVE, 2018              patients aged 55 years (men with 2 to 4 risk factors) or 60   6270 vs. 6276    exclusion criteria: history of vascular events (stroke, MI, coronary artery angioplasty or
+ NCT00501059              years (women with 3 or more risk factors) and older and                        stening), patients who required antiplatelet therapy, patients at high risk of gastrointestinal
+                          with an average cardiovascular risk, deemed to be                              bleeding or other bleeding, or diabetes
+                          moderate on the basis of the number of specific risk
+                          factors
+
+AAA, 2010                 men and women aged 50 to 80 years with asymptomatic           1675 vs. 1675    men and women aged 50 to 75 years at baseline with no history of vascular disease
+ ISRCTN66587262           atherosclerosis detected by low ankle brachial index
+                          (<=0.95)
+
+
+      HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                                          7
+                                                                                   Randomized
+Study                Patients                                                                      Remarks
+                                                                                   patients
+
+JPAD, 2008           Patients aged 30 to 85yr, with type 2 diabetes without a      1262 vs. 1277   Exclusion criteria: a history of coronary heart disease, history of cerebrovascular disease,
+NCT00110448          history of atherosclerotic disease                                            history of atherosclerotic disease
+
+POPADAD aspirin,     Men and women aged of 40yr or more, with diabetes             638 vs. 638     Exclusion criteria: people with evidence of symptomatic cardiovascular disease
+2008                 (type 1 or type 2), having asymptomatic peripheral arterial
+ISRCTN53295293       disease as detected by a lower than normal ankle
+                     brachial pressure index (=<0.99)
+
+Women’s Health       initially healthy women (health professional) 45 years of     19934 vs.
+Study, 2005          age or older, no history of coronary heart disease,           19942
+                     cerebrovascular disease, cancer
+
+Primary Prevention   Men and women aged 50 years or greater, with at least         2226 vs. 2269   Cardiovascular risk factors were defined as: old age (=<65 years), hypertension,
+Project, 2001        one of the major recognised cardiovascular risk factors.                      hypercholesterolemia, diabetes, obesity, or family history of premature myocardial
+                                                                                                   infarction
+
+HOT, 1998            Patients aged 50-80 with hypertension and diastolic blood     9399 vs. 9391
+                     pressure between 100 mmHG and 115 mmHG
+
+Thrombosis           Men aged between 45 and 69 years at high risk of              2545 vs. 2540   Values for six of the variables used in establishing risk (smoking history and, body-mass
+Prevention Trial,    ischaemic heart disease                                                       index (BMI), blood pressure, and blood taken to test total cholesterol and plasma fibrinogen
+1998                                                                                               concentrations and plasma factor VII coagulant activity) were weighted according to their
+NCT00000614                                                                                        association with the incidence of IHD in NPHS. The weighted values gave a score for each
+                                                                                                   man. Those in the top 20% of the risk score distribution were considered to be at high risk
+                                                                                                   and eligible for the treatment phase.
+
+Physicians Health    Healthy male physicians 40 to 84 years of age.                11037 vs.       Physicians were excluded if they had a personal history of MI, stroke or TIA, cancer
+Study, 1989                                                                        11034           (except melanoma skin cancer), current liver or rena disease, peptic ulcer, or gout.
+NCT00000500
+
+British Doctor’s     healthy male doctors resident in UK, without history of       3429 vs. 1710
+Trial, 1988          stroke or MI
+
+
+
+
+      HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                                  8
+                                                                                         Principales caractéristiques des patients
+
+
+
+
+                                                                                                                                                                                                           previous cardiovascular
+                                                                                                            smokers (current and
+
+
+
+
+                                                                                                                                                                                                                                     Eligibility lipid criteria
+
+
+
+
+                                                                                                                                                                                                                                                                                           Eligibility lipid criteria
+                                                                                                                                                       median/mean HDL-c
+                                                                                                                                   median/mean LDL-c
+
+
+
+
+                                                                                                                                                                                                                                                                  Eligibility other risk
+                                          Median/mean age
+
+
+
+
+                                                                                         hypertensive (%)
+
+
+
+
+                                                                                                                                                                                                                                                                                           total cholesterol
+                                                                                                                                                                           cholesterol total
+
+
+
+
+                                                                                                                                                                                                                                     LDL-c (mmol/L)
+                                                                                                                                                                           median/mean
+                                                                         diabetics (%)
+
+
+
+
+                                                                                                                                                                                                                                                                                           dosage (mg)
+                                                                                                            former) (%)
+                                                            female (%)
+
+
+
+
+                                                                                                                                                                                                           event (%)
+                                                                                                                                   (mmol/L)
+
+                                                                                                                                                       (mmol/L)
+
+
+
+                                                                                                                                                                           (mmol/L)
+
+
+
+
+                                                                                                                                                                                                                                                                                           (mmol/L)
+                                          (years)
+
+
+
+
+                                                                                                                                                                                                                                                                  factor
+Essai
+
+
+
+
+                                                                                                                                                                                               BMI
+TIPS-3 (Yusuf), 2021                      63.9              52.9         36.7            83.8               9.0                    NA                  NA                  NA                  NA          0.0                       NA                           Yes                      NA                75
+
+ASCEND, 2018                              63.2/63.3         37.4         94.1            61.6               53.8                   NA                  1.3                 4.1                 30.8/30.6   0.0                       NA                           No                       NA                100
+
+ASPREE, 2018                              74.0              56.4         10.8            74.4               3.8                    NA                  NA                  NA                  28.1/28.1   0.0                       NA                           No                       NA                100
+
+ARRIVE, 2018                              63.9              29.6         0               64.8               28.6                   NA                  NA                  NA                  28.3/28.5   0                                                                                                 100
+
+AAA, 2010                                 62.2/61.7         72           3               NA                 65.4                   NA                  NA                  6.2                 NA          0                         NA                           NA                       NA                100
+
+JPAD, 2008                                65/64             54.6         100             58.0               61.6                   NA                  1.4                 5.2/5.1             24          0                         NA                           NA                       NA                81 or 100
+
+POPADAD aspirin, 2008                     NA                55.9         100             NA                 66.1                   3.1                 1.25                5.55                NA          NA                        NA                           NA                       NA                100
+
+Women’s Health Study, 2005                54.6              100          2.6             25.9               13.1 (current)         NA                  NA                  NA                  26.0        0                         NA                           NA                       NA                100mg on alternate days
+
+Primary Prevention Project, 2001          64.4              57.5         16.5            68.2               38.9                   3.9                 1.4                 6.1                 27.6                                  NA                           Yes                      NA                100
+
+HOT, 1998                                 61.5              47           8               NA                 15.9                   NA                  NA                  NA                  NA          <10                       NA                           NA                       NA                75
+
+Thrombosis Prevention Trial, 1998         57.5              0.0          NA              NA                 41.2                   NA                  NA                  NA                  27.4        NA                        NA                           No                       NA                75
+
+Physicians Health Study, 1989             NA                0.0          2.4             NA                 50.3                   NA                  NA                  NA                  NA          0.0                       NA                           No                       NA                325
+
+British Doctor’s Trial, 1988              NA                0            2.0             9.9                75.5                   NA                  NA                  NA                  NA          0                         NA                           NA                       NA                500
+
+
+
+
+        HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                                                                                                                                                                      9
+1.4.3 Description méthode
+                                                                                                          Follow-
+                                                                                                                     Risk of
+Study               Primary endpoint                                   Blindness   Localisation           up                   Sponsor                    Remarks
+                                                                                                                     biais
+                                                                                                          duration
+
+TIPS-3 (Yusuf),     Death from cardiovascular causes, myocardial       Double-     86 centers in 9        4.6        low       The Wellcome Trust
+2021                infarction, or stroke.                             blind.      countries (India,      years.               and others.
+ NCT01646437                                                                       Philippines, and
+                                                                                   others).
+
+ASCEND, 2018        First serious vascular event (i.e., myocardial     Double-     United Kingdom.        7.4        low       Oxford University.         A two-tailed P value of less than
+ NCT00135226        infarction, stroke or transient ischemic attack,   blind.                             years.                                          0.05 was considered to indicate
+                    or death from any vascular cause, excluding                                                                                           statistical significance for
+                    any confirmed intracranial hemorrhage).                                                                                               theprimary efficacy and safety
+                                                                                                                                                          outcomes.
+
+ASPREE, 2018        Disability-free survival, which was defined as     Double-     Australia (16 sites)   4.7        low       National institute on
+ NCT01038583        survival free from dementia or persistent          blind.      and United States      years.               aging and others.
+                    physical disability.                                           (34 sites).
+
+ARRIVE, 2018        Composite outcomes: first occurence of             Double-     501 study sites in     60         low       Bayer                      At 2-sided at 5%
+ NCT00501059        cardiovascular death, myocardial infarction,       blind       seven countries        months
+                    unstable angina, stroke, or transient ischaemic                (Europe, USA)          (5yr)
+                    attack
+
+AAA, 2010           Composite of initial fatal or nonfatal coronary    Double      UK, Scotland           8.2 y      low       British Heart Foundation   At 2-sided at 5%
+ ISRCTN66587262     event or stroke or revascularisation               blind                              (mean)
+
+JPAD, 2008          Composite of sudden death; death from              Open        In 163 institutions    4.37yr     low       Kumamoto University        Blinded end point assessment / 2-
+ NCT00110448        coronary, cerebrovascular, and aortic causes;      label       in Japan                                                               sided alpha level of 0.05
+                    nonfatal MI; unstable angina; newly developed
+                    exertional angina; nonfatal stroke, transient
+                    ischemic attack, nonfatal and peripheral
+                    vascular disease.
+
+POPADAD             Two hierarchical composite primary end             Double      Scotland               6.7yr      low       Bayer                      2x2 factorial design
+aspirin, 2008       points: 1/death from coronary heart disease or     blind
+ ISRCTN53295293     stroke, non-fatal myocardial infarction or
+                    stroke, or above ankle amputation for critical
+                    limb ischaemia; and 2/death from coronary
+                    heart disease or stroke.
+
+Women’s Health      Combination of nonfatal myocardial infarction,     Double      USA ?                  10.1yr     low       Bayer                      Run in period of 3 months of
+Study, 2005         nonfatal stroke, and death from cardiovascular     blind                                                                              placebo (compliance with long
+                    causes                                                                                                                                term trt) /
+
+
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                              10
+                                                                                                        Follow-
+                                                                                                                    Risk of
+Study               Primary endpoint                                    Blindness   Localisation        up                     Sponsor                 Remarks
+                                                                                                                    biais
+                                                                                                        duration
+
+Primary             Cardiovascular death, non-fatal myocardial          Open-       Italy.              3.6         high
+Prevention          infarction, and non-fatal stroke.                   label.                          years.
+Project, 2001
+
+
+HOT, 1998           (fatal and non-fatal) myocardial infarctions, all   Double      From 26 countries   3.8yr       low
+                    (fatal and non-fatal) strokes, and all other        blind       in Europe, North
+                    cardiovascular deaths                                           and South
+                                                                                    America, and Asia
+
+Thrombosis          Ischaemic heart disease defined as the sum of       Double-     United Kingdom      6.8         some       The Medical Research    An O’Brien and Fleming stopping
+Prevention Trial,   coronary death and fatal and non-fatal              blind.      (108 sites).        years.      concerns   Council, the British    procedure with a final type-I error
+1998                myocardial infarction.                                                                                     Heart Foundation,       of 0.01 was used for each
+NCT00000614                                                                                                                    DuPont Pharma and       contrast of main effects on the
+                                                                                                                               Bayer Corporation.      primary outcome measure, fatal
+                                                                                                                                                       plus non-fatal IHD.
+
+Physicians Health   Not defined (supposed to be cardiovascular          Double-     United States.      5.0 years   some       National Institues of
+Study, 1989         mortality).                                         blind.                                      concerns   Health.
+NCT00000500
+
+British Doctor’s    Not defined                                         Open        UK                  5.5 yr      high
+Trial, 1988                                                             label
+
+
+
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                           11
+1.4.4 Risque de biais des essais
+
+
+
+
+                            Bias due to             Bias due to deviation from intented   Bias due to missing   Bias due to outcome   Bias due to selection of
+ Study                                                                                                                                                           Overall
+                            randomisation           intervention                          data                  measurement           reported result
+
+ TIPS-3 (Yusuf), 2021       Low                     Low                                   Low                   Low                   Low                        Low
+
+ ASCEND, 2018               Low                     Low                                   Low                   Low                   Low                        Low
+
+ ASPREE, 2018               Low                     Low                                   Low                   Low                   Low                        Low
+
+ ARRIVE, 2018               Low                     Low                                   Low                   Low                   Low                        Low
+
+ AAA, 2010                  Low                     Low                                   Low                   Low                   Low                        Low
+
+ JPAD, 2008                 Low                     Low                                   Low                   Low                   Low                        Low
+
+ POPADAD aspirin, 2008      Low                     Low                                   Low                   Low                   Low                        Low
+
+ Women’s Health Study,      Low                     Low                                   Low                   Low                   Low                        Low
+ 2005
+
+ Primary Prevention         Low                     Some concerns                         Low                   High                  Low                        High
+ Project, 2001
+
+ HOT, 1998                  Low                     Low                                   Low                   Low                   Low                        Low
+
+ Thrombosis Prevention      Low                     Low                                   Low                   Low                   Some concerns              Some
+ Trial, 1998                                                                                                                                                     concerns
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                 12
+                               Bias due to           Bias due to deviation from intented   Bias due to missing   Bias due to outcome   Bias due to selection of
+Study                                                                                                                                                             Overall
+                               randomisation         intervention                          data                  measurement           reported result
+
+Physicians Health Study,       Low                   Low                                   Low                   Low                   Some concerns              Some
+1989                                                                                                                                                              concerns
+
+British Doctor’s Trial, 1988   Low                   Some concerns                         Some concerns         High                  Some concerns              High
+
+
+
+1.5
+
+
+
+
+      HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                 13
+1.6 Résultats des méta-analyses (forest plots)
+
+1.6.1 mortalité toutes causes
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   14
+1.6.2 mortalité cardiovasculaire
+
+
+
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   15
+1.6.3 événements cardiovasculaires
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   16
+1.6.4 décès coronariens
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   17
+1.6.5 événements coronariens
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   18
+1.6.6 hémorragies fatales
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   19
+1.6.7 AVC hémorragiques mortels
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   20
+1.6.8 hémorragies cérébrales
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   21
+1.6.9 hémorragies majeures
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   22
+1.6.10 hémorragies gastrointestinales sévères
+
+
+
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   23
+1.6.11 événements cardiovasculaires (définition large)
+
+
+
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   24
+1.6.12 hémorragies gastrointestinales
+
+
+
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   25
+1.6.13 survie sans démence et sans incapacité
+
+
+
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   26
+1.7 Références
+
+TIPS-3 (Yusuf), 2021
+     Yusuf S et al. Polypill with or without Aspirin in Persons without Cardiovascular Disease.. New England Journal of Medicine. PMID:33186492
+     DOI:10.1056/NEJMoa2028220
+
+ASCEND, 2018
+     Anonynous. Effects of Aspirin for Primary Prevention in Persons with Diabetes Mellitus.. N Engl J Med 2018;:. PMID:30146931 DOI:
+     Parish S. Effect of low-dose aspirin on urinary 11-dehydro-thromboxane B2 in the ASCEND (A Study of Cardiovascular Events iN Diabetes) randomized controlled trial..
+     Trials 2023; 24:166-.. PMID:36871000 DOI:166
+
+ASPREE, 2018
+     Cloud GC. Low-Dose Aspirin and the Risk of Stroke and Intracerebral Bleeding in Healthy Older People: Secondary Analysis of a Randomized Clinical Trial.. JAMA
+     Netw Open 2023; 6:e2325803-.. PMID:37494038 DOI:e2325803
+     McNeil. Effect of Aspirin on Disability-free Survival in the Healthy Elderly.. N. Engl. J. Med. 2018; 379:1499-1508. PMID:30221596 DOI:10.1056/NEJMoa1800722
+     McNeil. Baseline Characteristics of Participants in the ASPREE (ASPirin in Reducing Events in the Elderly) Study.. J Gerontol A Biol Sci Med Sci 2017; 72:1586-
+     1593. PMID:28329340 DOI:10.1093/gerona/glw342
+
+ARRIVE, 2018
+     Gaziano JM et al. Use of aspirin to reduce risk of initial vascular events in patients at moderate risk of cardiovascular disease (ARRIVE): a randomised, double-blind,
+     placebo-controlled trial.. The Lancet. PMID:30158069 DOI:10.1016/S0140-6736(18)31924-X
+
+AAA, 2010
+     Fowkes FG, Price JF, Stewart MC, Butcher I, Leng GC, Pell AC, Sandercock PA, Fox KA, Lowe GD, Murray GD. Aspirin for prevention of cardiovascular events in a general
+     population screened for a low ankle brachial index: a randomized controlled trial.. JAMA 2010 Mar 3;303:841-8. PMID:20197530 DOI:10.1001/jama.2010.221
+
+RCASS (Mok), 2009
+     Mok VC. Statins for asymptomatic middle cerebral artery stenosis: The Regression of Cerebral Artery Stenosis study.. Cerebrovasc Dis 2009;28(1):18-25..
+     PMID:19420918 DOI:10.1159/000215939
+
+JPAD, 2008
+     Ogawa H, Nakayama M, Morimoto T, Uemura S, Kanauchi M, Doi N, Jinnouchi H, Sugiyama S, Saito Y. Low-dose aspirin for primary prevention of atherosclerotic events
+     in patients with type 2 diabetes: a randomized controlled trial.. JAMA 2008;300:2134-41. PMID:18997198 DOI:
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                27
+POPADAD aspirin, 2008
+     Belch J. The prevention of progression of arterial disease and diabetes (POPADAD) trial: factorial randomised placebo controlled trial of aspirin and antioxidants in
+     patients with diabetes and asymptomatic peripheral arterial disease.. BMJ 2008 Oct 16;337:a1840.. PMID:18927173 DOI:10.1136/bmj.a1840
+
+Women’s Health Study, 2005
+     Rexrode KM, Lee IM, Cook NR, Hennekens CH, Buring JE. Baseline characteristics of participants in the Women's Health Study.. J Womens Health Gend Based Med
+     2000;9:19-27. PMID:10718501 DOI:10.1089/152460900318911
+     Ridker PM, Cook NR, Lee IM, Gordon D, Gaziano JM, Manson JE, Hennekens CH, Buring JE. A randomized trial of low-dose aspirin in the primary prevention of
+     cardiovascular disease in women.. N Engl J Med 2005 Mar 31;352:1293-304. PMID:15753114 DOI:
+
+Primary Prevention Project, 2001
+     de Gaetano G. Low-dose aspirin and vitamin E in people at cardiovascular risk: a randomised trial in general practice. Collaborative Group of the Primary Prevention
+     Project.. Lancet 2001 Jan 13;357:89-95. PMID:11197445 DOI:
+
+HOT, 1998
+     Hansson L, Zanchetti A. The Hypertension Optimal Treatment (HOT) Study--patient characteristics: randomization, risk profiles, and early blood pressure results..
+     Blood Press 1994;3:322-7. PMID:7866597 DOI:
+     Hansson L, Zanchetti A, Carruthers SG, Dahlof B, Elmfeldt D, Julius S, Menard J, Rahn KH, Wedel H, Westerling S. Effects of intensive blood-pressure lowering and low-
+     dose aspirin in patients with hypertension: principal results of the Hypertension Optimal Treatment (HOT) randomised trial. HOT Study Group.. Lancet 1998 Jun
+     13;351:1755-62. PMID:9635947 DOI:
+     The HOT Study Group. The Hypertension Optimal Treatment Study (the HOT Study).. Blood Press 1993 Mar;2(1):62-8.. PMID:8193735
+     DOI:10.3109/08037059309077529
+
+Thrombosis Prevention Trial, 1998
+     Anonynous. Thrombosis prevention trial: randomised trial of low-intensity oral anticoagulation with warfarin and low-dose aspirin in the primary prevention of ischaemic
+     heart disease in men at increased risk. The Medical Research Council's General Practice Rese.. Lancet 1998; 351:233-41. PMID:9457092 DOI:
+     Meade. Randomized controlled trial of low dose warfarin in the primary prevention of ischaemic heart disease in men at high risk: design and pilot study.. Eur. Heart J.
+     1988; 9:836-43. PMID:3053176 DOI:10.1093/oxfordjournals.eurheartj.a062576
+
+Physicians Health Study, 1989
+     Anonynous. Final report on the aspirin component of the ongoing Physicians' Health Study. Steering Committee of the Physicians' Health Study Research Group.. N
+     Engl J Med 1989 Jul 20;321:129-35. PMID:2664509 DOI:
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                 28
+      Steering Committee of the Physicians' Health Study Research Group. Preliminary report: Findings from the aspirin component of the ongoing Physicians' Health Study..
+      N Engl J Med . 1988 Jan 28;318(4):262-4. PMID:3275899 DOI:: 10.1056/NEJM198801283180431
+
+British Doctor’s Trial, 1988
+      Peto R, Gray R, Collins R, Wheatley K, Hennekens C, Jamrozik K, Warlow C, Hafner B, Thompson E, Norton S. Randomised trial of prophylactic daily aspirin in British
+      male doctors.. Br Med J (Clin Res Ed) 1988 Jan 30;296:313-6. PMID:3125882 DOI:
+
+
+
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                              29
+2 Pico n°137 - prévention primaire - Aspirine versus témoin - femmes
+
+2.1 Interprétation
+
+Résultats en faveur d'une recommandation pour forte :
+
+      aucun résultat
+
+Résultats en faveur d'une recommandation pour faible :
+
+      aucun résultat
+
+Résultats insuffisamment probants pour baser une recommandation :
+
+     •   résultat non concluant pour les mortalité toutes causes
+
+     •   résultat non concluant pour les mortalité cardiovasculaire
+
+     •   résultat non concluant pour les événements cardiovasculaires
+
+Résultats en faveur d'une recommandation contre faible :
+
+      aucun résultat
+
+Résultats en faveur d'une recommandation contre forte :
+
+     •   augmentation relative de 40% des hémorragies gastrointestinales sévères (différence absolue 1.8/1000)
+
+
+
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   30
+2.2 Résumé des résultats (Summary of findings)
+
+Critère                                            Effet relatif   Effet absolu   Démonstration statistique      Qualité des preuves   Résumé / Conclusion
+
+mortalité toutes causes                            0.95            -1.6/1000      non significatif               élevée ⊕⊕⊕⊕           non concluant
+(all cause death)                                  [0.85;1.06]     [-4.8;2.0]
+crucial
+
+mortalité cardiovasculaire                         0.95            -0.3/1000      non significatif               élevée ⊕⊕⊕⊕           non concluant
+(cardiovascular deaths)                            [0.74;1.22]     [-1.6;1.4]
+crucial
+
+événements cardiovasculaires                       0.91            -2.4/1000      non significatif               élevée ⊕⊕⊕⊕           non concluant
+(cardiovascular events)                            [0.80;1.03]     [-5.2;0.9]
+crucial
+
+hémorragies cérébrales                             1.24            0.5/1000       non significatif               élevée ⊕⊕⊕⊕           effet délétère non formellement exclu
+(intracranial bleeding)                            [0.82;1.87]     [-0.4;1.8]
+crucial
+
+hémorragies gastrointestinales sévères             1.40            1.8/1000       effet délétère, significatif   élevée ⊕⊕⊕⊕           effet délétère remettant en cause le bénéfice
+(serious gastrointestinal bleeding)                [1.07;1.83]     [0.3;3.8]
+crucial
+
+
+
+
+          HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                       31
+2.3 Profil d'évidence (Evidence profile)
+
+Critère                                                ka    ROB      Het.     ind.     Imprécisionb      pub.     Effet relatif        risque de base       Effet absolu         NNTc     Qualité des preuves
+
+mortalité toutes causes                                1       F        F        F            F           F        0.95                 32.2/1000            -1.6/1000                     high
+(all cause death)                                                                                                  [0.85;1.06]                               [-4.8;2.0]                    ⊕⊕⊕⊕
+crucial
+
+mortalité cardiovasculaire                             1       F        F        F            M           F        0.95                 6.3/1000             -0.3/1000                     high
+(cardiovascular deaths)                                                                                            [0.74;1.22]                               [-1.6;1.4]                    ⊕⊕⊕⊕
+crucial
+
+événements cardiovasculaires                           1       F        F        F            F           F        0.91                 26.2/1000            -2.4/1000                     high
+(cardiovascular events)                                                                                            [0.80;1.03]                               [-5.2;0.9]                    ⊕⊕⊕⊕
+crucial
+
+hémorragies cérébrales                                 1       F        F        F            M           F        1.24                 2.1/1000             0.5/1000                      high
+(intracranial bleeding)                                                                                            [0.82;1.87]                               [-0.4;1.8]                    ⊕⊕⊕⊕
+crucial
+
+hémorragies gastrointestinales sévères                 1      NA        F        F            M           F        1.40                 4.6/1000             1.8/1000               -543   high
+(serious gastrointestinal bleeding)                                                                                [1.07;1.83]                               [0.3;3.8]                     ⊕⊕⊕⊕
+crucial
+
+
+ F: risque faible; M: risque modéré; I: risque important
+a k: nombre d'essais; ROB: risque de biais; het.: hétérogénéité; ind.: Caractère indirect; pub.: Biais de publication;
+
+
+b non pris en compte dans la qualité des preuves
+
+
+cNNT non rapporté si résultat non significatif
+
+
+
+
+2.4 Description des essais inclus
+
+2.4.1 Description des traitements
+Study                                 Studied treatment                                                                                            Control treament       Remarks
+
+Women’s Health Study, 2005            aspirin                                                                                                      placebo                factorial design: vitamin E vs placebo
+                                      aspirin: 100mg on altenate days (and vitamin E: 600 IU every other day: on altnernate days too)
+
+
+
+
+          HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                                               32
+2.4.2 Description des patients
+                                                                                                                                                                                                                                                                                                                        Randomized
+Study                           Patients                                                                                                                                                                                                                                                                                                  Remarks
+                                                                                                                                                                                                                                                                                                                        patients
+
+Women’s Health Study,           initially healthy women (health professional) 45 years of age or older, no history of coronary heart disease, cerebrovascular                                                                                                                                                           19934 vs. 19942
+2005                            disease, cancer
+
+
+
+
+                                                                                                              Principales caractéristiques des patients
+
+
+
+
+                                                                                                                                                                                                                 previous cardiovascular
+                                                                                                                  smokers (current and
+
+
+
+
+                                                                                                                                                                                                                                           Eligibility lipid criteria
+
+
+
+
+                                                                                                                                                                                                                                                                                                 Eligibility lipid criteria
+                                                                                                                                                                         median/mean HDL-c
+                                                                                                                                                     median/mean LDL-c
+
+
+
+
+                                                                                                                                                                                                                                                                        Eligibility other risk
+                                            Median/mean age
+
+
+
+
+                                                                                           hypertensive (%)
+
+
+
+
+                                                                                                                                                                                                                                                                                                 total cholesterol
+                                                                                                                                                                                             cholesterol total
+
+
+
+
+                                                                                                                                                                                                                                           LDL-c (mmol/L)
+                                                                                                                                                                                             median/mean
+                                                                           diabetics (%)
+
+
+
+
+                                                                                                                                                                                                                                                                                                 dosage (mg)
+                                                                                                                  former) (%)
+                                                              female (%)
+
+
+
+
+                                                                                                                                                                                                                 event (%)
+                                                                                                                                                     (mmol/L)
+
+
+                                                                                                                                                                         (mmol/L)
+
+
+
+                                                                                                                                                                                             (mmol/L)
+
+
+
+
+                                                                                                                                                                                                                                                                                                 (mmol/L)
+                                            (years)
+
+
+
+
+                                                                                                                                                                                                                                                                        factor
+ Essai
+
+
+
+
+                                                                                                                                                                                             BMI
+Women’s Health Study, 2005                  54.6              100          2.6             25.9                  13.1 (current)                      NA                  NA                  NA          26.0    0                         NA                           NA                       NA                 100mg on alternate days
+
+
+
+
+2.4.3 Description méthode
+                                                                                                                                                                                             Follow-up           Risk of
+Study                    Primary endpoint                                                                                                Blindness   Localisation                                                                                           Sponsor                              Remarks
+                                                                                                                                                                                             duration            biais
+
+Women’s Health           Combination of nonfatal myocardial infarction, nonfatal                                                         Double      USA ?                                   10.1yr              low                                        Bayer                                Run in period of 3 months of placebo
+Study, 2005              stroke, and death from cardiovascular causes                                                                    blind                                                                                                                                                   (compliance with long term trt) /
+
+
+
+
+         HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                                                                                                                                                                                   33
+2.4.4 Risque de biais des essais
+
+
+
+
+                          Bias due to             Bias due to deviation from intented     Bias due to missing   Bias due to outcome   Bias due to selection of
+ Study                                                                                                                                                           Overall
+                          randomisation           intervention                            data                  measurement           reported result
+
+ Women’s Health Study,    Low                     Low                                     Low                   Low                   Low                        Low
+ 2005
+
+
+
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                          34
+2.5 Résultats des méta-analyses (forest plots)
+
+2.5.1 mortalité toutes causes
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   35
+2.5.2 mortalité cardiovasculaire
+
+
+
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   36
+2.5.3 événements cardiovasculaires
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   37
+2.5.4 hémorragies cérébrales
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   38
+2.5.5 hémorragies gastrointestinales sévères
+
+
+
+
+2.6 Références
+
+Women’s Health Study, 2005
+     Rexrode KM, Lee IM, Cook NR, Hennekens CH, Buring JE. Baseline characteristics of participants in the Women's Health Study.. J Womens Health Gend Based Med
+     2000;9:19-27. PMID:10718501 DOI:10.1089/152460900318911
+     Ridker PM, Cook NR, Lee IM, Gordon D, Gaziano JM, Manson JE, Hennekens CH, Buring JE. A randomized trial of low-dose aspirin in the primary prevention of
+     cardiovascular disease in women.. N Engl J Med 2005 Mar 31;352:1293-304. PMID:15753114 DOI:
+
+
+
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                          39
+3 Pico n°201 - prévention primaire - Aspirine versus témoin - hommes
+
+3.1 Interprétation
+
+Résultats en faveur d'une recommandation pour forte :
+
+      aucun résultat
+
+Résultats en faveur d'une recommandation pour faible :
+
+      aucun résultat
+
+Résultats insuffisamment probants pour baser une recommandation :
+
+     •   résultat non concluant pour les mortalité toutes causes
+
+     •   résultat non concluant pour les mortalité cardiovasculaire
+
+     •   résultat non concluant pour les événements cardiovasculaires
+
+     •   résultat non concluant pour les décès coronariens
+
+     •   résultat non concluant pour les événements coronariens
+
+Résultats en faveur d'une recommandation contre faible :
+
+      aucun résultat
+
+Résultats en faveur d'une recommandation contre forte :
+
+      aucun résultat
+
+
+
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   40
+3.2 Résumé des résultats (Summary of findings)
+
+Critère                                Effet relatif   Effet absolu   Démonstration statistique   Qualité des preuves                                            Résumé / Conclusion
+
+mortalité toutes causes                0.97            -2.2/1000      non significatif            modérée ⊕⊕⊕⊝                                                   non concluant
+(all cause death)                      [0.86;1.08]     [-8.6;5.0]                                 downgrading de 1 point en raison d'un risque de biais modéré
+crucial
+
+mortalité cardiovasculaire             1.14            2.2/1000       non significatif            élevée ⊕⊕⊕⊕                                                    non concluant
+(cardiovascular deaths)                [0.87;1.49]     [-1.9;7.6]
+crucial
+
+événements cardiovasculaires           0.76            -6.1/1000      nominalement significatif   modérée ⊕⊕⊕⊝                                                   non concluant
+(cardiovascular events)                [0.64;0.91]     [-9.3;-2.3]                                downgrading de 1 point en raison d'un risque de biais modéré
+crucial
+
+décès coronariens                      0.82            -2.1/1000      non significatif            modérée ⊕⊕⊕⊝                                                   non concluant
+(coronary death)                       [0.40;1.69]     [-7.0;8.0]                                 downgrading de 1 point en raison d'une hétérogénéité modérée
+crucial
+
+événements coronariens                 0.80            -15.2/1000     nominalement significatif   élevée ⊕⊕⊕⊕                                                    non concluant
+(coronary events)                      [0.64;0.99]     [-27.0;-0.5]
+crucial
+
+hémorragies cérébrales                 1.08            0.3/1000       non significatif            élevée ⊕⊕⊕⊕                                                    effet délétère non formellement exclu
+(intracranial bleeding)                [0.41;2.85]     [-2.1;6.5]
+crucial
+
+hémorragies majeures                   1.54            2.8/1000       non significatif            élevée ⊕⊕⊕⊕                                                    effet délétère non formellement exclu
+(major bleeding)                       [0.76;3.10]     [-1.2;10.7]
+crucial
+
+hémorragies gastrointestinales         1.19            1.0/1000       non significatif            élevée ⊕⊕⊕⊕                                                    effet délétère non formellement exclu
+(gastrointestinal bleeding)            [0.69;2.05]     [-1.6;5.3]
+important
+
+
+
+
+          HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                                     41
+3.3 Profil d'évidence (Evidence profile)
+
+Critère                                      ka    ROB     Het.    ind.      Imprécisionb     pub.     Effet relatif     risque de base   Effet absolu   NNTc   Qualité des preuves
+
+mortalité toutes causes                      3      M        F       F            F           F        0.97              63.2/1000        -2.2/1000             moderate
+(all cause death)                                                                                      [0.86;1.08]                        [-8.6;5.0]            ⊕⊕⊕⊝
+crucial
+
+mortalité cardiovasculaire                   2      F        F       F            M           F        1.14              15.4/1000        2.2/1000              high
+(cardiovascular deaths)                                                                                [0.87;1.49]                        [-1.9;7.6]            ⊕⊕⊕⊕
+crucial
+
+événements cardiovasculaires                 1      M        F       F            M           F        0.76              25.6/1000        -6.1/1000       164   moderate
+(cardiovascular events)                                                                                [0.64;0.91]                        [-9.3;-2.3]           ⊕⊕⊕⊝
+crucial
+
+décès coronariens                            2      F        M       F            M           F        0.82              11.6/1000        -2.1/1000             moderate
+(coronary death)                                                                                       [0.40;1.69]                        [-7.0;8.0]            ⊕⊕⊕⊝
+crucial
+
+événements coronariens                       1      F        F       F            M           F        0.80              74.8/1000        -15.2/1000       66   high
+(coronary events)                                                                                      [0.64;0.99]                        [-27.0;-0.5]          ⊕⊕⊕⊕
+crucial
+
+hémorragies cérébrales                       1     NA        F       F            M           F        1.08              3.5/1000         0.3/1000              high
+(intracranial bleeding)                                                                                [0.41;2.85]                        [-2.1;6.5]            ⊕⊕⊕⊕
+crucial
+
+hémorragies majeures                         1     NA        F       F             I          F        1.54              5.1/1000         2.8/1000              high
+(major bleeding)                                                                                       [0.76;3.10]                        [-1.2;10.7]           ⊕⊕⊕⊕
+crucial
+
+hémorragies gastrointestinales               2     NA        F       F            M           F        1.19              5.1/1000         1.0/1000              high
+(gastrointestinal bleeding)                                                                            [0.69;2.05]                        [-1.6;5.3]            ⊕⊕⊕⊕
+important
+
+
+ F: risque faible; M: risque modéré; I: risque important
+a k: nombre d'essais; ROB: risque de biais; het.: hétérogénéité; ind.: Caractère indirect; pub.: Biais de publication;
+
+
+b non pris en compte dans la qualité des preuves
+
+
+cNNT non rapporté si résultat non significatif
+
+
+
+
+          HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                    42
+3.4 Description des essais inclus
+
+3.4.1 Description des traitements
+                                                                                                                                       Control
+Study                            Studied treatment                                                                                                  Remarks
+                                                                                                                                       treament
+
+Thrombosis Prevention Trial,     Aspirin                                                                                               Placebo      2x2 factorial design of aspirin and warfarin (all two
+1998                             75 mg/d (controlled release)                                                                                       vs placebo).
+ NCT00000614
+
+Physicians Health Study,         Aspirin                                                                                               Placebo      2x2 factorial design with beta caroten vs placebo.
+1989                             325 mg daily
+ NCT00000500
+
+British Doctor’s Trial, 1988     aspirin                                                                                               no aspirin   placebo tablets were not used
+                                 aspirin: 500 mg/d (soluble, or effervescent aspirin, as desired, or, if subsequently requested, 300
+                                 mg enteric coated aspirin)
+
+
+
+3.4.2 Description des patients
+                                                        Randomized
+Study                 Patients                                              Remarks
+                                                        patients
+
+Thrombosis            Men aged between 45 and           2545 vs. 2540       Values for six of the variables used in establishing risk (smoking history and, body-mass index (BMI), blood pressure,
+Prevention Trial,     69 years at high risk of                              and blood taken to test total cholesterol and plasma fibrinogen concentrations and plasma factor VII coagulant activity)
+1998                  ischaemic heart disease                               were weighted according to their association with the incidence of IHD in NPHS. The weighted values gave a score for
+ NCT00000614                                                                each man. Those in the top 20% of the risk score distribution were considered to be at high risk and eligible for the
+                                                                            treatment phase.
+
+Physicians Health     Healthy male physicians 40        11037 vs.           Physicians were excluded if they had a personal history of MI, stroke or TIA, cancer (except melanoma skin cancer),
+Study, 1989           to 84 years of age.               11034               current liver or rena disease, peptic ulcer, or gout.
+ NCT00000500
+
+British Doctor’s      healthy male doctors              3429 vs. 1710
+Trial, 1988           resident in UK, without
+                      history of stroke or MI
+
+
+
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                                          43
+                                                                                 Principales caractéristiques des patients
+
+
+
+
+                                                                                                                                                                                                                           previous cardiovascular
+                                                                                                                                 smokers (current and
+
+
+
+
+                                                                                                                                                                                                                                                     Eligibility lipid criteria
+
+
+
+
+                                                                                                                                                                                                                                                                                                           Eligibility lipid criteria
+                                                                                                                                                                            median/mean HDL-c
+                                                                                                                                                        median/mean LDL-c
+
+
+
+
+                                                                                                                                                                                                                                                                                  Eligibility other risk
+                                                             Median/mean age
+
+
+
+
+                                                                                                              hypertensive (%)
+
+
+
+
+                                                                                                                                                                                                                                                                                                           total cholesterol
+                                                                                                                                                                                                cholesterol total
+
+
+
+
+                                                                                                                                                                                                                                                     LDL-c (mmol/L)
+                                                                                                                                                                                                median/mean
+                                                                                             diabetics (%)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                        dosage (mg)
+                                                                                                                                 former) (%)
+                                                                                female (%)
+
+
+
+
+                                                                                                                                                                                                                           event (%)
+                                                                                                                                                        (mmol/L)
+
+
+                                                                                                                                                                            (mmol/L)
+
+
+
+
+                                                                                                                                                                                                (mmol/L)
+
+
+
+
+                                                                                                                                                                                                                                                                                                           (mmol/L)
+                                                             (years)
+
+
+
+
+                                                                                                                                                                                                                                                                                  factor
+ Essai
+
+
+
+
+                                                                                                                                                                                                                    BMI
+Thrombosis Prevention Trial, 1998                            57.5               0.0          NA               NA                 41.2                   NA                  NA                  NA                  27.4   NA                        NA                           No                       NA                           75
+
+Physicians Health Study, 1989                                NA                 0.0          2.4              NA                 50.3                   NA                  NA                  NA                  NA     0.0                       NA                           No                       NA                           325
+
+British Doctor’s Trial, 1988                                 NA                 0            2.0              9.9                75.5                   NA                  NA                  NA                  NA     0                         NA                           NA                       NA                           500
+
+
+
+
+3.4.3 Description méthode
+                                                                                                             Follow-up                   Risk of
+Study                  Primary endpoint                   Blindness            Localisation                                                                          Sponsor                                               Remarks
+                                                                                                             duration                    biais
+
+Thrombosis             Ischaemic heart disease defined    Double-              United                        6.8 years.                  some                        The Medical Research                                  An O’Brien and Fleming stopping procedure
+Prevention Trial,      as the sum of coronary death and   blind.               Kingdom (108                                              concerns                    Council, the British Heart                            with a final type-I error of 0.01 was used for
+1998                   fatal and non-fatal myocardial                          sites).                                                                               Foundation, DuPont Pharma                             each contrast of main effects on the primary
+  NCT00000614          infarction.                                                                                                                                   and Bayer Corporation.                                outcome measure, fatal plus non-fatal IHD.
+
+Physicians             Not defined (supposed to be        Double-              United States.                5.0 years                   some                        National Institues of Health.
+Health Study,          cardiovascular mortality).         blind.                                                                         concerns
+1989
+  NCT00000500
+
+British Doctor’s       Not defined                        Open                 UK                            5.5 yr                      high
+Trial, 1988                                               label
+
+
+
+
+         HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                                                                                                                                                                             44
+3.4.4 Risque de biais des essais
+
+
+
+
+                                Bias due to          Bias due to deviation from intented   Bias due to missing   Bias due to outcome   Bias due to selection of
+ Study                                                                                                                                                            Overall
+                                randomisation        intervention                          data                  measurement           reported result
+
+ Thrombosis Prevention          Low                  Low                                   Low                   Low                   Some concerns              Some
+ Trial, 1998                                                                                                                                                      concerns
+
+ Physicians Health Study,       Low                  Low                                   Low                   Low                   Some concerns              Some
+ 1989                                                                                                                                                             concerns
+
+ British Doctor’s Trial, 1988   Low                  Some concerns                         Some concerns         High                  Some concerns              High
+
+
+
+
+      HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                 45
+3.5 Résultats des méta-analyses (forest plots)
+
+3.5.1 mortalité toutes causes
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   46
+3.5.2 mortalité cardiovasculaire
+
+
+
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   47
+3.5.3 événements cardiovasculaires
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   48
+3.5.4 décès coronariens
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   49
+3.5.5 événements coronariens
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   50
+3.5.6 hémorragies cérébrales
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   51
+3.5.7 hémorragies majeures
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   52
+3.5.8 hémorragies gastrointestinales
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   53
+3.6 Références
+
+Thrombosis Prevention Trial, 1998
+      Anonynous. Thrombosis prevention trial: randomised trial of low-intensity oral anticoagulation with warfarin and low-dose aspirin in the primary prevention of ischaemic
+      heart disease in men at increased risk. The Medical Research Council's General Practice Rese.. Lancet 1998; 351:233-41. PMID:9457092 DOI:
+      Meade. Randomized controlled trial of low dose warfarin in the primary prevention of ischaemic heart disease in men at high risk: design and pilot study.. Eur. Heart J.
+      1988; 9:836-43. PMID:3053176 DOI:10.1093/oxfordjournals.eurheartj.a062576
+
+Physicians Health Study, 1989
+      Anonynous. Final report on the aspirin component of the ongoing Physicians' Health Study. Steering Committee of the Physicians' Health Study Research Group.. N
+      Engl J Med 1989 Jul 20;321:129-35. PMID:2664509 DOI:
+      Steering Committee of the Physicians' Health Study Research Group. Preliminary report: Findings from the aspirin component of the ongoing Physicians' Health Study..
+      N Engl J Med . 1988 Jan 28;318(4):262-4. PMID:3275899 DOI:: 10.1056/NEJM198801283180431
+
+British Doctor’s Trial, 1988
+      Peto R, Gray R, Collins R, Wheatley K, Hennekens C, Jamrozik K, Warlow C, Hafner B, Thompson E, Norton S. Randomised trial of prophylactic daily aspirin in British
+      male doctors.. Br Med J (Clin Res Ed) 1988 Jan 30;296:313-6. PMID:3125882 DOI:
+
+
+
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                54
+4 Pico n°136 - prévention primaire - Aspirine versus témoin - personnes âgées (>= 60 ans)
+
+4.1 Interprétation
+
+Résultats en faveur d'une recommandation pour forte :
+
+      aucun résultat
+
+Résultats en faveur d'une recommandation pour faible :
+
+      aucun résultat
+
+Résultats insuffisamment probants pour baser une recommandation :
+
+     •   résultat non concluant pour les survie sans démence et sans incapacité
+
+Résultats en faveur d'une recommandation contre faible :
+
+      aucun résultat
+
+Résultats en faveur d'une recommandation contre forte :
+
+     •   augmentation relative de 14% des mortalité toutes causes (différence absolue 7.2/1000)
+
+     •   augmentation relative de 38% des hémorragies majeures (différence absolue 10.5/1000)
+
+
+
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   55
+4.2 Résumé des résultats (Summary of findings)
+
+Critère                                                Effet relatif   Effet absolu     Démonstration statistique          Qualité des preuves     Résumé / Conclusion
+
+mortalité toutes causes                                1.14            7.2/1000         effet délétère, significatif       élevée ⊕⊕⊕⊕             effet délétère remettant en cause le bénéfice
+(all cause death)                                      [1.01;1.29]     [0.4;14.9]
+crucial
+
+hémorragies cérébrales                                 1.23            1.0/1000         non significatif                   élevée ⊕⊕⊕⊕             effet délétère non formellement exclu
+(intracranial bleeding)                                [0.81;1.88]     [-0.8;3.7]
+crucial
+
+hémorragies majeures                                   1.38            10.5/1000        effet délétère, significatif       élevée ⊕⊕⊕⊕             effet délétère remettant en cause le bénéfice
+(major bleeding)                                       [1.18;1.62]     [4.9;17.0]
+crucial
+
+survie sans démence et sans incapacité                 1.01            1.0/1000         non significatif                   élevée ⊕⊕⊕⊕             non concluant
+(death, dementia, or persistent physical disability)   [0.92;1.11]     [-7.7;10.4]
+non important
+
+
+
+
+4.3 Profil d'évidence (Evidence profile)
+
+Critère                                                    ka   ROB    Het.    ind.     Imprécisionb       pub.   Effet relatif   risque de base    Effet absolu      NNTc    Qualité des preuves
+
+mortalité toutes causes                                    1     F      F           F        M             F      1.14            51.5/1000         7.2/1000           -139   high
+(all cause death)                                                                                                 [1.01;1.29]                       [0.4;14.9]                ⊕⊕⊕⊕
+crucial
+
+hémorragies cérébrales                                     1    NA      F           F        M             F      1.23            4.2/1000          1.0/1000                  high
+(intracranial bleeding)                                                                                           [0.81;1.88]                       [-0.8;3.7]                ⊕⊕⊕⊕
+crucial
+
+hémorragies majeures                                       1    NA      F           F        M             F      1.38            27.6/1000         10.5/1000           -95   high
+(major bleeding)                                                                                                  [1.18;1.62]                       [4.9;17.0]                ⊕⊕⊕⊕
+crucial
+
+survie sans démence et sans incapacité                     1     F      F           F        F             F      1.01            95.3/1000         1.0/1000                  high
+(death, dementia, or persistent physical disability)                                                              [0.92;1.11]                       [-7.7;10.4]               ⊕⊕⊕⊕
+non important
+
+
+ F: risque faible; M: risque modéré; I: risque important
+a k: nombre d'essais; ROB: risque de biais; het.: hétérogénéité; ind.: Caractère indirect; pub.: Biais de publication;
+
+
+b non pris en compte dans la qualité des preuves
+
+
+
+          HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                                  56
+Critère                                                            ka               ROB      Het.                ind.         Imprécisionb                          pub.                  Effet relatif            risque de base   Effet absolu                                           NNTc                  Qualité des preuves
+cNNT non rapporté si résultat non significatif
+
+
+
+
+4.4 Description des essais inclus
+
+4.4.1 Description des traitements
+Study                Studied treatment                 Control treament                   Remarks
+
+ASPREE, 2018         Aspirin (enteric-coated)          Placebo                            Eligible patients were enrolled in a 4-week placebo run-in phase. >= 80% rate of adherence to pill needed for randomization.
+  NCT01038583        100 mg daily
+
+
+
+
+4.4.2 Description des patients
+                                                                                                                                               Randomized
+Study              Patients                                                                                                                                                               Remarks
+                                                                                                                                               patients
+
+ASPREE,            Community-dwelling persons in Australia and the United States who                                                           9525 vs. 9589                              Patients with a history of a diagnosed CVD event defined as MI, heart failure,
+2018               were 70 years of age or older (or 65 years of age among blacks and                                                                                                     angina pectoris, stroke, TIA, >50% carotid stenosis or previous carotid
+                   Hispanics in the United States) and did not have cardiovascular                                                                                                        endarterectomy or stenting, coronary artery angioplasty orstenting, coronary artery
+NCT01038583        disease, dementia, or physical disability.                                                                                                                             bypass grafting, or abdominal aortic aneurysm were excluded.
+
+
+
+                                                                                                           Principales caractéristiques des patients
+
+
+
+
+                                                                                                                                                                                                                                    previous cardiovascular
+                                                                                                                        smokers (current and
+
+
+
+
+                                                                                                                                                                                                                                                              Eligibility lipid criteria
+
+
+
+
+                                                                                                                                                                                                                                                                                                                      Eligibility lipid criteria
+                                                                                                                                                                      median/mean HDL-c
+                                                                                                                                                median/mean LDL-c
+
+
+
+
+                                                                                                                                                                                                                                                                                             Eligibility other risk
+                                    Median/mean age
+
+
+
+
+                                                                                              hypertensive (%)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                      total cholesterol
+                                                                                                                                                                                               cholesterol total
+
+
+
+
+                                                                                                                                                                                                                                                              LDL-c (mmol/L)
+                                                                                                                                                                                               median/mean
+                                                                        diabetics (%)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                   dosage (mg)
+                                                                                                                        former) (%)
+                                                      female (%)
+
+
+
+
+                                                                                                                                                                                                                                    event (%)
+                                                                                                                                                (mmol/L)
+
+
+
+                                                                                                                                                                      (mmol/L)
+
+
+
+
+                                                                                                                                                                                               (mmol/L)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                      (mmol/L)
+                                    (years)
+
+
+
+
+                                                                                                                                                                                                                                                                                             factor
+ Essai
+
+
+
+
+                                                                                                                                                                                                                   BMI
+ASPREE, 2018                        74.0              56.4              10.8                  74.4                      3.8                     NA                    NA                       NA                  28.1/28.1        0.0                       NA                             No                       NA                           100
+
+
+
+
+         HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                                                                                                                                                                                           57
+4.4.3 Description méthode
+                                                                                                                                    Follow-up    Risk of
+ Study          Primary endpoint                                                  Blindness       Localisation                                              Sponsor                     Remarks
+                                                                                                                                    duration     biais
+
+ ASPREE,        Disability-free survival, which was defined as survival free      Double-         Australia (16 sites) and United   4.7 years.   low        National institute on
+ 2018           from dementia or persistent physical disability.                  blind.          States (34 sites).                                        aging and others.
+ NCT01038583
+
+
+
+4.4.4 Risque de biais des essais
+
+
+
+
+                Bias due to                 Bias due to deviation from intented             Bias due to missing      Bias due to outcome            Bias due to selection of reported
+ Study                                                                                                                                                                                   Overall
+                randomisation               intervention                                    data                     measurement                    result
+
+ ASPREE,        Low                         Low                                             Low                      Low                            Low                                  Low
+ 2018
+
+
+
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                                  58
+4.5 Résultats des méta-analyses (forest plots)
+
+4.5.1 mortalité toutes causes
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   59
+4.5.2 hémorragies cérébrales
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   60
+4.5.3 hémorragies majeures
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   61
+4.5.4 survie sans démence et sans incapacité
+
+
+
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   62
+4.6 Références
+
+ASPREE, 2018
+     Cloud GC. Low-Dose Aspirin and the Risk of Stroke and Intracerebral Bleeding in Healthy Older People: Secondary Analysis of a Randomized Clinical Trial.. JAMA
+     Netw Open 2023; 6:e2325803-.. PMID:37494038 DOI:e2325803
+     McNeil. Effect of Aspirin on Disability-free Survival in the Healthy Elderly.. N. Engl. J. Med. 2018; 379:1499-1508. PMID:30221596 DOI:10.1056/NEJMoa1800722
+     McNeil. Baseline Characteristics of Participants in the ASPREE (ASPirin in Reducing Events in the Elderly) Study.. J Gerontol A Biol Sci Med Sci 2017; 72:1586-
+     1593. PMID:28329340 DOI:10.1093/gerona/glw342
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                          63
+5 Pico n°135 - prévention primaire - Aspirine versus témoin - diabétiques
+
+5.1 Interprétation
+
+Résultats en faveur d'une recommandation pour forte :
+
+      aucun résultat
+
+Résultats en faveur d'une recommandation pour faible :
+
+      aucun résultat
+
+Résultats insuffisamment probants pour baser une recommandation :
+
+     •   résultat non concluant pour les mortalité toutes causes
+
+     •   résultat non concluant pour les mortalité cardiovasculaire
+
+     •   résultat non concluant pour les événements cardiovasculaires en raison du surrisque d'hémorragies majeures qui contrebalance quantitativement
+         ce résultat et conduit à un bénéfice net non favorable
+
+     •   résultat non concluant pour les décès coronariens
+
+Résultats en faveur d'une recommandation contre faible :
+
+      aucun résultat
+
+Résultats en faveur d'une recommandation contre forte :
+
+     •   augmentation relative de 29% des hémorragies majeures (différence absolue 9.2/1000) qui contrebalance quantitativement les bénéfices obtenus
+         et conduit à un bénéfice net non favorable
+
+     •   augmentation relative de 36% des hémorragies gastrointestinales sévères (différence absolue 4.7/1000)
+
+
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                          64
+5.2 Résumé des résultats (Summary of findings)
+
+                                               Effet         Effet
+Critère                                                                     Démonstration statistique       Qualité des preuves                                    Résumé / Conclusion
+                                               relatif       absolu
+
+mortalité toutes causes                        0.94          -8.0/1000      non significatif                élevée ⊕⊕⊕⊕                                            non concluant
+(all cause death)                              [0.85;1.03]   [-19.0;4.2]
+crucial
+
+mortalité cardiovasculaire                     0.94          -1.8/1000      non significatif                modérée ⊕⊕⊕⊝                                           non concluant
+(cardiovascular deaths)                        [0.58;1.52]   [-12.8;16.0]                                   downgrading de 1 point en raison d'une hétérogénéité
+crucial                                                                                                     modérée
+
+
+événements cardiovasculaires                   0.88          -11.5/1000     statistiquement significatif    élevée ⊕⊕⊕⊕                                            résultat établi
+(cardiovascular events)                        [0.79;0.98]   [-19.8;-2.4]   (démontré)
+crucial
+
+décès coronariens                              0.97          -0.7/1000      non significatif                modérée ⊕⊕⊕⊝                                           non concluant
+(coronary death)                               [0.57;1.63]   [-8.6;12.7]                                    downgrading de 1 point en raison d'une hétérogénéité
+crucial                                                                                                     modérée
+
+
+événements coronariens                         0.94          -4.1/1000      non significatif                élevée ⊕⊕⊕⊕                                            non concluant
+(coronary events)                              [0.81;1.08]   [-12.1;5.1]
+crucial
+
+hémorragies fatales                            1.18          0.4/1000       non significatif                élevée ⊕⊕⊕⊕                                            effet délétère non formellement exclu
+(fatal bleeding)                               [0.61;2.29]   [-0.8;2.7]
+crucial
+
+AVC hémorragiques mortels                      0.67          -1.6/1000      non significatif                élevée ⊕⊕⊕⊕                                            effet délétère non formellement exclu
+(fatal haemorrhagic stroke)                    [0.11;4.00]   [-4.2;14.1]
+crucial
+
+hémorragies cérébrales                         1.22          1.3/1000       non significatif                élevée ⊕⊕⊕⊕                                            effet délétère non formellement exclu
+(intracranial bleeding)                        [0.82;1.81]   [-1.0;4.7]
+crucial
+
+hémorragies majeures                           1.29          9.2/1000       effet délétère, significatif    élevée ⊕⊕⊕⊕                                            effet délétère remettant en cause le
+(major bleeding)                               [1.09;1.52]   [2.9;16.6]                                                                                            bénéfice
+crucial
+
+hémorragies gastrointestinales sévères         1.36          4.7/1000       effet délétère, significatif    élevée ⊕⊕⊕⊕                                            effet délétère remettant en cause le
+(serious gastrointestinal bleeding)            [1.05;1.76]   [0.7;9.8]                                                                                             bénéfice
+crucial
+
+événements cardiovasculaires (définition       0.88          -14.2/1000     nominalement significatif       élevée ⊕⊕⊕⊕                                            non concluant
+large)                                         [0.81;0.97]   [-23.4;-4.3]
+(cardiovascular events (broad))
+important
+
+
+
+
+          HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                                      65
+                                               Effet          Effet
+Critère                                                                       Démonstration statistique           Qualité des preuves                                     Résumé / Conclusion
+                                               relatif        absolu
+
+hémorragies gastrointestinales                 1.49           12.7/1000       non significatif                    modérée ⊕⊕⊕⊝                                            effet délétère non formellement exclu
+(gastrointestinal bleeding)                    [0.46;4.84]    [-14.0;99.5]                                        downgrading de 1 point en raison d'une hétérogénéité
+important                                                                                                         modérée
+
+
+
+
+5.3 Profil d'évidence (Evidence profile)
+
+Critère                                                      ka   ROB        Het.   ind.    Imprécisionb   pub.    Effet relatif     risque de base          Effet absolu        NNTc    Qualité des preuves
+
+mortalité toutes causes                                      2     F          F      F           F         F       0.94              130.3/1000              -8.0/1000                   high
+(all cause death)                                                                                                  [0.85;1.03]                               [-19.0;4.2]                 ⊕⊕⊕⊕
+crucial
+
+mortalité cardiovasculaire                                   3     F          M      F           M         F       0.94              30.6/1000               -1.8/1000                   moderate
+(cardiovascular deaths)                                                                                            [0.58;1.52]                               [-12.8;16.0]                ⊕⊕⊕⊝
+crucial
+
+événements cardiovasculaires                                 1     F          F      F           M         F       0.88              96.0/1000               -11.5/1000             87   high
+(cardiovascular events)                                                                                            [0.79;0.98]                               [-19.8;-2.4]                ⊕⊕⊕⊕
+crucial
+
+décès coronariens                                            3     F          M      F           M         F       0.97              20.1/1000               -0.7/1000                   moderate
+(coronary death)                                                                                                   [0.57;1.63]                               [-8.6;12.7]                 ⊕⊕⊕⊝
+crucial
+
+événements coronariens                                       3     F          F      F           F         F       0.94              65.2/1000               -4.1/1000                   high
+(coronary events)                                                                                                  [0.81;1.08]                               [-12.1;5.1]                 ⊕⊕⊕⊕
+crucial
+
+hémorragies fatales                                          1     NA         F      F           M         F       1.18              2.1/1000                0.4/1000                    high
+(fatal bleeding)                                                                                                   [0.61;2.29]                               [-0.8;2.7]                  ⊕⊕⊕⊕
+crucial
+
+AVC hémorragiques mortels                                    1     F          F      F           I         F       0.67              4.7/1000                -1.6/1000                   high
+(fatal haemorrhagic stroke)                                                                                        [0.11;4.00]                               [-4.2;14.1]                 ⊕⊕⊕⊕
+crucial
+
+hémorragies cérébrales                                       1     NA         F      F           M         F       1.22              5.8/1000                1.3/1000                    high
+(intracranial bleeding)                                                                                            [0.82;1.81]                               [-1.0;4.7]                  ⊕⊕⊕⊕
+crucial
+
+hémorragies majeures                                         1     F          F      F           M         F       1.29              31.7/1000               9.2/1000             -109   high
+(major bleeding)                                                                                                   [1.09;1.52]                               [2.9;16.6]                  ⊕⊕⊕⊕
+crucial
+
+
+
+          HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                                            66
+Critère                                                       ka     ROB    Het.   ind.    Imprécisionb     pub.    Effet relatif   risque de base   Effet absolu   NNTc    Qualité des preuves
+
+hémorragies gastrointestinales sévères                        1        NA    F      F            M          F       1.36            13.0/1000        4.7/1000        -214   high
+(serious gastrointestinal bleeding)                                                                                 [1.05;1.76]                      [0.7;9.8]              ⊕⊕⊕⊕
+crucial
+
+événements cardiovasculaires (définition large)               3        F     F      F            F          F       0.88            123.9/1000       -14.2/1000        70   high
+(cardiovascular events (broad))                                                                                     [0.81;0.97]                      [-23.4;-4.3]           ⊕⊕⊕⊕
+important
+
+hémorragies gastrointestinales                                2        NA    M      F            I          F       1.49            25.9/1000        12.7/1000              moderate
+(gastrointestinal bleeding)                                                                                         [0.46;4.84]                      [-14.0;99.5]           ⊕⊕⊕⊝
+important
+
+
+ F: risque faible; M: risque modéré; I: risque important
+a k: nombre d'essais; ROB: risque de biais; het.: hétérogénéité; ind.: Caractère indirect; pub.: Biais de publication;
+
+
+b non pris en compte dans la qualité des preuves
+
+
+cNNT non rapporté si résultat non significatif
+
+
+
+
+5.4 Description des essais inclus
+
+5.4.1 Description des traitements
+                                                          Control
+Study                         Studied treatment                             Remarks
+                                                          treament
+
+ASCEND, 2018                  Aspirin                     Placebo           Eligible participants entered a 8-10 weeks prerandomization run-in phase, during which placebo aspirin (and placebo
+ NCT00135226                  100mg daily                                   n−3 fatty acids) was supplied.
+
+JPAD, 2008                    aspirin                     no aspirin
+ NCT00110448                  aspirin: 81 or 100mg once
+                              daily
+
+POPADAD aspirin,              aspirin                     placebo           factorial design with antioxidant (vit E) capsule
+2008                          aspirin: 100mg daily
+ ISRCTN53295293
+
+
+
+
+          HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                               67
+5.4.2 Description des patients
+                                                                                                                                                                              Randomized
+Study                    Patients                                                                                                                                                                       Remarks
+                                                                                                                                                                              patients
+
+ASCEND, 2018             Men and women at least 40 years of age who had diabetes (any type) but no evident                                                                    7740 vs. 7740
+  NCT00135226            cardiovascular disease.
+
+JPAD, 2008               Patients aged 30 to 85yr, with type 2 diabetes without a history of atherosclerotic                                                                  1262 vs. 1277             Exclusion criteria: a history of coronary heart disease,
+  NCT00110448            disease                                                                                                                                                                        history of cerebrovascular disease, history of
+                                                                                                                                                                                                        atherosclerotic disease
+
+POPADAD aspirin,         Men and women aged of 40yr or more, with diabetes (type 1 or type 2), having                                                                         638 vs. 638               Exclusion criteria: people with evidence of symptomatic
+2008                     asymptomatic peripheral arterial disease as detected by a lower than normal ankle                                                                                              cardiovascular disease
+  ISRCTN53295293         brachial pressure index (=<0.99)
+
+
+
+                                                                                         Principales caractéristiques des patients
+
+
+
+
+                                                                                                                                                                                                                     previous cardiovascular
+                                                                                                               smokers (current and
+
+
+
+
+                                                                                                                                                                                                                                               Eligibility lipid criteria
+
+
+
+
+                                                                                                                                                                                                                                                                                                     Eligibility lipid criteria
+                                                                                                                                                          median/mean HDL-c
+                                                                                                                                      median/mean LDL-c
+
+
+
+
+                                                                                                                                                                                                                                                                            Eligibility other risk
+                                          Median/mean age
+
+
+
+
+                                                                                            hypertensive (%)
+
+
+
+
+                                                                                                                                                                                                                                                                                                     total cholesterol
+                                                                                                                                                                              cholesterol total
+
+
+
+
+                                                                                                                                                                                                                                               LDL-c (mmol/L)
+                                                                                                                                                                              median/mean
+                                                                         diabetics (%)
+
+
+
+
+                                                                                                                                                                                                                                                                                                     dosage (mg)
+                                                                                                               former) (%)
+                                                            female (%)
+
+
+
+
+                                                                                                                                                                                                                     event (%)
+                                                                                                                                      (mmol/L)
+
+
+                                                                                                                                                          (mmol/L)
+
+
+
+
+                                                                                                                                                                              (mmol/L)
+
+
+
+
+                                                                                                                                                                                                                                                                                                     (mmol/L)
+                                          (years)
+
+
+
+
+                                                                                                                                                                                                                                                                            factor
+ Essai
+
+
+
+
+                                                                                                                                                                                                  BMI
+ASCEND, 2018                             63.2/63.3          37.4         94.1               61.6               53.8                   NA                  1.3                 4.1                 30.8/30.6         0.0                        NA                           No                       NA                 100
+
+JPAD, 2008                               65/64              54.6         100                58.0               61.6                   NA                  1.4                 5.2/5.1             24                0                          NA                           NA                       NA                 81 or 100
+
+POPADAD aspirin, 2008                    NA                 55.9         100                NA                 66.1                   3.1                 1.25                5.55                NA                NA                         NA                           NA                       NA                 100
+
+
+
+
+         HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                                                                                                                                                                       68
+5.4.3 Description méthode
+                                                                                                                                  Risk
+                                                                                                                     Follow-up
+Study              Primary endpoint                                                    Blindness   Localisation                   of      Sponsor       Remarks
+                                                                                                                     duration
+                                                                                                                                  biais
+
+ASCEND, 2018       First serious vascular event (i.e., myocardial infarction, stroke   Double-     United            7.4 years.   low     Oxford        A two-tailed P value of less than
+ NCT00135226       or transient ischemic attack, or death from any vascular cause,     blind.      Kingdom.                               University.   0.05 was considered to indicate
+                   excluding any confirmed intracranial hemorrhage).                                                                                    statistical significance for theprimary
+                                                                                                                                                        efficacy and safety outcomes.
+
+JPAD, 2008         Composite of sudden death; death from coronary,                     Open        In 163            4.37yr       low     Kumamoto      Blinded end point assessment / 2-
+ NCT00110448       cerebrovascular, and aortic causes; nonfatal MI; unstable           label       institutions in                        University    sided alpha level of 0.05
+                   angina; newly developed exertional angina; nonfatal stroke,                     Japan
+                   transient ischemic attack, nonfatal and peripheral vascular
+                   disease.
+
+POPADAD            Two hierarchical composite primary end points: 1/death from         Double      Scotland          6.7yr        low     Bayer         2x2 factorial design
+aspirin, 2008      coronary heart disease or stroke, non-fatal myocardial              blind
+ ISRCTN53295293    infarction or stroke, or above ankle amputation for critical limb
+                   ischaemia; and 2/death from coronary heart disease or stroke.
+
+
+
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                                69
+5.4.4 Risque de biais des essais
+
+
+
+
+                       Bias due to              Bias due to deviation from intented     Bias due to missing    Bias due to outcome   Bias due to selection of
+ Study                                                                                                                                                          Overall
+                       randomisation            intervention                            data                   measurement           reported result
+
+ ASCEND, 2018          Low                      Low                                     Low                    Low                   Low                        Low
+
+ JPAD, 2008            Low                      Low                                     Low                    Low                   Low                        Low
+
+ POPADAD aspirin,      Low                      Low                                     Low                    Low                   Low                        Low
+ 2008
+
+
+
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                         70
+5.5 Résultats des méta-analyses (forest plots)
+
+5.5.1 mortalité toutes causes
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   71
+5.5.2 mortalité cardiovasculaire
+
+
+
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   72
+5.5.3 événements cardiovasculaires
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   73
+5.5.4 décès coronariens
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   74
+5.5.5 événements coronariens
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   75
+5.5.6 hémorragies fatales
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   76
+5.5.7 AVC hémorragiques mortels
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   77
+5.5.8 hémorragies cérébrales
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   78
+5.5.9 hémorragies majeures
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   79
+5.5.10 hémorragies gastrointestinales sévères
+
+
+
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   80
+5.5.11 événements cardiovasculaires (définition large)
+
+
+
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   81
+5.5.12 hémorragies gastrointestinales
+
+
+
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   82
+5.6 Références
+
+ASCEND, 2018
+     Anonynous. Effects of Aspirin for Primary Prevention in Persons with Diabetes Mellitus.. N Engl J Med 2018;:. PMID:30146931 DOI:
+     Parish S. Effect of low-dose aspirin on urinary 11-dehydro-thromboxane B2 in the ASCEND (A Study of Cardiovascular Events iN Diabetes) randomized controlled trial..
+     Trials 2023; 24:166-.. PMID:36871000 DOI:166
+
+JPAD, 2008
+     Ogawa H, Nakayama M, Morimoto T, Uemura S, Kanauchi M, Doi N, Jinnouchi H, Sugiyama S, Saito Y. Low-dose aspirin for primary prevention of atherosclerotic events
+     in patients with type 2 diabetes: a randomized controlled trial.. JAMA 2008;300:2134-41. PMID:18997198 DOI:
+
+POPADAD aspirin, 2008
+     Belch J. The prevention of progression of arterial disease and diabetes (POPADAD) trial: factorial randomised placebo controlled trial of aspirin and antioxidants in
+     patients with diabetes and asymptomatic peripheral arterial disease.. BMJ 2008 Oct 16;337:a1840.. PMID:18927173 DOI:10.1136/bmj.a1840
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                 83
+6 Pico n°138 - prévention primaire - Aspirine versus témoin - hypertension
+
+6.1 Interprétation
+
+Résultats en faveur d'une recommandation pour forte :
+
+      aucun résultat
+
+Résultats en faveur d'une recommandation pour faible :
+
+      aucun résultat
+
+Résultats insuffisamment probants pour baser une recommandation :
+
+     •   résultat non concluant pour les mortalité toutes causes
+
+     •   résultat non concluant pour les mortalité cardiovasculaire
+
+     •   résultat non concluant pour les événements cardiovasculaires en raison du surrisque d'hémorragies majeures qui contrebalance quantitativement
+         ce résultat et conduit à un bénéfice net non favorable
+
+Résultats en faveur d'une recommandation contre faible :
+
+      aucun résultat
+
+Résultats en faveur d'une recommandation contre forte :
+
+     •   augmentation relative de 75% des hémorragies majeures (différence absolue 6.2/1000)
+
+     •   augmentation relative de 109% des hémorragies gastrointestinales sévères (différence absolue 4.2/1000)
+
+
+
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                          84
+6.2 Résumé des résultats (Summary of findings)
+
+Critère                                         Effet relatif   Effet absolu   Démonstration statistique                 Qualité des preuves   Résumé / Conclusion
+
+mortalité toutes causes                         0.93            -2.3/1000      non significatif                          élevée ⊕⊕⊕⊕           non concluant
+(all cause death)                               [0.79;1.09]     [-6.8;3.0]
+crucial
+
+mortalité cardiovasculaire                      0.95            -0.7/1000      non significatif                          élevée ⊕⊕⊕⊕           non concluant
+(cardiovascular deaths)                         [0.75;1.20]     [-3.7;3.0]
+crucial
+
+événements cardiovasculaires                    0.83            -6.7/1000      statistiquement significatif (démontré)   élevée ⊕⊕⊕⊕           résultat établi
+(cardiovascular events)                         [0.71;0.97]     [-11.3;-1.3]
+crucial
+
+hémorragies fatales                             0.87            -0.1/1000      non significatif                          élevée ⊕⊕⊕⊕           effet délétère non formellement exclu
+(fatal bleeding)                                [0.32;2.41]     [-0.6;1.3]
+crucial
+
+hémorragies cérébrales                          0.93            -0.1/1000      non significatif                          élevée ⊕⊕⊕⊕           effet délétère non formellement exclu
+(intracranial bleeding)                         [0.45;1.93]     [-0.9;1.5]
+crucial
+
+hémorragies majeures                            1.75            6.2/1000       effet délétère, significatif              élevée ⊕⊕⊕⊕           effet délétère remettant en cause le bénéfice
+(major bleeding)                                [1.33;2.32]     [2.7;10.9]
+crucial
+
+hémorragies gastrointestinales sévères          2.09            4.2/1000       effet délétère, significatif              élevée ⊕⊕⊕⊕           effet délétère remettant en cause le bénéfice
+(serious gastrointestinal bleeding)             [1.41;3.09]     [1.6;8.2]
+crucial
+
+
+
+
+          HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                           85
+6.3 Profil d'évidence (Evidence profile)
+
+Critère                                             ka     ROB    Het.    ind.     Imprécisionb     pub.    Effet relatif   risque de base   Effet absolu   NNTc   Qualité des preuves
+
+mortalité toutes causes                              1      F       F      F            M           F       0.93            32.5/1000        -2.3/1000             high
+(all cause death)                                                                                           [0.79;1.09]                      [-6.8;3.0]            ⊕⊕⊕⊕
+crucial
+
+mortalité cardiovasculaire                           1      F       F      F            M           F       0.95            14.9/1000        -0.7/1000             high
+(cardiovascular deaths)                                                                                     [0.75;1.20]                      [-3.7;3.0]            ⊕⊕⊕⊕
+crucial
+
+événements cardiovasculaires                         1      F       F      F            M           F       0.83            39.2/1000        -6.7/1000       150   high
+(cardiovascular events)                                                                                     [0.71;0.97]                      [-11.3;-1.3]          ⊕⊕⊕⊕
+crucial
+
+hémorragies fatales                                  1     NA       F      F            M           F       0.87            0.9/1000         -0.1/1000             high
+(fatal bleeding)                                                                                            [0.32;2.41]                      [-0.6;1.3]            ⊕⊕⊕⊕
+crucial
+
+hémorragies cérébrales                               1     NA       F      F            M           F       0.93            1.6/1000         -0.1/1000             high
+(intracranial bleeding)                                                                                     [0.45;1.93]                      [-0.9;1.5]            ⊕⊕⊕⊕
+crucial
+
+hémorragies majeures                                 1     NA       F      F            F           F       1.75            8.3/1000         6.2/1000       -160   high
+(major bleeding)                                                                                            [1.33;2.32]                      [2.7;10.9]            ⊕⊕⊕⊕
+crucial
+
+hémorragies gastrointestinales sévères               1     NA       F      F            F           F       2.09            3.9/1000         4.2/1000       -236   high
+(serious gastrointestinal bleeding)                                                                         [1.41;3.09]                      [1.6;8.2]             ⊕⊕⊕⊕
+crucial
+
+
+ F: risque faible; M: risque modéré; I: risque important
+a k: nombre d'essais; ROB: risque de biais; het.: hétérogénéité; ind.: Caractère indirect; pub.: Biais de publication;
+
+
+b non pris en compte dans la qualité des preuves
+
+
+cNNT non rapporté si résultat non significatif
+
+
+
+
+          HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                      86
+6.4 Description des essais inclus
+
+6.4.1 Description des traitements
+               Studied                Control
+Study                                                          Remarks
+               treatment              treament
+
+HOT,           aspirin                placebo                  factorial design with as 2nd factor the comparison of 3 BP targets. / antihypertensive therapy with the long-acting calcium antagonist felodipine
+1998           aspirin: 75 mg                                  at a dse of 5mg once daily wasgiven to all patients.
+               daily
+
+
+
+
+6.4.2 Description des patients
+Study               Patients                                                                                                                                                                                                                         Randomized patients                                                        Remarks
+
+HOT, 1998           Patients aged 50-80 with hypertension and diastolic blood pressure between 100 mmHG and 115 mmHG                                                                                                                                 9399 vs. 9391
+
+
+
+
+                                                                                                       Principales caractéristiques des patients
+
+
+
+
+                                                                                                                                                                                                           previous cardiovascular
+                                                                                                          smokers (current and
+
+
+
+
+                                                                                                                                                                                                                                             Eligibility lipid criteria
+
+
+
+
+                                                                                                                                                                                                                                                                                                   Eligibility lipid criteria
+                                                                                                                                                             median/mean HDL-c
+                                                                                                                                      median/mean LDL-c
+
+
+
+
+                                                                                                                                                                                                                                                                          Eligibility other risk
+                                Median/mean age
+
+
+
+
+                                                                                    hypertensive (%)
+
+
+
+
+                                                                                                                                                                                                                                                                                                   total cholesterol
+                                                                                                                                                                                 cholesterol total
+
+
+
+
+                                                                                                                                                                                                                                             LDL-c (mmol/L)
+                                                                                                                                                                                 median/mean
+                                                                    diabetics (%)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                dosage (mg)
+                                                                                                          former) (%)
+                                                  female (%)
+
+
+
+
+                                                                                                                                                                                                           event (%)
+                                                                                                                                      (mmol/L)
+
+
+
+
+                                                                                                                                                             (mmol/L)
+
+
+
+
+                                                                                                                                                                                 (mmol/L)
+
+
+
+
+                                                                                                                                                                                                                                                                                                   (mmol/L)
+                                (years)
+
+
+
+
+                                                                                                                                                                                                                                                                          factor
+ Essai
+
+
+
+
+                                                                                                                                                                                                     BMI
+HOT, 1998                       61.5              47                8               NA                    15.9                       NA                      NA                  NA                  NA    <10                               NA                           NA                       NA                           75
+
+
+
+
+6.4.3 Description méthode
+                                                                                                                                                                                                                                     Follow-up                            Risk of
+Study         Primary endpoint                                                                                                   Blindness                Localisation                                                                                                                             Sponsor                      Remarks
+                                                                                                                                                                                                                                     duration                             biais
+
+HOT,          (fatal and non-fatal) myocardial infarctions, all (fatal and non-fatal)                                            Double                   From 26 countries in Europe, North and                                     3.8yr                                low
+1998          strokes, and all other cardiovascular deaths                                                                       blind                    South America, and Asia
+
+
+
+         HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                                                                                                                                                                                      87
+6.4.4 Risque de biais des essais
+
+
+
+
+            Bias due to               Bias due to deviation from intented         Bias due to missing     Bias due to outcome   Bias due to selection of reported
+ Study                                                                                                                                                              Overall
+            randomisation             intervention                                data                    measurement           result
+
+ HOT,       Low                       Low                                         Low                     Low                   Low                                 Low
+ 1998
+
+
+
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                             88
+6.5 Résultats des méta-analyses (forest plots)
+
+6.5.1 mortalité toutes causes
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   89
+6.5.2 mortalité cardiovasculaire
+
+
+
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   90
+6.5.3 événements cardiovasculaires
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   91
+6.5.4 hémorragies fatales
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   92
+6.5.5 hémorragies cérébrales
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   93
+6.5.6 hémorragies majeures
+
+
+
+
+    HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026   94
+6.5.7 hémorragies gastrointestinales sévères
+
+
+
+
+6.6 Références
+
+HOT, 1998
+     Hansson L, Zanchetti A. The Hypertension Optimal Treatment (HOT) Study--patient characteristics: randomization, risk profiles, and early blood pressure results..
+     Blood Press 1994;3:322-7. PMID:7866597 DOI:
+     Hansson L, Zanchetti A, Carruthers SG, Dahlof B, Elmfeldt D, Julius S, Menard J, Rahn KH, Wedel H, Westerling S. Effects of intensive blood-pressure lowering and low-
+     dose aspirin in patients with hypertension: principal results of the Hypertension Optimal Treatment (HOT) randomised trial. HOT Study Group.. Lancet 1998 Jun
+     13;351:1755-62. PMID:9635947 DOI:
+     The HOT Study Group. The Hypertension Optimal Treatment Study (the HOT Study).. Blood Press 1993 Mar;2(1):62-8.. PMID:8193735
+     DOI:10.3109/08037059309077529
+
+
+     HAS • Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours • octobre 2026                                             95
+
