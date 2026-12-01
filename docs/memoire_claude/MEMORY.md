@@ -17,3 +17,4 @@
 - [Sujet à valeur ajoutée](reel-sujet-valeur-ajoutee.md) — 06/11 : reel pharmacien abandonné (« aucune vraie valeur ajoutée ») ; pas d'angle « payé pour lire » ; dire quand un dossier ne vaut pas un reel
 - [Garder le plus fort](reel-garder-le-plus-fort.md) — 05/11 : relever ce qui mord dans le dossier et le garder à l'écran, dans la limite de la minute ; texte montré avant la voix
 - [Expliquer le pourquoi](reel-expliquer-le-pourquoi.md) — 05/11 : pas de « le décret ne le dit pas » en boucle, donner la raison puis la conséquence ; « Selon le Cercle » ou « Mais selon nous », jamais « Pour le Cercle »
+- [Formats 9:16 et 4:5](formats-9x16-4x5.md) — 01/12 : plus de format LinkedIn (carré) pour les reels LCDG et Medadom ; 9:16 + 4:5 tiré du 9:16
